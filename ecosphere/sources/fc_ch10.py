@@ -689,7 +689,7 @@ c('Qu’est-ce que la tertiarisation ?',
 c('Quelle part des personnes en emploi est salariée en France en 2025 ?',
   '86,5 % de salariés contre 13,5 % d’indépendants.',
   x='Les indépendants comprennent agriculteurs, commerçants, chefs d’entreprise, professions libérales et micro-entrepreneurs.',
-  t='fait', b=2544)
+  t='fait', b=2544, aussi=['8'])
 
 c('Que se passe-t-il en 1864 et en 1884 pour les droits collectifs des travailleurs français ?',
   'En 1864, le droit de grève est reconnu ; en 1884, les syndicats sont légalisés.',

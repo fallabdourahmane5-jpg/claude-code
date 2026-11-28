@@ -314,7 +314,7 @@ c('Quel événement des années 1970 a redonné du poids aux analyses de l’inv
 c('Quelle formule le chancelier Helmut Schmidt a-t-il donnée à l’analyse de l’investissement par les profits ?',
   '« Les profits d’aujourd’hui font les investissements de demain et les emplois d’après-demain. »',
   x='Elle résume l’argument de l’offre : restaurer la marge des entreprises est présenté comme la condition de l’emploi futur.',
-  t='aut', b=199)
+  t='aut', b=199, aussi=['26'])
 
 c('Quel économiste fonde l’analyse de l’investissement sur la demande ?',
   'John Maynard Keynes.',
@@ -862,7 +862,7 @@ c('Qu’est-ce qu’une dette publique soutenable ?',
 c('Quelle différence sépare la richesse comme flux de la richesse comme stock ?',
   'Le flux est le revenu perçu au cours d’une période ; le stock est le patrimoine détenu à un instant donné.',
   x='Le PIB mesure un flux ; les inégalités de patrimoine relèvent du stock, ce qui explique qu’elles se corrigent plus lentement.',
-  t='dist', b=709)
+  t='dist', b=709, aussi=['6'])
 
 c('Comment passe-t-on du PIB en valeur au PIB en volume ?',
   'PIB en valeur / indice des prix × 100.',

@@ -205,11 +205,6 @@ c('Quelles difficultés rencontrerait un pays qui quitterait la zone euro ?',
   x='La défiance des marchés accélérerait la dépréciation, ce qui aggraverait les deux effets précédents.',
   t='mec', b=160)
 
-c('Quels sont les trois objectifs du triangle d’incompatibilité de Mundell ?',
-  'La libre circulation des capitaux, l’autonomie de la politique monétaire et la stabilité du taux de change.',
-  x='Formulé dans les années 1960, il établit qu’on ne peut jamais en retenir que deux sur trois.',
-  t='aut', b=170)
-
 c('Que doit abandonner un pays qui veut à la fois une politique monétaire autonome et la libre circulation des capitaux ?',
   'La stabilité de son taux de change.',
   x='C’est le choix des États-Unis : politique monétaire indépendante et change flottant.',
@@ -618,7 +613,7 @@ c('Qu’appelle-t-on intermédiation de marché ?',
 c('Que désigne la règle des 3D formulée par Henri Bourguinat en 1987 ?',
   'La décloisonnement des marchés, la déréglementation et la désintermédiation.',
   x='Dans Les vertiges de la finance internationale, elle résume la transformation des marchés depuis les années 1980.',
-  t='aut', b=820)
+  t='aut', b=820, aussi=['8','25'])
 
 c('Qu’est-ce que le shadow banking system ?',
   'L’ensemble des activités de financement menées en dehors du système bancaire traditionnel ou à sa périphérie.',

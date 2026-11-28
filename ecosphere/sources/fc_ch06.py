@@ -390,11 +390,6 @@ c('Pourquoi parle-t-on de productivité « apparente » du travail ?',
   x='Le caissier n’est pas plus habile qu’avant : il dispose du scan automatique et de logiciels.',
   t='def', b=991)
 
-c('Comment calcule-t-on la productivité globale des facteurs ?',
-  'Croissance de la production moins contribution du travail moins contribution du capital.',
-  x='On ne la mesure donc jamais directement : c’est un résidu, ce qui explique les réserves sur son interprétation.',
-  t='form', b=1019)
-
 c('Entre quels usages les gains de productivité peuvent-ils être répartis ?',
   'Une hausse des salaires, une hausse des profits, ou une baisse des prix.',
   x='Le choix décide de qui en profite : les ménages, les actionnaires et l’investissement, ou les clients et la compétitivité.',
@@ -759,11 +754,6 @@ c('Qu’appelle-t-on rente de citoyenneté chez Milanovic ?',
   'L’avantage durable que procure le seul fait de naître dans un pays riche : revenu plus élevé et meilleur accès aux opportunités.',
   x='La nationalité devient ainsi un facteur central d’inégalité mondiale, devant la position sociale au sein du pays.',
   t='def', b=2028)
-
-c('Quelle différence sépare un revenu d’un patrimoine ?',
-  'Le revenu est un flux perçu sur une période ; le patrimoine est un stock de richesses détenues à un instant donné.',
-  x='Salaires, revenus du capital et prestations pour le premier ; immobilier, actifs financiers et capital productif pour le second.',
-  t='dist', b=2048)
 
 c('Pourquoi les inégalités de patrimoine se reproduisent-elles dans le temps ?',
   'Le patrimoine engendre des revenus — loyers, intérêts, dividendes — qui permettent d’en accumuler davantage, et il se transmet par héritage ou donation.',

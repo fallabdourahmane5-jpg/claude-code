@@ -269,11 +269,6 @@ c('Qui développe le principe du multiplicateur, et en quelle année ?',
   x='Le multiplicateur est le coefficient mesurant l’effet d’une variation de dépense autonome sur le revenu national.',
   t='aut', b=749)
 
-c('Quel résultat l’exemple des 100 millions consacrés aux lycées illustre-t-il ?',
-  'Une dépense initiale de 100 porte le revenu national à 500 dans ce modèle, soit un multiplicateur de 5.',
-  x='La commande publique crée d’abord 100 de revenus, dont une partie est consommée, nourrissant les vagues suivantes.',
-  t='fait', b=758)
-
 c('Pourquoi le processus multiplicateur ne se poursuit-il pas indéfiniment avec la même intensité ?',
   'Parce que l’épargne constitue une fuite hors du circuit des dépenses de consommation : une part de chaque revenu supplémentaire n’est pas dépensée.',
   x='Avec une propension à consommer de 0,8, la propension à épargner est de 0,2.',
@@ -634,11 +629,6 @@ c('Pourquoi la mobilité des capitaux était-elle encadrée après la Seconde Gu
   x='La situation change à partir des années 1970 et surtout 1980 avec la globalisation financière.',
   t='mec', b=2604)
 
-c('Quels sont les trois D de la globalisation financière selon Henri Bourguinat ?',
-  'Déréglementation, décloisonnement et désintermédiation.',
-  x='Réduction des restrictions réglementaires, interconnexion des marchés auparavant séparés, et financements directs au-delà du crédit bancaire.',
-  t='aut', b=2621)
-
 c('Pourquoi un équilibre interne ne garantit-il pas l’équilibre extérieur ?',
   'Parce que IS et LM peuvent se couper en dehors de BP : l’économie est alors en déficit ou en excédent de balance globale.',
   x='Un mécanisme d’ajustement est donc nécessaire, et il dépend du régime de change.',
@@ -772,7 +762,7 @@ c('Pourquoi la politique budgétaire est-elle très efficace en changes fixes av
 c('Quels trois objectifs le triangle des incompatibilités de Mundell met-il en concurrence ?',
   'La stabilité du taux de change, la libre circulation des capitaux et l’autonomie de la politique monétaire.',
   x='On parle aussi de trinité impossible : deux objectifs peuvent être tenus, jamais les trois.',
-  t='aut', b=3223)
+  t='aut', b=3223, aussi=['2'])
 
 c('À quoi un pays doit-il renoncer en choisissant changes fixes et libre circulation des capitaux ?',
   'À l’autonomie monétaire : toute baisse du taux provoque des sorties de capitaux que la défense de la parité contraint à neutraliser.',

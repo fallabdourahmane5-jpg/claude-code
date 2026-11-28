@@ -1351,11 +1351,6 @@ c('Qu’appelle-t-on anthropocène, et quelles crises lui sont associées ?',
   x='Le terme déplace la responsabilité écologique du registre de l’accident vers celui de l’époque.',
   t='def', b=4040)
 
-c('Que désigne le service de la dette ?',
-  'Le paiement des intérêts et le remboursement du capital sur une année.',
-  x='À distinguer de la charge de la dette, qui ne compte que les intérêts versés.',
-  t='def', b=4042)
-
 c('Qu’est-ce qu’une dette extérieure ?',
   'Une dette contractée auprès de créanciers étrangers, par opposition à la dette domestique.',
   x='Le critère est la nationalité du créancier, et non la nature publique ou privée de l’emprunteur.',

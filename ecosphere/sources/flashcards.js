@@ -1,6 +1,9 @@
-/* ÉcoSphère — Flashcards v227
+/* ÉcoSphère — Flashcards v228
    Remplace entièrement l'ancienne section : la banque automatique est
-   vidée et scellée, la page est reconstruite autour de trois vues. */
+   vidée et scellée, la page est reconstruite autour de trois vues.
+   v228 — tirage sans répétition (file figée, ratés repris à part),
+   historique des cartes vues conservé, statut « À revoir » enregistré
+   au clic et visible aussitôt dans sa liste. */
 (function(){
 'use strict';
 if(window.__ECO_FC_V227) return;
@@ -123,13 +126,47 @@ function refleter(k, note){
 
 /* ========================================================= mémorisation */
 
-var CLE = 'eco-fc-v227', CLE_S = 'eco-fc-seance-v227';
+var CLE = 'eco-fc-v227', CLE_S = 'eco-fc-seance-v227', CLE_V = 'eco-fc-vus-v227';
 var ET = {};
 try{ ET = JSON.parse(localStorage.getItem(CLE) || '{}') || {}; }catch(x){ ET = {}; }
 Object.keys(ET).forEach(function(i){ if(!PAR_ID[i]) delete ET[i]; });
 
 function garder(){
   try{ localStorage.setItem(CLE, JSON.stringify(ET)); }catch(x){}
+}
+
+/* ------------------------------------------------- historique des cartes vues
+   Une carte est « vue » dès qu'elle s'affiche en révision, même si la séance
+   est abandonnée sans la noter. Cet historique survit aux changements de
+   filtre, au relancement d'une séance et au rechargement de la page : c'est
+   lui qui garantit qu'une séance de découverte ne resserve jamais une carte
+   déjà présentée. */
+var VU = {};
+try{ VU = JSON.parse(localStorage.getItem(CLE_V) || '{}') || {}; }catch(x){ VU = {}; }
+Object.keys(VU).forEach(function(i){ if(!PAR_ID[i]) delete VU[i]; });
+/* reprise de l'historique antérieur : toute carte déjà notée a été vue */
+Object.keys(ET).forEach(function(i){
+  if(ET[i] && ET[i].v && !VU[i]) VU[i] = ET[i].t || 1;
+});
+
+function garderVu(){
+  try{ localStorage.setItem(CLE_V, JSON.stringify(VU)); }catch(x){}
+}
+
+/* appelé au moment exact où la carte apparaît à l'écran */
+function marquerVue(k){
+  if(!k || VU[k.i]) return;
+  VU[k.i] = Date.now();
+  garderVu();
+}
+
+function uniq(ids){
+  var vu = {}, out = [];
+  (ids || []).forEach(function(i){
+    if(!PAR_ID[i] || vu[i]) return;
+    vu[i] = 1; out.push(i);
+  });
+  return out;
 }
 
 var JOUR = 86400000;
@@ -147,10 +184,15 @@ function planifier(k, note){
   refleter(k, note);
 }
 
-/* état d'une carte : 0 nouvelle · 1 à revoir · 2 en cours · 3 maîtrisée */
+/* état d'une carte : 0 inédite · 1 à revoir · 2 en cours · 3 maîtrisée
+   — une carte affichée mais non notée n'est plus inédite : elle passe « en
+     cours », ce qui l'écarte des séances de découverte ;
+   — une carte marquée « À revoir » est dans la liste « À revoir » tout de
+     suite, sans attendre l'heure de sa prochaine présentation. */
 function etat(k){
   var s = ET[k.i];
-  if(!s || !s.v) return 0;
+  if(!s || !s.v) return VU[k.i] ? 2 : 0;
+  if(s.d === 1) return 1;
   if((s.du || 0) <= Date.now()) return 1;
   return s.d === 3 ? 3 : 2;
 }
@@ -158,8 +200,10 @@ function etat(k){
 function echeance(k){
   var s = ET[k.i];
   if(!s || !s.du) return '';
-  var j = Math.round((s.du - Date.now()) / JOUR);
   if(s.du <= Date.now()) return 'à revoir maintenant';
+  var mn = Math.round((s.du - Date.now()) / 60000);
+  if(mn <= 90) return 'à revoir dans ' + Math.max(1, mn) + ' min';
+  var j = Math.round((s.du - Date.now()) / JOUR);
   if(j < 1) return 'à revoir dans la journée';
   return 'à revoir dans ' + j + ' jour' + (j > 1 ? 's' : '');
 }
@@ -175,7 +219,6 @@ function delaiPrevu(k, note){
 
 var S = null;
 try{ S = JSON.parse(localStorage.getItem(CLE_S) || 'null'); }catch(x){ S = null; }
-if(S && (!S.file || !S.file.length || !S.file.every(function(i){ return PAR_ID[i]; }))) S = null;
 
 function garderSeance(){
   try{
@@ -184,6 +227,30 @@ function garderSeance(){
   }catch(x){}
 }
 
+/* Une séance reprise après interruption est réassainie : identifiants
+   inconnus écartés, doublons retirés, et toute carte déjà notée qui
+   traînerait encore dans la file est supprimée. Le curseur est décalé du
+   nombre d'entrées retirées avant lui, pour reprendre exactement où l'on
+   s'était arrêté. */
+function assainirSeance(){
+  if(!S) return;
+  if(!S.file || !S.file.length){ S = null; return; }
+  if(!S.faits) S.faits = {};
+  if(!S.rates) S.rates = [];
+  var i0 = Math.max(0, Math.min(S.i || 0, S.file.length));
+  var vu = {}, out = [], dec = 0;
+  S.file.forEach(function(id, idx){
+    var jete = !PAR_ID[id] || vu[id] || (idx >= i0 && S.faits[id] != null);
+    if(jete){ if(idx < i0) dec++; return; }
+    vu[id] = 1; out.push(id);
+  });
+  S.file = out;
+  S.i = Math.max(0, Math.min(i0 - dec, out.length));
+  S.rates = uniq(S.rates);
+  if(!S.file.length){ S = null; return; }
+}
+assainirSeance();
+
 var LOT_NEUF = 20, LOT_DU = 30;
 
 function vivier(f){
@@ -191,6 +258,13 @@ function vivier(f){
     if(f.an && FX.an[k.ch] !== f.an) return false;
     if(f.ch && k.ch !== f.ch && (k.aussi || []).indexOf(f.ch) < 0) return false;
     if(f.ty && f.ty.length && f.ty.indexOf(k.t) < 0) return false;
+    if(f.st){
+      var x = etat(k);
+      if(f.st === 'neuf' && x !== 0) return false;
+      if(f.st === 'revoir' && x !== 1) return false;
+      if(f.st === 'cours' && x !== 2) return false;
+      if(f.st === 'ok' && x !== 3) return false;
+    }
     return true;
   });
 }
@@ -199,49 +273,114 @@ function ordreCours(a, b){
   return Number(a.ch) - Number(b.ch) || a.b - b.b;
 }
 
-function construire(mode, f){
-  var v = vivier(f), l;
+/* les cartes jamais présentées, dans l'ordre du cours */
+function inedites(f){
+  return vivier(f).filter(function(k){ return etat(k) === 0; }).sort(ordreCours);
+}
+/* les cartes à revoir, la plus pressée d'abord */
+function dues(f){
+  return vivier(f).filter(function(k){ return etat(k) === 1; })
+    .sort(function(a, b){ return (ET[a.i].du || 0) - (ET[b.i].du || 0); });
+}
+
+/* o.sauf : identifiants à écarter (cartes déjà passées dans l'enchaînement)
+   o.tout : compléter une réserve insuffisante avec des cartes déjà vues,
+            les plus anciennement présentées d'abord */
+function construire(mode, f, o){
+  o = o || {};
+  var sauf = o.sauf || {};
+  var hors = function(k){ return sauf[k.i] == null; };
+  var l;
   if(mode === 'new'){
-    l = v.filter(function(k){ return !ET[k.i] || !ET[k.i].v; }).sort(ordreCours)
-         .slice(0, LOT_NEUF);
+    l = inedites(f).filter(hors);
+    if(o.tout && l.length < LOT_NEUF){
+      var deja = vivier(f).filter(function(k){ return etat(k) !== 0 && hors(k); })
+        .sort(function(a, b){
+          return (VU[a.i] || 0) - (VU[b.i] || 0) || ordreCours(a, b);
+        });
+      l = l.concat(deja.slice(0, LOT_NEUF - l.length));
+    }
+    l = l.slice(0, LOT_NEUF);
   } else {
-    l = v.filter(function(k){ return etat(k) === 1; })
-         .sort(function(a, b){ return (ET[a.i].du || 0) - (ET[b.i].du || 0); })
-         .slice(0, LOT_DU);
+    l = dues(f).filter(hors).slice(0, LOT_DU);
   }
-  return l.map(function(k){ return k.i; });
+  return uniq(l.map(function(k){ return k.i; }));
 }
 
-function nomSeance(mode, f){
+/* tout ce qui est déjà passé dans la séance et celles qui l'ont précédée */
+function dejaPassees(){
+  var m = {};
+  if(!S) return m;
+  Object.keys(S.passees || {}).forEach(function(i){ m[i] = 1; });
+  Object.keys(S.faits || {}).forEach(function(i){ m[i] = 1; });
+  (S.file || []).forEach(function(i){ m[i] = 1; });
+  return m;
+}
+
+function nomSeance(mode, f, suf){
   var quoi = mode === 'new' ? 'Découverte' : 'Révision';
-  if(f.ch) return quoi + ' · ' + etiqCh(f.ch);
-  if(f.an) return quoi + ' · ' + (f.an === 1 ? '1re année' : '2e année');
-  return quoi + ' · tous les chapitres';
+  var ou = f.ch ? etiqCh(f.ch)
+         : f.an ? (f.an === 1 ? '1re année' : '2e année')
+         : 'tous les chapitres';
+  return quoi + ' · ' + ou + (suf ? ' · ' + suf : '');
 }
 
-function lancer(mode, f, file){
-  file = file || construire(mode, f);
+/* la file est figée au départ : une liste de cartes distinctes qu'on
+   parcourt une fois, sans jamais y remettre une carte déjà affichée */
+function lancer(mode, f, file, passees, suf){
+  file = uniq(file || construire(mode, f));
   if(!file.length){ VUE = 'accueil'; dessiner(); return false; }
   S = {mode:mode, f:f, file:file, i:0, faits:{}, rates:[], lot:1,
-       titre:nomSeance(mode, f), t0:Date.now()};
+       passees:passees || null, titre:nomSeance(mode, f, suf), t0:Date.now()};
   garderSeance();
   VUE = 'revision'; REVELE = false;
   dessiner();
   return true;
 }
 
+/* point d'entrée des boutons : vérifie d'abord la réserve d'inédites et,
+   si elle ne suffit pas, laisse le choix au lieu de resservir des cartes */
+function demarrer(mode, f, passees){
+  var ids = construire(mode, f, {sauf:passees});
+  if(mode === 'new' && ids.length < LOT_NEUF){
+    OFF = {f:f, passees:passees || null, ids:ids,
+           large:elargir(f, passees),
+           melange:construire('new', f, {sauf:passees, tout:true})};
+    VUE = 'offre'; REVELE = false; dessiner();
+    return false;
+  }
+  if(!ids.length){ VUE = 'accueil'; dessiner(); return false; }
+  return lancer(mode, f, ids, passees);
+}
+
+/* propose le plus petit élargissement utile des filtres */
+function elargir(f, passees){
+  var cand = [];
+  if(f.ty && f.ty.length)
+    cand.push({f:{an:f.an, ch:f.ch, ty:[]}, l:'tous les types de cartes'});
+  if(f.ch)
+    cand.push({f:{an:FX.an[f.ch] || 0, ch:'', ty:[]},
+               l:FX.an[f.ch] === 2 ? 'toute la deuxième année' : 'toute la première année'});
+  if(f.ch || f.an)
+    cand.push({f:{an:0, ch:'', ty:[]}, l:'les seize chapitres'});
+  var base = construire('new', f, {sauf:passees}).length, best = null;
+  for(var i = 0; i < cand.length; i++){
+    var n = construire('new', cand[i].f, {sauf:passees}).length;
+    if(n <= base) continue;
+    if(!best || n > best.n) best = {f:cand[i].f, l:cand[i].l, n:n};
+    if(best.n >= LOT_NEUF) break;
+  }
+  return best;
+}
+
 function noter(note){
   if(!S || REVELE !== true) return;
   var k = PAR_ID[S.file[S.i]];
   if(!k) return;
-  planifier(k, note);
+  marquerVue(k);
+  planifier(k, note);                     /* écrit le statut tout de suite */
   S.faits[k.i] = note;
-  if(note === 1){
-    if(S.rates.indexOf(k.i) < 0) S.rates.push(k.i);
-    var reste = S.file.length - S.i - 1;
-    var pos = reste >= 5 ? S.i + 5 : S.file.length;
-    S.file.splice(pos, 0, k.i);
-  }
+  if(note === 1 && S.rates.indexOf(k.i) < 0) S.rates.push(k.i);
   S.i++;
   REVELE = false;
   garderSeance();
@@ -280,8 +419,8 @@ function cartesCh(ch){
 
 /* =============================================================== rendu */
 
-var VUE = 'accueil', REVELE = false;
-var F = {an:0, ch:'', ty:[]};        /* filtres de la bibliothèque */
+var VUE = 'accueil', REVELE = false, OFF = null;
+var F = {an:0, ch:'', ty:[], st:''};  /* filtres de la bibliothèque */
 var RQ = '', LIM = 60, OUV = {};
 
 function dessiner(){
@@ -289,6 +428,10 @@ function dessiner(){
   if(!z) return;
   if(VUE === 'revision' && S && !finie()){ z.innerHTML = revisionHTML(); brancherRevision(z); return; }
   if(VUE === 'revision' && S && finie()){ z.innerHTML = finHTML(); brancherFin(z); return; }
+  if(VUE === 'offre' && OFF){
+    z.innerHTML = '<div class="fx">' + enteteHTML() + offreHTML() + '</div>';
+    brancherOffre(z); return;
+  }
   z.innerHTML = '<div class="fx">' + enteteHTML() +
     (VUE === 'biblio' ? biblioHTML() : accueilHTML()) + '</div>';
   if(VUE === 'biblio') brancherBiblio(z); else brancherAccueil(z);
@@ -321,17 +464,17 @@ function accueilHTML(){
   }
 
   h += '<div class="fx-cpt">' +
-    cc(g.neuf, 'Nouvelles', 'var(--fx-ac)') +
-    cc(g.du, 'À revoir', 'var(--fx-mid)') +
-    cc(g.ok, 'Maîtrisées', 'var(--fx-ok)') + '</div>';
+    cc(g.neuf, 'Nouvelles', 'var(--fx-ac)', 'neuf') +
+    cc(g.du, 'À revoir', 'var(--fx-mid)', 'revoir') +
+    cc(g.ok, 'Maîtrisées', 'var(--fx-ok)', 'ok') + '</div>';
 
   h += '<div class="fx-go">' +
     bouton('pr', '✦', 'Découvrir de nouvelles cartes',
       g.neuf ? g.neuf + ' carte' + (g.neuf > 1 ? 's' : '') + ' jamais vue' +
-        (g.neuf > 1 ? 's' : '') : 'Réserve épuisée',
-      'new', !g.neuf) +
+        (g.neuf > 1 ? 's' : '') : 'Réserve épuisée — voir les options',
+      'new', false) +
     bouton('', '↻', 'Réviser les cartes dues',
-      g.du ? g.du + ' carte' + (g.du > 1 ? 's' : '') + ' à revoir maintenant'
+      g.du ? g.du + ' carte' + (g.du > 1 ? 's' : '') + ' en attente de révision'
            : 'Rien à revoir pour l’instant', 'due', !g.du) + '</div>';
 
   [1, 2].forEach(function(an){
@@ -360,9 +503,10 @@ function seg(p, c){
   return '<i style="width:' + (Math.max(0, Math.min(1, p)) * 100).toFixed(1) +
     '%;background:' + c + '"></i>';
 }
-function cc(n, l, c){
-  return '<div class="fx-cc" style="--c:' + c + '"><div class="n">' + n +
-    '</div><div class="l">' + l + '</div></div>';
+function cc(n, l, c, st){
+  return '<button class="fx-cc" data-st="' + st + '" style="--c:' + c +
+    '"><div class="n">' + n + '</div><div class="l">' + l + '</div>' +
+    '<div class="vv">voir la liste →</div></button>';
 }
 function bouton(cl, ico, t, s, a, off){
   return '<button class="fx-b ' + cl + '" data-m="' + a + '"' +
@@ -378,7 +522,13 @@ function brancherAccueil(z){
   $$('.fx-b', z).forEach(function(b){
     b.onclick = function(){
       if(b.hasAttribute('disabled')) return;
-      lancer(b.getAttribute('data-m'), {an:0, ch:'', ty:[]});
+      demarrer(b.getAttribute('data-m'), {an:0, ch:'', ty:[]});
+    };
+  });
+  $$('.fx-cc', z).forEach(function(b){
+    b.onclick = function(){
+      F = {an:0, ch:'', ty:[], st:b.getAttribute('data-st')};
+      RQ = ''; LIM = 60; VUE = 'biblio'; dessiner();
     };
   });
   $$('.fx-ch', z).forEach(function(b){
@@ -395,8 +545,64 @@ function brancherAccueil(z){
 function ouvrirChapitre(ch){
   var f = {an:0, ch:ch, ty:[]};
   if(construire('due', f).length) return lancer('due', f);
-  if(construire('new', f).length) return lancer('new', f);
-  F = {an:0, ch:ch, ty:[]}; RQ = ''; LIM = 60; VUE = 'biblio'; dessiner();
+  if(inedites(f).length) return demarrer('new', f);
+  F = {an:0, ch:ch, ty:[], st:''}; RQ = ''; LIM = 60; VUE = 'biblio'; dessiner();
+}
+
+/* ------------------------------------------- réserve d'inédites trop courte */
+
+function offreHTML(){
+  var n = OFF.ids.length, L = OFF.large, M = OFF.melange.length;
+  var h = '<div class="fx-offre"><div class="g">✦</div>';
+  h += '<div class="t">' + (n
+    ? 'Il reste ' + n + ' carte' + (n > 1 ? 's' : '') + ' inédite' + (n > 1 ? 's' : '')
+    : 'Plus de carte inédite ici') + '</div>';
+  h += '<div class="s">' + e(nomSeance('new', OFF.f).replace('Découverte · ', 'Sélection : ')) +
+    '. Une séance complète en compte ' + LOT_NEUF + '. ' +
+    (n ? 'À vous de choisir comment continuer.'
+       : 'Toutes les cartes de cette sélection ont déjà été présentées.') + '</div>';
+  if(n){
+    h += '<button class="fx-rev-btn" data-o="court">Faire une séance de ' + n +
+      ' carte' + (n > 1 ? 's' : '') + ' inédite' + (n > 1 ? 's' : '') + '</button>';
+  }
+  if(L){
+    h += '<button class="fx-sec" data-o="large">Élargir à ' + e(L.l) + ' — ' +
+      L.n + ' carte' + (L.n > 1 ? 's' : '') + ' inédite' + (L.n > 1 ? 's' : '') +
+      '</button>';
+  }
+  if(M > n){
+    h += '<button class="fx-sec" data-o="melange">Compléter avec ' + (M - n) +
+      ' carte' + (M - n > 1 ? 's' : '') + ' déjà vue' + (M - n > 1 ? 's' : '') +
+      ' — séance de ' + M + '</button>';
+  }
+  h += '<button class="fx-sec" data-o="biblio">Ouvrir la bibliothèque et choisir d’autres filtres</button>' +
+    '<button class="fx-sec" data-o="x">Revenir à l’accueil</button>' +
+    '<div class="fx-note">Dans tous les cas, chaque question n’apparaît ' +
+    'qu’une seule fois dans la séance.</div></div>';
+  return h;
+}
+
+function brancherOffre(z){
+  $$('.fx-seg button', z).forEach(function(b){
+    b.onclick = function(){ OFF = null; VUE = b.getAttribute('data-v'); dessiner(); };
+  });
+  $$('[data-o]', z).forEach(function(b){
+    b.onclick = function(){
+      var o = b.getAttribute('data-o'), O = OFF;
+      if(o === 'x'){ OFF = null; VUE = 'accueil'; return dessiner(); }
+      if(o === 'biblio'){
+        OFF = null;
+        F = {an:O.f.an || 0, ch:O.f.ch || '', ty:(O.f.ty || []).slice(), st:'neuf'};
+        RQ = ''; LIM = 60; VUE = 'biblio'; return dessiner();
+      }
+      if(o === 'court'){ OFF = null; return lancer('new', O.f, O.ids, O.passees); }
+      if(o === 'large'){ OFF = null; return demarrer('new', O.large.f, O.passees); }
+      if(o === 'melange'){
+        OFF = null;
+        return lancer('new', O.f, O.melange, O.passees, 'réserve complétée');
+      }
+    };
+  });
 }
 
 /* --------------------------------------------------------- bibliothèque */
@@ -433,7 +639,14 @@ function biblioHTML(){
     '<span class="fx-sep"></span>' +
     ORDRE_T.map(function(t){ return p('ty', t, TYPES[t], F.ty.indexOf(t) >= 0); }).join('') +
     '<span class="fx-nb">' + L.length + ' carte' + (L.length > 1 ? 's' : '') +
-    (F.ch ? ' · dans l’ordre du cours' : '') + '</span></div></div>';
+    (F.ch ? ' · dans l’ordre du cours' : '') + '</span></div>' +
+    '<div class="fx-fl">' +
+    p('st', '', 'Tous les statuts', !F.st) +
+    p('st', 'neuf', 'Inédites', F.st === 'neuf') +
+    p('st', 'revoir', 'À revoir', F.st === 'revoir') +
+    p('st', 'cours', 'En cours', F.st === 'cours') +
+    p('st', 'ok', 'Maîtrisées', F.st === 'ok') +
+    '</div></div>';
 
   if(!L.length){
     return h + '<div class="fx-rien"><div class="g">⌕</div>' +
@@ -504,6 +717,7 @@ function brancherBiblio(z){
     b.onclick = function(){
       var g = b.getAttribute('data-g'), v = b.getAttribute('data-v');
       if(g === 'an'){ F.an = Number(v); if(F.ch && FX.an[F.ch] !== F.an && F.an) F.ch = ''; }
+      else if(g === 'st'){ F.st = v; }
       else { var i = F.ty.indexOf(v); if(i < 0) F.ty.push(v); else F.ty.splice(i, 1); }
       LIM = 60; dessiner();
     };
@@ -528,6 +742,7 @@ function brancherBiblio(z){
 
 function revisionHTML(){
   var k = PAR_ID[S.file[S.i]];
+  marquerVue(k);            /* vue dès l'affichage, notée ou non */
   var pct = (S.i / S.file.length * 100).toFixed(1);
   var h = '<div class="fx-rev"><div class="fx-rh">' +
     '<button class="fx-x" data-a="x">✕</button>' +
@@ -587,7 +802,8 @@ function finHTML(){
     if(v === 1) r++; else if(v === 2) d++; else m++;
   });
   var min = Math.max(1, Math.round((Date.now() - S.t0) / 60000));
-  var reste = construire(S.mode, S.f).length;
+  /* les cartes déjà passées dans cet enchaînement ne reviennent pas */
+  var reste = construire(S.mode, S.f, {sauf:dejaPassees()}).length;
   var h = '<div class="fx-rev"><div class="fx-rh">' +
     '<button class="fx-x" data-a="x">✕</button>' +
     '<div class="ti">' + e(S.titre) + '<i>séance terminée</i></div></div>' +
@@ -604,7 +820,8 @@ function finHTML(){
     '</div>';
   if(S.rates.length){
     h += '<button class="fx-rev-btn" data-a="erreurs">Reprendre mes ' +
-      S.rates.length + ' erreur' + (S.rates.length > 1 ? 's' : '') + '</button>';
+      S.rates.length + ' erreur' + (S.rates.length > 1 ? 's' : '') +
+      ' dans une reprise</button>';
   }
   if(reste){
     h += '<button class="' + (S.rates.length ? 'fx-sec' : 'fx-rev-btn') +
@@ -624,15 +841,20 @@ function brancherFin(z){
     b.onclick = function(){
       if(a === 'x') return quitter();
       if(a === 'erreurs'){
-        var l = S.rates.slice();
+        /* reprise séparée : une nouvelle file, distincte, faite des seules
+           cartes ratées — jamais réinjectées dans la séance d'origine */
+        var l = uniq(S.rates), pa = dejaPassees();
         S = {mode:S.mode, f:S.f, file:l, i:0, faits:{}, rates:[], lot:S.lot,
-             titre:S.titre + ' · reprise', t0:Date.now()};
-        garderSeance(); REVELE = false; dessiner();
+             passees:pa, reprise:1, titre:S.titre.split(' · reprise')[0] +
+             ' · reprise', t0:Date.now()};
+        garderSeance(); REVELE = false; VUE = 'revision'; dessiner();
       }
       if(a === 'suite'){
-        var mode = S.mode, f = S.f;
+        var mode = S.mode, f = S.f, pa = dejaPassees();
+        var file = construire(mode, f, {sauf:pa});
         S = null; garderSeance();
-        lancer(mode, f);
+        if(file.length) lancer(mode, f, file, pa);
+        else { VUE = 'accueil'; dessiner(); }
       }
     };
   });
@@ -680,9 +902,13 @@ document.addEventListener('keydown', function(ev){
     var q = $('#fx-rq'); if(q) q.focus();
     return;
   }
+  if(VUE === 'offre'){
+    if(ev.key === 'Escape'){ ev.preventDefault(); OFF = null; VUE = 'accueil'; dessiner(); }
+    return;
+  }
   if(VUE === 'accueil'){
-    if(ev.key === 'n' || ev.key === 'N'){ ev.preventDefault(); lancer('new', {an:0, ch:'', ty:[]}); }
-    if(ev.key === 'r' || ev.key === 'R'){ ev.preventDefault(); lancer('due', {an:0, ch:'', ty:[]}); }
+    if(ev.key === 'n' || ev.key === 'N'){ ev.preventDefault(); demarrer('new', {an:0, ch:'', ty:[]}); }
+    if(ev.key === 'r' || ev.key === 'R'){ ev.preventDefault(); demarrer('due', {an:0, ch:'', ty:[]}); }
   }
 });
 
@@ -692,18 +918,20 @@ function poser(){
   var z = $('#pg-fc');
   if(!z) return;
   reparer();
+  assainirSeance();
   if(VUE === 'revision' && (!S || finie()) ) VUE = 'accueil';
+  if(VUE === 'offre' && !OFF) VUE = 'accueil';
   dessiner();
 }
 
 /* les anciens appels continuent d'ouvrir la section, filtrée si besoin */
 window.renderFC = function(ch){
-  if(ch && Number(ch) > 0){ F = {an:0, ch:String(ch), ty:[]}; RQ = ''; LIM = 60; VUE = 'biblio'; }
+  if(ch && Number(ch) > 0){ F = {an:0, ch:String(ch), ty:[], st:''}; RQ = ''; LIM = 60; VUE = 'biblio'; }
   poser();
 };
 window.filterFC = function(ch){
-  if(Number(ch) > 0){ F = {an:0, ch:String(ch), ty:[]}; RQ = ''; LIM = 60; VUE = 'biblio'; }
-  else { F = {an:0, ch:'', ty:[]}; VUE = Number(ch) === -1 ? 'biblio' : 'accueil'; }
+  if(Number(ch) > 0){ F = {an:0, ch:String(ch), ty:[], st:''}; RQ = ''; LIM = 60; VUE = 'biblio'; }
+  else { F = {an:0, ch:'', ty:[], st:''}; VUE = Number(ch) === -1 ? 'biblio' : 'accueil'; }
   poser();
 };
 window.renderFlashcards = function(){ poser(); };
@@ -737,13 +965,26 @@ setTimeout(function(){
 }, 120);
 poser();
 
-window.__ECO_FC = {cartes:CARTES, etats:ET, seance:function(){ return S; },
-  vue:function(v){ VUE = v; dessiner(); }, filtres:F, lancer:lancer,
+window.__ECO_FC = {cartes:CARTES, etats:ET, vus:VU,
+  seance:function(){ return S; },
+  vue:function(v){ VUE = v; dessiner(); },
+  offre:function(){ return OFF; },
+  filtres:function(){ return F; },
+  lancer:lancer, demarrer:demarrer, construire:construire,
+  inedites:inedites, dues:dues,
   noter:noter, reveler:function(){ REVELE = true; dessiner(); },
   comptes:comptes, etat:etat, auCours:auCours, poser:poser,
-  bilans:FX.bilans};
+  cartesCh:cartesCh, bilans:FX.bilans,
+  /* remise à zéro complète — utilisée par les vérifications */
+  effacer:function(){
+    Object.keys(ET).forEach(function(i){ delete ET[i]; });
+    Object.keys(VU).forEach(function(i){ delete VU[i]; });
+    S = null; OFF = null; garder(); garderVu(); garderSeance();
+    VUE = 'accueil'; dessiner();
+  }};
 
-console.log('[ÉcoSphère v227] flashcards — ' + CARTES.length +
+console.log('[ÉcoSphère v228] flashcards — ' + CARTES.length +
   ' cartes écrites, ' + ANCIEN + ' cartes générées retirées, ' +
-  purgees + ' marques de progression périmées effacées.');
+  purgees + ' marques de progression périmées effacées, ' +
+  Object.keys(VU).length + ' cartes déjà vues en mémoire.');
 })();

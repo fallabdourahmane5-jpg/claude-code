@@ -614,11 +614,6 @@ c('Quelle différence sépare la forme U de la forme M d’organisation ?',
   x='La seconde permet de gérer des entreprises complexes et diversifiées.',
   t='dist', b=1777)
 
-c('Quelles trois dynamiques Henri Bourguinat identifie-t-il dans la financiarisation ?',
-  'La désintermédiation, le décloisonnement et la déréglementation.',
-  x='Les « trois D » rendent les entreprises plus dépendantes des marchés financiers à partir des années 1970-1980.',
-  t='aut', b=1788)
-
 c('Qui sont le principal et l’agent dans la théorie de l’agence appliquée à l’entreprise ?',
   'Le principal est l’actionnaire, l’agent est le manager.',
   x='Jensen et Meckling : le problème central est la divergence d’intérêts doublée d’une asymétrie d’information.',
@@ -849,11 +844,6 @@ c('À quoi renvoie la notion d’emploi, par opposition au travail ?',
   x='CDI, CDD, temps plein et temps partiel sont des questions de conditions d’emploi.',
   t='def', b=2822)
 
-c('Quelle part des actifs occupés sont indépendants en France, et quelle part salariés ?',
-  'Environ 13,5 % d’indépendants contre environ 86 % de salariés.',
-  x='Parmi les indépendants, les micro-entrepreneurs occupent une place croissante.',
-  t='fait', b=2846)
-
 c('Qu’appelle-t-on salarisation ?',
   'Le passage d’une population majoritairement indépendante à une population majoritairement salariée.',
   x='Les machines plus coûteuses imposent de concentrer les travailleurs dans les usines : les ouvriers deviennent salariés.',
@@ -1024,20 +1014,10 @@ c('Quelles critiques sont adressées au capitalisme actionnarial ?',
   x='L’affaire Enron, en 2001, en est l’illustration la plus citée.',
   t='fait', b=2173)
 
-c('Qui sont les parties prenantes de l’entreprise ?',
-  'Les salariés, les clients, les fournisseurs, l’État, les territoires et l’environnement.',
-  x='Pour Polanyi, le marché ne peut fonctionner indépendamment de la société : les intérêts en jeu sont multiples.',
-  t='def', b=2183)
-
 c('Quel rôle les plateformes jouent-elles dans le capitalisme numérique ?',
   'Elles mettent en relation offreurs et demandeurs, réduisent les coûts de transaction et centralisent les échanges.',
   x='Amazon, Google, Uber, Airbnb et Meta en sont les exemples les plus cités.',
   t='def', b=2598)
-
-c('Pourquoi le numérique favorise-t-il les positions oligopolistiques ?',
-  'Parce que les plateformes cumulent effets de réseau, économies d’échelle et accumulation massive de données.',
-  x='D’où la domination des GAFAM et des BATX.',
-  t='mec', b=2639)
 
 c('En quoi le capitalisme de plateforme déplace-t-il la propriété vers l’usage ?',
   'Il vend l’accès à un service plutôt qu’un bien matériel : covoiturage, location de logements, mutualisation des usages.',
@@ -1139,7 +1119,3 @@ c('Quelles figures centrales François et Mercier associent-ils aux âges du cap
   x='Les révolutions technologiques transforment ainsi les structures mêmes du capitalisme.',
   t='aut', b=2713)
 
-c('Qu’est-ce que la responsabilité sociale des entreprises ?',
-  'La prise en compte par l’entreprise des conséquences sociales et environnementales de son activité, au-delà de la seule recherche du profit.',
-  x='Elle prolonge la conception élargie de l’entreprise par ses parties prenantes.',
-  t='def', b=2206)

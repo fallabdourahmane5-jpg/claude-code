@@ -614,11 +614,6 @@ c('Comment le taux de marge des entreprises françaises évolue-t-il entre 1985 
   x='Le taux de marge rapporte l’excédent brut d’exploitation à la valeur ajoutée.',
   t='fait', b=2524)
 
-c('Qu’énonce la formule attribuée à Helmut Schmidt ?',
-  '« Les profits d’aujourd’hui sont les investissements de demain et les emplois d’après-demain. »',
-  x='La restauration des marges devait donc relancer l’investissement puis l’emploi — ce qui ne s’est pas vérifié en France.',
-  t='aut', b=2530)
-
 c('Pourquoi la désinflation peut-elle alourdir le coût réel de la dette ?',
   'Parce que le taux réel est le taux nominal diminué de l’inflation : à taux nominal de 10 %, une inflation qui s’effondre rend le coût réel fortement positif.',
   x='Avec une inflation élevée, le même emprunt pouvait avoir un coût réel négatif.',
