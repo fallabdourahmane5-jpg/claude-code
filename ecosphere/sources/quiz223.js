@@ -10,6 +10,8 @@ window.__ECO_QUIZ_V223 = true;
 /* __PAYLOAD__ */
 
 var Q = BQ.q, SPS = BQ.sp;
+var RACCOURCIS = [10, 15, 20, 30];   /* les quatre boutons rapides */
+var NMAX = Q.length;                 /* plafond du nombre personnalisé */
 var LIBN = {connaitre:'Connaître', comprendre:'Comprendre',
             appliquer:'Appliquer', raisonner:'Raisonner'};
 var LIBT = {qcm:'QCM', qcmm:'QCM · plusieurs réponses', vf:'Vrai ou faux',
@@ -123,7 +125,7 @@ function el(id){ return document.getElementById(id); }
 function pg(){ return el('pg-quiz'); }
 
 /* =========================================================== écran d'accueil */
-var F = {mode:'entrainement', ch:[], sp:[], niv:[], type:[], n:15};
+var F = {mode:'entrainement', ch:[], sp:[], niv:[], type:[], n:15, perso:false};
 
 function compterPar(champ, f){
   var out = {}, base = filtrer(f);
@@ -230,11 +232,22 @@ function accueil(){
   var dispo = choisir(F, 999, F.mode);
   h += '<div class="qz-card"><div class="qz-row"><div>' +
        '<div class="qz-lab">NOMBRE DE QUESTIONS</div><div class="qz-chips" id="qz-n">';
-  [10,15,20,30].forEach(function(n){
-    h += '<button class="qz-chip' + (F.n === n ? ' on' : '') + '" data-n="' + n +
-         '">' + n + '</button>';
+  RACCOURCIS.forEach(function(n){
+    h += '<button class="qz-chip' + (!F.perso && F.n === n ? ' on' : '') +
+         '" data-n="' + n + '">' + n + '</button>';
   });
-  h += '</div></div><div><div class="qz-lab">RÉSERVE DISPONIBLE</div>' +
+  h += '<button class="qz-chip' + (F.perso ? ' on' : '') + '" data-n="perso">' +
+       'Nombre personnalisé' + (F.perso ? '<small>' + F.n + '</small>' : '') +
+       '</button>';
+  h += '</div>';
+  if(F.perso){
+    h += '<div class="qz-perso"><label for="qz-nperso">Combien de questions ?</label>' +
+         '<input id="qz-nperso" type="number" inputmode="numeric" min="1" max="' +
+         NMAX + '" step="1" value="' + F.n + '" autocomplete="off">' +
+         '<span class="qz-perso-h">de 1 à ' + NMAX +
+         ' · <b>Entrée</b> pour commencer</span></div>';
+  }
+  h += '</div><div><div class="qz-lab">RÉSERVE DISPONIBLE</div>' +
        '<div class="qz-dispo" id="qz-dispo">' + texteDispo(dispo) + '</div>' +
        '</div></div><div class="qz-go" style="margin-top:18px">' +
        '<button class="qz-btn" id="qz-start">Commencer</button>' +
@@ -257,6 +270,28 @@ function texteDispo(d){
   }
   return '<b>' + d.inedites + '</b> inédite(s) sur ' + d.total +
          ' question(s) correspondant à vos filtres';
+}
+
+/* le champ du nombre personnalisé : on tient F.n à jour à la frappe, sans
+   redessiner l'écran — le champ garderait sinon ni le focus ni le curseur */
+function brancherPerso(){
+  var np = el('qz-nperso');
+  if(!np) return;
+  var appliquer = function(fin){
+    var v = parseInt(np.value, 10);
+    if(!isFinite(v)){ if(fin) np.value = F.n; return; }
+    v = Math.max(1, Math.min(NMAX, v));
+    if(fin) np.value = v;
+    F.n = v;
+    var s = document.querySelector('#qz-n [data-n="perso"] small');
+    if(s) s.textContent = v;
+  };
+  np.addEventListener('input', function(){ appliquer(false); });
+  np.addEventListener('change', function(){ appliquer(true); });
+  np.addEventListener('blur', function(){ appliquer(true); });
+  np.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); appliquer(true); demarrer(); }
+  });
 }
 
 function bascule(tab, val){
@@ -298,9 +333,21 @@ function brancherAccueil(){
   });
   z.querySelectorAll('#qz-n [data-n]').forEach(function(b){
     b.addEventListener('click', function(){
-      F.n = Number(b.getAttribute('data-n')); accueil();
+      var v = b.getAttribute('data-n');
+      if(v === 'perso'){
+        F.perso = true;
+        if(!(F.n >= 1)) F.n = 15;
+        accueil();
+        var c = el('qz-nperso');
+        if(c){ c.focus(); try{ c.select(); }catch(e){} }
+        return;
+      }
+      F.perso = false;
+      F.n = Number(v);
+      accueil();
     });
   });
+  brancherPerso();
   var s = el('qz-start');
   if(s) s.addEventListener('click', demarrer);
   var p = el('qz-prog');
@@ -337,19 +384,22 @@ function demarrer(){
 }
 
 function dialogueReserve(d){
-  var n = d.inedites;
+  var n = d.inedites, vues = d.total - n, recup = Math.min(vues, F.n - n);
   var h = '<div class="qz-dlg" id="qz-dlg"><div class="qz-in">' +
     '<h4>Il reste ' + n + ' question' + (n > 1 ? 's' : '') + ' inédite' +
     (n > 1 ? 's' : '') + ' pour ces filtres</h4>' +
-    '<p>Vous en avez demandé ' + F.n + '. Les ' + (d.total - n) +
-    ' autres questions correspondant à vos filtres ont déjà été vues, dans ce '
-    + 'mode ou dans un autre. Que faire ?</p><div class="qz-ch">' +
+    '<p>Vous en avez demandé ' + F.n + '. ' + (vues
+      ? 'Les ' + vues + ' autres questions correspondant à vos filtres ont '
+        + 'déjà été vues, dans ce mode ou dans un autre.'
+      : 'Vos filtres ne portent que sur ' + d.total + ' question' +
+        (d.total > 1 ? 's' : '') + '.') +
+    ' Que faire ?</p><div class="qz-ch">' +
     (n > 0 ? '<button class="qz-btn" data-ch="court">Faire une série de ' + n +
       ' question' + (n > 1 ? 's' : '') + '</button>' : '') +
     '<button class="qz-btn qz-sec" data-ch="large">Élargir les filtres</button>' +
-    '<button class="qz-btn qz-sec" data-ch="repet">Accepter ' + (F.n - n) +
-    ' question' + ((F.n - n) > 1 ? 's' : '') + ' déjà vue' +
-    ((F.n - n) > 1 ? 's' : '') + '</button>' +
+    (recup > 0 ? '<button class="qz-btn qz-sec" data-ch="repet">Accepter ' +
+      recup + ' question' + (recup > 1 ? 's' : '') + ' déjà vue' +
+      (recup > 1 ? 's' : '') + '</button>' : '') +
     '<button class="qz-btn qz-sec" data-ch="rien">Annuler</button>' +
     '</div></div></div>';
   var w = document.createElement('div');

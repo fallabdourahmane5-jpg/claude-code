@@ -49,6 +49,22 @@
   color:#0d1018}
 #pg-quiz .qz-chip.on.qz-vert{background:var(--qz-ok);border-color:var(--qz-ok)}
 #pg-quiz .qz-chip small{opacity:.72;font-weight:600;margin-left:5px}
+/* nombre personnalisé de questions */
+#pg-quiz .qz-perso{display:flex;flex-wrap:wrap;align-items:center;gap:10px;
+  margin-top:12px;padding:12px 14px;border-radius:14px;
+  background:#7c6af70f;border:1px solid #7c6af74d}
+#pg-quiz .qz-perso label{font-size:.85rem;color:var(--qz-t2);font-weight:700}
+#pg-quiz .qz-perso input{width:104px;background:var(--qz-s2);color:var(--qz-tx);
+  border:1px solid var(--qz-bd);border-radius:12px;padding:9px 12px;
+  font:inherit;font-size:1.05rem;font-weight:800;text-align:center;
+  font-variant-numeric:tabular-nums;outline:0}
+#pg-quiz .qz-perso input:focus{border-color:var(--qz-ac);
+  box-shadow:0 0 0 3px #7c6af733}
+#pg-quiz .qz-perso-h{font-size:.78rem;color:var(--qz-t3);line-height:1.4}
+#pg-quiz .qz-perso-h b{color:var(--qz-t2);font-weight:700;
+  border:1px solid var(--qz-bd);border-radius:5px;padding:1px 5px;
+  font-size:.72rem}
+
 #pg-quiz .qz-sel{width:100%;background:var(--qz-s2);color:var(--qz-tx);
   border:1px solid var(--qz-bd);border-radius:12px;padding:11px 13px;
   font:inherit;font-size:.92rem}
