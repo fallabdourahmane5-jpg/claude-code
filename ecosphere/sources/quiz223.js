@@ -430,9 +430,67 @@ function dialogueReserve(d){
 }
 function fermerDlg(){ var d = el('qz-dlg'); if(d) d.remove(); }
 
+/* ============================== place de la bonne réponse dans les QCM
+
+   Les propositions des QCM à réponse unique sont remélangées à chaque
+   série. La place de la bonne réponse est tirée au sort, mais le tirage
+   tient compte des places déjà sorties : une lettre en retard est favorisée,
+   sans jamais être imposée. A, B, C et D s'équilibrent donc sur la durée,
+   et la lettre suivante reste imprévisible — deux fois la même d'affilée
+   reste possible, comme avec un tirage au hasard. */
+var COMPTES = {};
+var LISSAGE = 1.5;     /* plus il est grand, plus le tirage est libre */
+
+function tirerPlace(n){
+  var c = COMPTES[n];
+  if(!c || c.length !== n){
+    c = COMPTES[n] = [];
+    for(var i = 0; i < n; i++) c.push(0);
+  }
+  var haut = Math.max.apply(null, c), total = 0, poids = [];
+  for(var j = 0; j < n; j++){ poids.push(haut - c[j] + LISSAGE); total += poids[j]; }
+  var r = Math.random() * total, k = 0;
+  while(k < n - 1 && r >= poids[k]){ r -= poids[k]; k++; }
+  c[k]++;
+  return k;
+}
+
+/* renvoie une copie de la question dont les propositions sont remises dans
+   un autre ordre ; q.ans et q.why suivent le déplacement */
+function permuterQcm(q){
+  if(!q || q.type !== 'qcm') return q;
+  var n = (q.opts || []).length;
+  if(n < 2 || !(q.ans >= 0 && q.ans < n)) return q;
+
+  var place = tirerPlace(n);
+  var autres = melanger(q.opts.map(function(o, i){ return i; })
+                         .filter(function(i){ return i !== q.ans; }));
+  var ordre = [];                       /* nouvelle place → ancien indice */
+  for(var p = 0, k = 0; p < n; p++) ordre.push(p === place ? q.ans : autres[k++]);
+
+  /* q.why ne décrit que les propositions fausses, dans leur ordre d'origine */
+  var why = null;
+  if(q.why && q.why.length){
+    var par = {}, c = 0;
+    for(var i = 0; i < n; i++){ if(i === q.ans) continue; par[i] = q.why[c++]; }
+    why = [];
+    for(var p2 = 0; p2 < n; p2++){
+      if(p2 === place) continue;
+      why.push(par[ordre[p2]]);
+    }
+  }
+
+  var copie = {};
+  for(var cle in q) if(Object.prototype.hasOwnProperty.call(q, cle)) copie[cle] = q[cle];
+  copie.opts = ordre.map(function(i){ return q.opts[i]; });
+  copie.ans = place;
+  if(why) copie.why = why;
+  return copie;
+}
+
 function lancer(liste){
   if(!liste.length){ alert('Aucune question ne correspond à ces filtres.'); return; }
-  P = {l:liste, i:0, rep:[], mode:F.mode, debut:Date.now()};
+  P = {l:liste.map(permuterQcm), i:0, rep:[], mode:F.mode, debut:Date.now()};
   question();
 }
 
