@@ -1019,7 +1019,7 @@ c('Quelles trois formes le soutien public aux entreprises peut-il prendre ?',
 c('Qu’est-ce qu’un prêt bonifié ?',
   'Un prêt accordé à un taux inférieur à celui que l’entreprise aurait obtenu sur le marché, ce qui réduit son coût du capital.',
   x='C’est une aide publique qui ne figure pas comme dépense budgétaire directe.',
-  t='def', b=3885)
+  t='def', b=3885, aussi=['28'])
 
 c('Pourquoi le montant des aides aux entreprises françaises est-il difficile à établir ?',
   'Parce qu’il dépend du périmètre retenu : faut-il compter les exonérations de cotisations, les dispositifs fiscaux, les aides locales ?',

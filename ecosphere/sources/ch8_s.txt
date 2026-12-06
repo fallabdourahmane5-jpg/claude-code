@@ -1,0 +1,1559 @@
+### CHAPITRE 8 : CONSTITUTION ET FONCTIONNEMENT DU MARCHÉ MONDIAL DES CAPITAUX
+### INTRODUCTION — RAPPELS SUR LE FINANCEMENT DES ÉCONOMIES
+Comment les systèmes financiers orientent-ils les ressources vers les agents qui cherchent à investir ? Pourquoi certains projets restent-ils difficiles à financer alors que l’épargne est abondante et que les capitaux circulent à l’échelle mondiale ?
+Idée
+Le système financier rend possible le financement de l’investissement.
+Les entreprises combinent ressources internes, crédit bancaire et émission de titres.
+Les capitaux se dirigent vers les projets jugés suffisamment rentables compte tenu de leur risque et de leur durée.
+La globalisation financière élargit les possibilités de financement, mais elle facilite aussi la transmission des risques entre les marchés.
+### LE SYSTÈME FINANCIER RELIE LES CAPACITÉS AUX BESOINS DE FINANCEMENT
+## Deux circuits permettent aux agents de se financer
+Système financier : Ensemble des institutions, marchés et règles qui organisent le financement des agents économiques.
+Opération de financement : Opération par laquelle un agent se procure les ressources nécessaires pour couvrir un besoin de financement, par exemple pour réaliser un investissement.
+Deux circuits principaux :
+[TABLEAU]
+## Circuit | Fonctionnement | Exemple
+## Finance directe | L’agent lève des fonds en émettant des titres sur un marché | Une entreprise émet des actions ou des obligations
+## Finance indirecte ou intermédiée | Une institution financière intervient entre les agents | Une banque accorde un crédit à une entreprise
+[/TABLEAU]
+Lecture : Le schéma montre deux voies entre les agents prêteurs et emprunteurs. Dans la finance directe, la relation passe par le marché. Dans la finance indirecte, la banque s’interpose et porte la créance sur l’emprunteur. Le schéma introduit aussi le débat sur l’origine du financement : épargne préalable ou création monétaire.
+À l’échelle internationale :
+Système financier international : Systèmes financiers nationaux et règles qui organisent leurs relations.
+Globalisation financière : Intégration poussée des marchés nationaux de capitaux, jusqu’à la constitution d’un marché mondial de plus en plus interconnecté.
+Mécanisme :
+Intégration financière ↑
+→ placements transfrontaliers facilités
+→ accès à davantage d’investisseurs pour les emprunteurs
+→ mise en concurrence des projets à l’échelle mondiale.
+Pour comprendre ce qui circule dans ces deux circuits, il faut déterminer quels agents disposent d’un excédent et lesquels doivent rechercher des fonds.
+## Le besoin ou la capacité de financement dépend de l’écart entre épargne et investissement
+À l’échelle d’un agent
+Épargne > investissement → capacité de financement.
+Épargne < investissement → besoin de financement.
+FBCF : Formation brute de capital fixe. Elle mesure l’investissement en actifs fixes, par exemple en bâtiments ou en équipements.
+Exemple — Un ménage
+Un ménage qui épargne et investit peu peut dégager une capacité de financement.
+Un ménage qui fait construire ou acquiert un logement neuf peut avoir un besoin de financement l’année de l’investissement.
+Attention : Flux et stock
+Le besoin de financement se mesure sur une période, en comparant l’épargne et l’investissement. Le montant de dette encore à rembourser correspond à un stock.
+Exemple — Les secteurs français
+[TABLEAU]
+## Secteur | Situation sur le graphique
+## Ménages | Principale capacité de financement
+## Administrations publiques | Besoin de financement persistant, lié au déficit public
+## Sociétés non financières | Situation variable. Besoin de financement au premier semestre 2026
+## Sociétés financières | Situation variable. Besoin de financement à partir de 2023 sur le graphique
+[/TABLEAU]
+Le taux d’épargne des ménages français :
+Avant la crise sanitaire → 14 à 15 % du revenu disponible brut.
+Pendant la crise → plus de 20 %, notamment avec les restrictions de consommation.
+Après la réouverture → de l’ordre de 17 %.
+Pourquoi parler de « fléchage de l’épargne » ?
+Épargne élevée
+→ une partie reste sur des supports liquides
+→ les projets de long terme attirent insuffisamment ces fonds
+→ recherche de dispositifs pour orienter l’épargne vers ces projets.
+Les capacités des uns peuvent couvrir les besoins des autres au sein du pays. En additionnant les soldes des secteurs résidents, on obtient la position financière de la nation vis-à-vis de l’extérieur.
+À l’échelle de la nation
+Relation simplifiée : CC = S − I
+CC → solde courant.
+S → épargne nationale.
+I → investissement national.
+S > I
+→ excédent courant
+→ capacité de financement vis-à-vis du reste du monde.
+S < I
+→ déficit courant
+→ recours net au financement extérieur, par augmentation des engagements ou diminution des avoirs extérieurs.
+Lien avec le chapitre 7 :
+[TABLEAU]
+## Partie de la balance des paiements | Contenu
+## Haut de la balance | Compte courant + compte de capital
+## Bas de la balance | Compte financier
+[/TABLEAU]
+Identité de la balance des paiements :
+Solde courant + solde du compte de capital − solde du compte financier + erreurs et omissions = 0.
+Lecture : À droite, les tendances tracées font apparaître une hausse de la capacité des ménages d’environ 3,4 points de PIB et une dégradation du solde des administrations publiques d’environ 2,8 points. À gauche, la France en 2019 présente un déficit courant, un léger excédent du compte de capital et une augmentation de ses engagements nets vis-à-vis du reste du monde.
+Idée
+Un déficit courant traduit, dans le cadre simplifié, un investissement national supérieur à l’épargne nationale. Le système financier international permet de couvrir le besoin net qui en résulte.
+Une fois le besoin identifié, il reste à choisir comment le couvrir. Pour une entreprise, ce choix détermine le coût du financement, le partage du risque et le contrôle du capital.
+### LES ENTREPRISES DISPOSENT DE PLUSIEURS MODES DE FINANCEMENT
+Sujet de dissertation : Existe-t-il un bon mode de financement de la croissance économique ?
+## Le financement interne repose sur l’autofinancement
+L’entreprise utilise ses propres ressources
+Autofinancement : Financement d’un investissement par les ressources dégagées et conservées par l’entreprise.
+Taux d’autofinancement = (épargne brute / FBCF) × 100
+Avantages :
+Pas d’intérêts ni d’échéances liés à une nouvelle dette.
+Maintien du contrôle des propriétaires en place.
+Limite :
+Il faut disposer d’une épargne suffisante. Un projet peut être rentable et rester hors de portée si l’entreprise manque de ressources internes.
+Exemple historique — Paul Bairoch
+Première révolution industrielle → environ cinq mois de salaire ouvrier pouvaient suffire à réunir le capital initial de certaines entreprises.
+L’épargne personnelle du fondateur pouvait donc permettre de démarrer une activité. À la création, elle prend la forme d’un apport.
+Deuxième révolution industrielle
+→ équipements et entreprises de plus grande taille
+→ besoins de capitaux ↑
+→ essor des grandes banques commerciales au XIXe siècle.
+L’autofinancement suppose des ressources préalables à l’échelle d’une entreprise. Les économistes divergent sur la possibilité d’étendre ce raisonnement à toute l’économie.
+Le débat oppose deux sens de causalité entre épargne et investissement
+La tradition classique et néoclassique — L’épargne précède l’investissement
+Épargne préalable
+→ offre de fonds prêtables
+→ financement de l’investissement.
+Le taux d’intérêt rapproche les projets d’épargne et d’investissement ex ante, c’est-à-dire avant leur réalisation.
+Chez Jean-Baptiste Say, la loi des débouchés repose sur l’idée que la production distribue des revenus qui permettent d’acheter les biens produits.
+Si l’épargne est remise en circulation et finance l’investissement, elle ne constitue pas une fuite durable du circuit économique. La monnaie joue surtout le rôle de véhicule des échanges. C’est le lien avec sa neutralité dans le raisonnement classique.
+Exemple — Le « théorème de Schmidt », début des années 1970
+Au début des années 1970, la hausse des coûts comprime les marges des entreprises. Helmut Schmidt insiste sur le rôle des profits dans le financement de l’investissement. Une partie des bénéfices conservés accroît l’épargne brute des entreprises, ce qui leur permet de financer davantage de projets et peut soutenir l’emploi.
+Marges des entreprises ↑
+→ profits conservés ↑
+→ épargne brute ↑
+→ capacité d’investissement ↑
+→ effets attendus sur l’emploi.
+Le raisonnement classique part de l’épargne disponible. Keynes part de la dépense initiale et suit les revenus qu’elle engendre.
+Keynes — L’investissement engendre l’épargne ex post
+Mécanisme :
+Crédit bancaire
+→ création monétaire
+→ dépense d’investissement
+→ revenus supplémentaires
+→ consommation et épargne supplémentaires
+→ effet multiplicateur.
+Dans le modèle keynésien simple en économie fermée, l’épargne supplémentaire finit par correspondre à l’investissement initial. L’égalité est réalisée ex post, après la dépense et ses effets sur le revenu.
+Lors du remboursement du principal du crédit, la monnaie scripturale correspondante est détruite.
+Idée
+Chez Keynes, le crédit peut financer la dépense initiale et l’investissement engendre, par l’effet multiplicateur sur le revenu, l’épargne correspondante ex post.
+Une entreprise dont les ressources propres sont insuffisantes peut solliciter des capitaux extérieurs. Le crédit lui permet de le faire en préservant la répartition de son capital.
+## Le financement externe peut passer par le crédit
+Le financement intermédié repose principalement sur les banques
+Crédit d’investissement → moyen ou long terme → financement d’équipements et de projets productifs.
+Crédit de trésorerie → couverture d’un décalage entre recettes et dépenses.
+Création monétaire → lorsqu’une banque commerciale accorde un crédit, elle inscrit un dépôt au compte de l’emprunteur.
+Comment se forme le taux bancaire ?
+Taux directeurs
+→ conditions de refinancement des banques et taux interbancaires
+→ influence sur les taux proposés aux emprunteurs.
+La banque tient aussi compte du risque du client et des caractéristiques du prêt.
+Prêt bonifié : Prêt accordé à un taux préférentiel pour favoriser une catégorie d’emprunteurs ou une activité.
+Exemples :
+Prêt à taux zéro sur une partie du financement immobilier de primo-accédants éligibles.
+Crédit bonifié dans la politique industrielle chinoise.
+Possibilité de taux préférentiels pour certains investissements verts.
+Mécanisme : Effet de levier positif
+Rendement du capital investi > coût de la dette
+→ la dette finance un actif qui rapporte plus qu’il ne coûte
+→ rentabilité des fonds propres potentiellement plus élevée.
+En abaissant le coût du crédit, des taux faibles rendent davantage de projets finançables. Lorsqu’ils durent, ils peuvent aussi encourager des investissements fragiles et accroître l’endettement.
+Des taux durablement faibles présentent trois risques
+Le maintien d’entreprises zombies
+Taux faibles
+→ refinancement facilité
+→ survie d’entreprises très peu rentables
+→ ressources maintenues dans des activités peu productives
+→ productivité globale potentiellement affaiblie.
+Exemple — Le Japon
+Le maintien prolongé de conditions de financement favorables est associé, dans l’exemple japonais, au risque de voir se multiplier ces entreprises dans une économie marquée par la faible croissance et les pressions déflationnistes.
+Au-delà de la survie des entreprises peu productives, l’expansion du crédit peut peser sur le niveau général des prix.
+L’inflation
+Équation quantitative de la monnaie : M × V = P × T
+M → masse monétaire.
+V → vitesse de circulation de la monnaie.
+P → niveau général des prix.
+T → volume des transactions.
+Milton Friedman : Si la vitesse de circulation est stable et que la masse monétaire augmente durablement plus vite que la production réelle, le niveau général des prix tend à augmenter.
+L’accumulation de crédits peut aussi fragiliser les emprunteurs, surtout lorsque les conditions de financement se retournent.
+Le surendettement
+Taux faibles
+→ endettement ↑
+→ exposition au refinancement ↑
+→ remontée des taux
+→ charge accrue sur les dettes à taux variable ou à renouveler
+→ risque de défaut.
+Les entreprises peuvent également obtenir certains financements auprès d’agents non financiers, par exemple au sein d’un groupe ou via des délais de paiement.
+Le financement entre agents non financiers complète le crédit bancaire
+Crédits commerciaux et avances → délais de paiement ou versements anticipés entre entreprises.
+Crédits intragroupes → prêts entre entités d’un même groupe.
+Crowdfunding → financement participatif sous forme de don, de prêt ou de prise de participation. Sa nature dépend de la forme retenue.
+Les entreprises qui accèdent aux marchés peuvent aussi lever des fonds en émettant des titres. Une action fait entrer un propriétaire au capital. Une obligation crée une créance.
+## Le financement de marché distingue les actions et les obligations
+Les actions financent l’entreprise en fonds propres
+Action : Titre de propriété représentant une fraction du capital d’une entreprise. Elle peut donner droit à des dividendes et, selon le titre, à un droit de vote.
+Avantage :
+Fonds propres ↑ sans échéance de remboursement liée à une dette nouvelle.
+Risques :
+Dilution : Les actionnaires existants qui ne souscrivent pas voient leur part du capital diminuer.
+Pression actionnariale : Les dirigeants peuvent privilégier les objectifs de rentabilité financière. La rémunération en actions cherche à rapprocher leurs intérêts de ceux des actionnaires.
+Bulle spéculative : Les anticipations de profits futurs peuvent devenir excessivement optimistes et pousser le cours à des niveaux difficiles à justifier.
+[TABLEAU]
+## Indicateur | Formule | Signification
+## ROE — Return on Equity | (Résultat net / capitaux propres) × 100 | Rentabilité comptable des fonds propres
+TSR — Total Shareholder Return | [(Cours final − cours initial + dividendes perçus) / cours initial] × 100 | Rendement global de l’actionnaire sur la période, sans réinvestissement des dividendes dans cette formule simple
+[/TABLEAU]
+Une entreprise qui souhaite préserver la répartition de son capital peut émettre des obligations. Elle doit alors rémunérer ses créanciers et rembourser sa dette selon les conditions prévues.
+Les obligations financent l’entreprise par endettement
+Obligation : Titre de créance émis par une entreprise ou une entité publique pour emprunter sur le marché.
+Taux obligataire souverain → rendement exigé sur les titres émis par un État.
+Taux obligataire corporate → rendement exigé sur les titres émis par une entreprise.
+Prime de risque → supplément de rendement demandé pour compenser le risque perçu, en comparant des titres de devise et d’échéance comparables.
+Lecture : Le schéma croise deux distinctions : interne ou externe selon l’origine de l’argent, puis fonds propres ou dette selon la nature du financement. L’autofinancement est interne. L’action est un financement externe en capitaux propres. L’obligation et le crédit bancaire sont des financements externes par dette.
+Les entreprises et les États sollicitent une partie des mêmes investisseurs. La concurrence pour ces capitaux peut modifier le coût et le volume des financements disponibles.
+Le marché des fonds prêtables permet d’expliquer l’effet d’éviction
+Le modèle :
+Offre → agents qui disposent de fonds à placer.
+Demande → agents qui souhaitent emprunter pour financer leurs dépenses.
+Rencontre de l’offre et de la demande → quantité échangée et taux d’équilibre R*.
+Mécanisme : Éviction de l’investissement privé
+Besoin d’emprunt de l’État ↑
+→ demande de fonds ↑ pour une épargne donnée
+→ taux d’intérêt ↑
+→ certains projets privés deviennent trop coûteux
+→ investissement privé ↓.
+Effet par le prix → le taux augmente.
+Effet par les quantités → certains projets ne sont plus financés.
+Débat :
+Les nouveaux classiques mettent l’accent sur la concurrence entre emprunt public et investissement privé.
+Dans une lecture keynésienne, en situation de sous-emploi, la dépense publique peut stimuler la demande et inciter certaines entreprises à investir.
+Illustration — L’IA
+Forte demande de capitaux pour certains projets d’IA
+→ concurrence accrue pour l’épargne mondiale
+→ financement potentiellement plus coûteux pour d’autres emprunteurs, y compris des États. Cet enchaînement constitue un effet d’éviction possible.
+Idée
+L’effet d’éviction désigne la réduction de certains investissements lorsque la hausse des besoins de financement d’autres agents renchérit l’accès aux capitaux. Son ampleur dépend de la conjoncture et de la capacité de l’offre de financement à augmenter.
+Crédit et marchés coexistent. Le poids de chacun varie toutefois selon l’époque, la politique monétaire et le degré d’ouverture financière.
+### DE L’ÉCONOMIE D’ENDETTEMENT AU RETOUR DES MARCHÉS FINANCIERS
+## John Hicks distingue deux configurations financières
+John Hicks (1974) :
+[TABLEAU]
+## Économie d’endettement (overdraft economy) | Économie de marchés des capitaux (auto-economy)
+## Financement externe dominé par le crédit bancaire | Financement externe dominé par l’émission de titres
+## Marchés de capitaux étroits et cloisonnés | Marchés plus intégrés
+## Épargne surtout liquide et de court terme | Épargne financière développée
+## Rôle central des banques | Rôle important des investisseurs institutionnels, notamment des fonds de pension
+[/TABLEAU]
+👉 Une économie réelle combine ces deux formes. La typologie indique laquelle prédomine.
+Lecture : Le tableau de gauche donne les critères de Hicks. Celui de droite montre que la domination du crédit bancaire entre 1945 et les années 1970 s’insère entre deux périodes où les marchés occupent une place privilégiée.
+La typologie permet de relier l’évolution des modes de financement aux transformations historiques de l’épargne, du crédit et des politiques publiques.
+## Trois périodes se succèdent
+Jusqu’aux années 1930 — Place privilégiée des marchés financiers
+Première mondialisation commerciale et financière.
+Placements et emprunts internationaux développés.
+Bancarisation des ménages encore faible et faible recours au crédit.
+Stabilité monétaire, poids des patrimoines et recherche de transmission aux héritiers favorisent l’épargne.
+La crise de 1929 et le repli des années 1930 interrompent cette dynamique. Après la guerre, la reconstruction s’appuie davantage sur le crédit bancaire.
+De 1945 aux années 1970 — Domination de l’économie d’endettement
+Bancarisation ↑
+→ monnaie scripturale ↑
+→ crédit bancaire ↑
+→ financement de la reconstruction et de la politique industrielle.
+Contrôles sur les mouvements de capitaux.
+Refinancement bancaire souple et taux souvent faibles.
+Crédit orienté vers les secteurs jugés prioritaires.
+Exemple — La France des Trente Glorieuses
+Crédits orientés ou bonifiés
+→ soutien aux champions nationaux
+→ outil de politique industrielle verticale. Ce mécanisme peut être rapproché du soutien apporté aujourd’hui à certaines entreprises chinoises.
+Pourquoi cette configuration peut-elle alimenter l’inflation ?
+Crainte de l’inflation
+→ préférence pour les placements courts
+→ crédits longs portés par des banques dont une partie des ressources est disponible à court terme
+→ risque d’illiquidité
+→ refinancement souple
+→ expansion du crédit
+→ tensions inflationnistes possibles.
+La forte demande peut en parallèle se heurter aux capacités de production. L’inflation atteint de l’ordre de 6 à 8 % dans plusieurs économies avancées à la veille des chocs pétroliers. Ceux-ci aggravent les tensions en augmentant les coûts de production. À l’international, les déficits extérieurs et l’abondance de dollars soutiennent aussi l’endettement.
+Lecture : Le schéma présente une boucle : l’inflation encourage les placements courts, la faiblesse de l’épargne longue renforce le recours aux banques, puis un refinancement souple favorise une expansion du crédit susceptible d’entretenir l’inflation.
+La lutte contre l’inflation change les conditions de financement. Les placements financiers redeviennent plus attractifs lorsque leur rémunération réelle augmente.
+Depuis les années 1980 — Retour en force des marchés
+Désinflation et hausse des taux réels pendant la transition → emprunt plus coûteux, certains placements plus attrayants.
+Partage de la valeur ajoutée plus favorable au capital.
+Déréglementation et innovations financières → circulation plus facile entre marchés et devises.
+Émission d’actions → mobilisation de ressources via les marchés, avec une dépendance moindre au crédit bancaire pour les entreprises qui y ont accès.
+Idée
+La globalisation financière des années 1980 rétablit la place centrale des marchés, déjà importante avant les années 1930, et approfondit leur intégration à l’échelle internationale.
+L’ouverture des marchés élargit l’accès aux capitaux. L’innovation et la transition écologique montrent cependant que l’abondance de l’épargne et l’utilité d’un projet ne garantissent pas son financement.
+### L’INNOVATION ET LA TRANSITION ÉCOLOGIQUE EXIGENT DES FINANCEMENTS SPÉCIFIQUES
+Deux difficultés communes :
+Montants élevés → décalage entre les besoins d’investissement et les ressources mobilisées.
+Externalités → une partie des bénéfices revient à la collectivité sans être rémunérée par le marché.
+Mécanisme :
+Rendement social > rendement privé
+→ demande de financement supérieure aux fonds que les investisseurs privés acceptent d’apporter
+→ sous-investissement possible.
+## Le financement de l’innovation exige du capital risqué et patient
+Le crédit joue un rôle central, mais reste difficile à obtenir pour certains projets
+Joseph Schumpeter : Le crédit donne à l’entrepreneur les moyens d’introduire de nouvelles combinaisons productives. La monnaie agit ainsi sur la production et la croissance.
+Pourquoi les banques sont-elles prudentes ?
+Les start-up disposent souvent de peu de revenus établis et de garanties.
+Les innovations radicales demandent parfois plusieurs années avant de dégager un rendement.
+La banque supporte le risque de défaut et doit respecter des règles prudentielles.
+Deux financements complémentaires :
+Financement public → horizon long et prise en compte des retombées collectives.
+Capital-risque → prise de participation dans de jeunes entreprises. Les gains sur les projets qui réussissent peuvent compenser les pertes sur ceux qui échouent.
+Le financement par fonds propres dépend de la profondeur du marché et de sa capacité à accompagner l’entreprise de l’amorçage jusqu’à une éventuelle cotation.
+Les États-Unis disposent de marchés plus profonds que l’Union européenne
+Ordres de grandeur :
+Capitalisation cumulée des grandes places américaines → environ 200 % du PIB américain, contre 60 à 70 % pour les références européennes évoquées.
+Marché obligataire de la zone euro → environ trois fois plus petit que le marché américain.
+Lecture : Le graphique compare 374 introductions en Bourse aux États-Unis en 2025 à 55 dans l’Union européenne. Les montants cumulés investis en capital-risque sont 13 fois plus élevés aux États-Unis en 2014–2018, puis 11 fois plus élevés en 2019–2023. L’écart concerne l’amorçage et les stades avancés. Il indique aussi que 2 % des entreprises européennes cotées ont transféré leur cotation principale aux États-Unis au cours de la décennie étudiée.
+Ratio cours/bénéfice = cours de l’action / bénéfice par action
+Le graphique montre un ratio généralement plus élevé pour le S&P 500 que pour l’Euro Stoxx 50 et le CAC 40 sur une grande partie de la période, y compris lorsque les sept grandes valeurs technologiques américaines sont retirées.
+Un ratio élevé signifie que l’investisseur paie davantage pour une unité de bénéfice actuel. Il peut refléter des anticipations de croissance, la composition sectorielle de l’indice ou la perception du risque.
+Mécanisme :
+Capital-risque abondant + marchés profonds
+→ levées de fonds plus importantes
+→ changement d’échelle des entreprises facilité
+→ attractivité accrue pour les entreprises innovantes.
+Idée
+L’écart transatlantique dans le financement de l’innovation tient à la capacité des marchés américains à fournir des fonds propres à plusieurs étapes, de l’amorçage à l’introduction en Bourse.
+La perspective de profits élevés peut attirer les capitaux vers l’innovation. Pour la transition écologique, une part des bénéfices revient à la collectivité sous forme de dommages évités.
+## La transition écologique exige de mobiliser des fonds et de réorienter les flux existants
+Les besoins sont élevés, immédiats et difficiles à comparer aux bénéfices futurs
+[TABLEAU]
+## Périmètre | Ordre de grandeur
+## Décarbonation et transition énergétique | 2 à 3 % du PIB
+## Avec la protection de la biodiversité | 3 à 4 % du PIB
+## Monde | Environ 2 500 milliards de dollars supplémentaires par an
+## Union européenne | Plus de 600 milliards d’euros supplémentaires par an jusqu’en 2030, selon le chiffrage de la Commission européenne
+## France | 70 à 100 milliards d’euros supplémentaires par an, avec le rapport Pisani-Ferry et Mahfouz comme référence
+[/TABLEAU]
+Qu’obtient-on en échange ?
+Des dégâts évités, donc des pertes de production et de revenus moins importantes.
+Des bénéfices futurs qui varient selon les scénarios. Les estimations de pertes de PIB vont de 4 à 30 % à l’horizon 2050.
+Mécanisme : Procrastination écologique
+Coûts immédiats et visibles
+→ bénéfices futurs, diffus et incertains
+→ report des investissements
+→ maintien ou accumulation des besoins.
+Les gros montants conduisent à envisager un partage du financement entre acteurs privés et publics. Chacun rencontre des obstacles propres.
+Hypothèse de financement :
+Si les besoins supplémentaires atteignent 4 % du PIB, un partage à parts égales représenterait un effort d’environ 2 points de PIB pour les acteurs privés et 2 points pour les administrations publiques. Cette hypothèse donne un ordre de grandeur des ressources à mobiliser de chaque côté.
+La mobilisation de nouveaux fonds se heurte à plusieurs contraintes
+Mobiliser l’épargne privée
+Orienter une partie de l’épargne liquide des ménages vers des placements de long terme.
+Accepter une liquidité plus faible ou un risque plus élevé.
+Attirer l’épargne internationale malgré la concurrence de l’IA ou de produits destinés à financer la défense.
+Certains projets verts offrent une rentabilité privée trop faible pour attirer les capitaux nécessaires. Leur financement dépend alors davantage des ressources publiques.
+Mobiliser des ressources publiques
+[TABLEAU]
+## Levier | Difficulté
+Impôts | Consentement à l’impôt et lien difficile à établir entre une recette et une dépense précise, compte tenu du principe général de non-affectation. Exemple : les Gilets jaunes.
+Déficit et emprunt | Dette et charge d’intérêt supplémentaires. Les marges de manœuvre diffèrent entre les pays, par exemple entre le Danemark et la France.
+Emprunt commun européen | Piste de mutualisation, avec le débat sur la gestion des dettes existantes.
+[/TABLEAU]
+Quand les financements nouveaux sont difficiles à obtenir, la question devient celle des dépenses et des investissements vers lesquels rediriger les fonds disponibles.
+La réorientation concerne trois types de flux
+Entre postes de dépenses publiques
+Transition écologique, défense et souveraineté numérique sollicitent les mêmes budgets.
+En France, les retraites représentent environ 14 % du PIB et les dépenses de santé environ 10 % du PIB : ces postes pèsent lourd dans les arbitrages.
+Dans les pays qui disposent de peu d’épargne et de marges budgétaires réduites, la réallocation interne peut rester insuffisante. Cela pose la question des transferts internationaux.
+Entre pays
+Injustice climatique :
+Pays souvent peu responsables des émissions historiques
+→ forte exposition aux dommages
+→ faibles capacités de financement de l’adaptation.
+Pays avancés → responsabilité liée aux émissions historiques.
+Grands émergents → poids actuel de leurs émissions ou de leurs activités carbonées.
+Fonds vert pour le climat → financement de l’atténuation et de l’adaptation.
+COP27 → création d’un fonds consacré aux pertes et préjudices.
+COP29 → objectif plus large d’au moins 300 milliards de dollars par an d’ici 2035 pour le financement climatique des pays en développement.
+Lecture : Les financements climatiques internationaux fournis et mobilisés selon l’OCDE passent de 58,5 milliards de dollars en 2016 à 115,9 milliards en 2022. En 2022, le public bilatéral représente 41 milliards et le public multilatéral 50,6 milliards. S’y ajoutent 21,9 milliards de capitaux privés mobilisés et 2,4 milliards de crédits à l’exportation. Le graphique de droite place le Japon, l’Allemagne et la France en tête des contributions bilatérales représentées pour 2020.
+👉 Pour évaluer le soutien réellement disponible, il faut distinguer les objectifs annoncés, les engagements pris et les sommes effectivement versées. Un décalage entre ces étapes peut retarder le financement de l’adaptation dans les pays dont les ressources propres sont limitées.
+Le transfert de fonds entre pays répond à l’inégalité des capacités de financement. La décarbonation dépend aussi des activités vers lesquelles les fonds sont dirigés.
+Entre activités brunes et activités vertes
+Banques → réduire les prêts aux activités fortement carbonées et accroître les financements verts.
+Investisseurs → accepter parfois un rendement plus faible en échange d’un bénéfice environnemental.
+Entreprises fossiles → réinvestir une partie de la rente actuelle dans de nouvelles activités. C’est l’allocation intertemporelle de la rente.
+Deux limites :
+Rentabilité : Selon Jézabel Couppey-Soubeyran, environ deux tiers des investissements verts étudiés seraient peu ou pas rentables pour un financeur privé.
+Classification : Les critères de ce qui est « vert » varient selon les pays et les instruments → risque d’écoblanchiment.
+Finance verte : Opérations financières et initiatives de régulation qui soutiennent des objectifs environnementaux, notamment la transition énergétique.
+Obligation verte (green bond) : Titre de dette dont les fonds sont affectés à des projets présentant un bénéfice environnemental.
+Lecture : La Banque de France souligne l’importance de critères transparents et de la traçabilité des fonds. La France émet en 2017 une obligation souveraine verte d’environ 7 milliards d’euros. Elle représente 14 % des montants mondiaux d’obligations vertes émis au premier semestre 2019, et Engie est alors le premier émetteur privé mondial. L’estimation de 830 milliards de dollars par an concerne le secteur énergétique à l’échelle mondiale sur 2016–2050.
+Idée
+Le financement de la transition écologique pose un problème de volume et d’allocation : il faut mobiliser des ressources importantes, puis les orienter vers des projets dont le rendement social dépasse souvent le rendement privé.
+Les projets sollicitent différents circuits de financement. Pour comprendre comment les capitaux et les risques circulent entre eux, il faut distinguer les compartiments du marché mondial.
+### LE MARCHÉ MONDIAL DES CAPITAUX EST COMPOSÉ DE SEGMENTS INTERCONNECTÉS
+## Les marchés des capitaux regroupent plusieurs compartiments
+Le marché monétaire couvre principalement le court terme
+[TABLEAU]
+## Compartiment | Fonction ou instrument
+## Marché interbancaire | Échange de liquidités entre banques
+## Marché des titres de court terme | Bons du Trésor, billets de trésorerie des entreprises, certificats de dépôt des banques
+## Marché des changes | Échange de devises, rattaché à cet ensemble
+[/TABLEAU]
+👉 Certains titres courts très liquides peuvent être assimilés à de la quasi-monnaie.
+Les opérations courtes répondent surtout à un besoin de liquidité. Les marchés financiers au sens strict accueillent notamment les titres qui financent les agents sur un horizon plus long.
+Les marchés financiers au sens strict comprennent les valeurs mobilières et les dérivés
+Le marché des valeurs mobilières
+Marché primaire
+→ émission d’actions ou d’obligations
+→ fonds versés à l’émetteur.
+Marché secondaire
+→ revente des titres déjà émis
+→ fonds versés au vendeur du titre.
+Mécanisme :
+Revente possible sur le marché secondaire
+→ liquidité du titre ↑
+→ titre plus attractif au moment de l’émission
+→ accès au financement primaire facilité.
+Les investisseurs peuvent aussi conclure des contrats pour gérer certains risques liés à ces titres, notamment ceux de change et de taux.
+Le marché des produits dérivés
+Produit dérivé : Contrat dont la valeur dépend d’un sous-jacent, par exemple une devise, un taux d’intérêt ou un titre.
+Swap de taux → échange de flux d’intérêt, par exemple à taux fixe contre taux variable.
+Swap de devises → échange de flux dans des monnaies différentes.
+Usages possibles → couverture d’un risque ou prise d’une exposition afin de rechercher un gain.
+Lecture : Le schéma présente les marchés de capitaux comme l’ensemble qui englobe marché monétaire et marchés financiers. Il situe les actions et obligations dans le compartiment des valeurs mobilières, distingue primaire et secondaire, et présente les dérivés dans une branche à part.
+Une obligation peut financer son émetteur pendant dix ans et être vendue en quelques minutes par son détenteur. La maturité et la liquidité mesurent donc deux caractéristiques distinctes.
+## Les instruments et les acteurs se distinguent par leur horizon et leur rapport au risque
+Liquidité et maturité
+Liquidité : Possibilité de transformer rapidement un actif en monnaie, avec peu de frais et sans baisse importante de son prix.
+Maturité : Durée jusqu’à l’échéance d’un titre de dette. Elle peut être mesurée à l’émission ou à une date ultérieure.
+Exemple — La dette française
+Durée de vie moyenne de la dette négociable → de l’ordre de huit ans.
+Maturité de référence pour le taux souverain → dix ans.
+La possibilité de revendre rapidement un titre relève de la liquidité. La capacité des parties à honorer la transaction relève aussi des règles du marché.
+Marchés organisés et marchés de gré à gré
+[TABLEAU]
+## Type | Fonctionnement | Risque de contrepartie
+Marché organisé | Règles communes et contrats souvent standardisés | Une chambre de compensation peut s’interposer, demander des garanties et gérer un défaut.
+Marché de gré à gré | Contrat négocié entre les parties et souvent adapté à leurs besoins | Dépend des garanties et de la solidité des parties. Certains contrats de gré à gré sont aussi compensés centralement.
+[/TABLEAU]
+Ces instruments permettent aux acteurs d’adapter leurs placements à leurs objectifs, à leurs engagements et au niveau de risque qu’ils peuvent supporter.
+Les grandes stratégies des investisseurs
+Hedge funds → recherche de rendement au moyen de stratégies variées, parfois avec levier et dérivés. Les fonds de capital-risque sont spécialisés, eux, dans la prise de participation dans de jeunes entreprises.
+Fonds souverains → gestion d’actifs appartenant à un État. Exemple : transformer une rente pétrolière actuelle en patrimoine financier disponible lorsque les recettes fossiles diminuent.
+Fonds de pension → placements destinés à couvrir les engagements futurs de retraite.
+ETF indiciels → fonds cotés qui cherchent à reproduire la performance d’un indice, par exemple le CAC 40 ou le S&P 500.
+BlackRock → exemple de grand gestionnaire de fonds, notamment d’ETF. Ordre de grandeur : plus de 15 000 milliards de dollars d’actifs sous gestion.
+Un même placement peut combiner une obligation, un achat de devises et un dérivé. Cette combinaison illustre le décloisonnement des marchés.
+## Le décloisonnement facilite à la fois le transfert et la propagation des risques
+Les opérations relient plusieurs marchés
+Décloisonnement : Effacement des barrières entre les compartiments des marchés de capitaux, qui facilite la circulation entre titres, devises et instruments.
+Exemple — La financiarisation du marché des changes
+Achat d’une obligation dans une devise étrangère
+→ exposition au risque obligataire et au risque de change
+→ achat d’un dérivé pour couvrir le change
+→ risque transféré ou redistribué entre contreparties.
+👉 L’acteur qui conserve une exposition non couverte garde une position de change ouverte.
+La couverture réduit l’exposition de celui qui l’achète. Pour apprécier le risque à l’échelle du système, il faut encore savoir quels intermédiaires le portent après le transfert.
+L’interconnexion crée trois difficultés
+Localiser les risques
+Exemple — La crise des subprimes
+Crédits immobiliers américains risqués
+→ titrisation
+→ diffusion des titres dans de nombreux portefeuilles
+→ défauts immobiliers ↑
+→ pertes et tensions de refinancement sur plusieurs marchés.
+👉 Un problème sur un segment peut se diffuser bien au-delà des emprunteurs initiaux.
+Pour suivre cette diffusion, la supervision doit disposer d’une expertise sur les produits et sur les liens entre institutions.
+Réguler des marchés complexes
+Produits techniques et opérations transfrontalières.
+Difficulté à reconstituer les expositions.
+Concurrence entre autorités publiques et entreprises financières pour recruter des spécialistes.
+Même lorsqu’un compartiment est bien identifié et surveillé, les activités peuvent se déplacer vers d’autres intermédiaires.
+Suivre le déplacement de l’activité
+Règles renforcées sur un segment
+→ modification des produits ou déplacement de certaines opérations
+→ essor de l’intermédiation financière non bancaire
+→ risques de liquidité, de levier ou d’opacité plus difficiles à suivre dans les segments moins encadrés.
+Idée
+Le décloisonnement élargit l’accès aux capitaux et multiplie les possibilités de couverture, mais il accroît aussi l’interdépendance des bilans et peut transformer un choc localisé en instabilité systémique.
+## À retenir — Les distinctions à maîtriser pour la suite
+[TABLEAU]
+## Distinction | Question à se poser
+Capacité / besoin de financement | L’épargne couvre-t-elle l’investissement ?
+Financement interne / externe | D’où viennent les ressources ?
+Fonds propres / dette | L’apporteur de fonds devient-il propriétaire ou créancier ?
+Épargne ex ante / ex post | L’épargne rend-elle l’investissement possible ou résulte-t-elle de la hausse du revenu qu’il déclenche ?
+Économie d’endettement / économie de marchés | Quel circuit domine le financement externe ?
+Primaire / secondaire | Le titre est-il émis ou revendu ?
+Liquidité / maturité | À quelle vitesse peut-on revendre le titre ? Quand arrive-t-il à échéance ?
+[/TABLEAU]
+Ces rappels permettent d’aborder trois questions : comment le marché mondial des capitaux s’est-il constitué, comment son intégration engendre-t-elle de l’instabilité et comment peut-on limiter la propagation des crises ?
+### LA FORMATION DU MARCHÉ MONDIAL ET LES AVANTAGES ATTENDUS
+Comment est-on passé de systèmes financiers nationaux encadrés par les États à un marché mondial des capitaux, et pourquoi cette ouverture a-t-elle créé de nouvelles formes d’instabilité ?
+Idée
+La globalisation financière élargit l’accès à l’épargne et multiplie les possibilités de placement. Cependant, les capitaux privilégient certains marchés et certains emprunteurs. Leur mobilité permet ainsi à des déséquilibres extérieurs de durer, tandis que le levier et l’interconnexion des acteurs accélèrent la propagation des crises.
+## La constitution du marché mondial des capitaux
+## Des systèmes financiers nationaux encadrés à l’ouverture des marchés
+Après les crises de l’entre-deux-guerres, les États limitent les mouvements de capitaux
+Les crises de l’entre-deux-guerres montrent à quel point des sorties rapides de capitaux peuvent déstabiliser une monnaie et fragiliser les banques. Dans le système de Bretton Woods, les pays combinent des changes fixes mais ajustables et une mobilité internationale des capitaux relativement limitée.
+Lien avec le triangle d’incompatibilité de Mundell :
+Changes fixes + contrôle des mouvements de capitaux → possibilité de conserver une autonomie monétaire relative.
+Pourquoi ?
+En changes fixes, une baisse des taux domestiques peut inciter les investisseurs à placer leurs fonds à l’étranger. Si ces sorties exercent une pression sur la monnaie, la banque centrale doit défendre la parité. Le contrôle des capitaux réduit cette pression et lui laisse davantage de latitude pour fixer ses taux en fonction de la situation intérieure.
+Le contrôle des capitaux s’inscrit dans une organisation plus large du financement. À l’intérieur des pays, le crédit bancaire domine et constitue un outil d’intervention publique.
+L’après-guerre est marqué par la domination de l’économie d’endettement
+John Hicks, 1974
+Le crédit bancaire domine le financement externe
+L’économie d’endettement se caractérise par trois éléments.
+La prépondérance du financement intermédié.
+Des marchés de capitaux étroits et cloisonnés.
+Une épargne surtout liquide et à court terme.
+Exemple — France, autour de 1980
+Le financement bancaire représente près de 90 % des besoins de financement dans cet ordre de grandeur historique. Ce chiffre illustre la place centrale du crédit.
+Lecture : Le schéma distingue deux configurations. Dans l’économie d’endettement, le crédit bancaire domine et les marchés sont cloisonnés. Dans l’économie de marchés de capitaux, les émissions de titres prennent une place centrale. Le tableau historique situe la domination du crédit surtout entre 1945 et les années 1970. Les marchés occupaient déjà une place importante avant les années 1930 et reviennent au premier plan à partir des années 1980.
+La place centrale des banques donne à l’État un moyen d’agir sur le volume, le prix et la destination des financements.
+L’État oriente le crédit vers les activités jugées prioritaires
+Encadrement du crédit → contrôle de la progression des prêts bancaires.
+Taux bonifiés → crédits accordés à des conditions préférentielles.
+Politique de champions nationaux → soutien à certaines grandes entreprises et filières.
+Contrôle des changes → restrictions sur des opérations financières avec l’étranger.
+De Gaulle : « La politique de la France ne se fait pas à la corbeille. »
+La corbeille désigne ici la Bourse. La formule illustre la volonté des pouvoirs publics de conserver la maîtrise des grandes orientations économiques.
+L’encadrement porte aussi sur les établissements eux-mêmes. Les banques se partagent des activités distinctes et la concurrence entre elles reste limitée.
+Les établissements bancaires sont spécialisés
+[TABLEAU]
+## Établissement | Activités dominantes
+## Banque de dépôt ou banque commerciale | Dépôts, paiements et crédits
+## Banque d’affaires ou d’investissement | Opérations sur titres, participations et financement de marché
+[/TABLEAU]
+Repères historiques :
+États-Unis, 1933 → le Glass-Steagall Act instaure une séparation entre certaines activités de banque commerciale et de banque d’investissement après la crise de 1929.
+France → tradition de spécialisation associée à la doctrine Germain, puis organisation bancaire d’après-guerre avec la loi de 1945.
+Idée
+L’économie d’endettement de l’après-guerre associe domination du crédit bancaire, spécialisation des établissements et orientation publique des financements. Elle donne à l’État des moyens d’action sur l’investissement et la politique industrielle.
+À partir des années 1970, la fin de Bretton Woods, l’inflation et l’essor des placements transfrontaliers remettent en question cette organisation.
+Les années 1970–1980 réunissent les conditions de l’ouverture financière
+Le flottement des monnaies permet de concilier ouverture financière et autonomie monétaire
+1971 → suspension de la convertibilité du dollar en or.
+1973 → généralisation du flottement entre les principales monnaies.
+Mécanisme : Triangle de Mundell
+Changes flottants + libre circulation des capitaux → autonomie monétaire possible, car le taux de change peut s’ajuster.
+Le flottement rend l’ouverture financière compatible avec l’autonomie monétaire. Les pays peuvent alors choisir de libéraliser les mouvements de capitaux tout en conservant une marge de manœuvre sur leurs taux directeurs.
+Cette évolution rend l’ouverture possible sur le plan monétaire. La montée de l’inflation fournit une raison supplémentaire de développer d’autres canaux de financement.
+La lutte contre l’inflation favorise le recours aux marchés
+Dans une économie d’endettement, l’expansion du crédit s’accompagne de création monétaire. Si la demande progresse plus vite que les capacités de production, cette expansion peut alimenter l’inflation.
+Crédit bancaire ↑
+→ création monétaire ↑
+→ demande globale ↑
+→ tensions sur les prix si l’offre peine à suivre.
+Après les chocs pétroliers, la lutte contre l’inflation devient prioritaire. Les autorités encouragent les émissions de titres afin de mobiliser davantage l’épargne existante et de réduire la dépendance au crédit bancaire.
+L’ouverture est également recherchée par les agents qui veulent placer leurs excédents et par les entreprises qui organisent leur production dans plusieurs pays.
+L’épargne et l’investissement s’internationalisent
+1. Le recyclage des pétrodollars :
+Recettes pétrolières ↑
+→ excédents des pays exportateurs
+→ possibilités de placement domestique insuffisantes
+→ dépôts ou placements auprès de banques internationales
+→ prêts à des pays en besoin de financement.
+2. L’apparition de nouveaux épargnants :
+Enrichissement des ménages
+→ accumulation d’épargne financière
+→ recherche de placements rémunérateurs
+→ diversification des portefeuilles à l’étranger.
+3. L’internationalisation des grandes entreprises :
+Décomposition des chaînes de valeur
+→ multiplication des IDE verticaux
+→ répartition de différentes étapes de production entre plusieurs pays
+→ besoin de transférer des capitaux à l’étranger.
+Ces opérations incitent les États à libéraliser les transactions inscrites dans le compte financier, au bas de la balance des paiements.
+Les épargnants, les banques et les entreprises cherchent désormais à opérer au-delà de leur marché national. Henri Bourguinat résume les transformations qui rendent cette intégration possible par les « 3D ».
+## La globalisation financière
+Les caractéristiques de la globalisation financière
+Henri Bourguinat, 1987 : Les « 3D »
+[TABLEAU]
+## Transformation | Définition
+Désintermédiation | Recul relatif du crédit bancaire au profit du financement par émission de titres.
+Déréglementation | Levée de contraintes administratives et réorganisation de la supervision prudentielle.
+Décloisonnement | Connexion des compartiments nationaux et ouverture des marchés aux opérateurs étrangers.
+[/TABLEAU]
+La désintermédiation transforme le rôle des banques
+Les entreprises peuvent lever des fonds par actions ou obligations. Les États financent leurs besoins par émission de titres de dette.
+Deux évolutions accompagnent cette progression du financement direct.
+Les investisseurs institutionnels placent l’épargne collectée auprès des ménages et des entreprises.
+Les banques conseillent les émetteurs, distribuent des titres et effectuent des placements pour leurs clients ou pour leur propre compte.
+👉 La finance directe désigne ici un financement par émission de titres. Des intermédiaires peuvent toujours participer à l’émission, acheter les titres ou les gérer pour leurs clients.
+L’essor du financement de marché suppose de revoir les règles qui limitaient le crédit, les activités des établissements et la circulation internationale des capitaux.
+La déréglementation agit à deux échelles
+À l’intérieur des pays :
+France, 1987 → fin de l’encadrement du crédit.
+Recul de certains dispositifs de bonification des taux. Des taux préférentiels pourraient toutefois être utilisés pour encourager certains investissements verts.
+Réorientation de la supervision vers des règles prudentielles, destinées à limiter les risques pour les institutions et le système financier.
+À l’international :
+Allègement des contrôles des changes et des restrictions sur les opérations financières avec l’étranger.
+D’après le FMI, environ 80 % des pays industrialisés restreignent ces transactions dans les années 1970, contre environ 20 % dans les années 1990.
+Dans les années 2000, l’ouverture est largement généralisée dans les économies avancées, avec des restrictions qui varient encore selon les pays.
+La levée des restrictions permet aux agents d’accéder à des marchés auparavant séparés. Le décloisonnement concerne à la fois les systèmes nationaux et leurs relations avec l’extérieur.
+Le décloisonnement est interne et externe
+Décloisonnement interne → connexion des marchés de titres, de taux, de changes et de produits dérivés.
+Un investisseur peut acheter une obligation en devise étrangère et utiliser un dérivé pour couvrir le risque de change ou le risque de taux.
+L’essor de la banque universelle permet à un même groupe de combiner dépôts, crédit, opérations de marché et gestion d’actifs. Deux repères illustrent ce rapprochement des activités bancaires, la loi bancaire française de 1984 et la levée de barrières majeures aux États-Unis en 1999.
+Décloisonnement externe → accès des non-résidents aux marchés nationaux et interconnexion des grandes places financières.
+Libéralisation + progrès des télécommunications
+→ transactions à distance plus rapides et moins coûteuses
+→ arbitrages internationaux facilités.
+En reliant les places et les compartiments, la globalisation rapproche le fonctionnement des marchés de celui d’un marché unique.
+L’intégration financière se traduit par une convergence des prix et une hausse des flux
+Unité de lieu → les places sont reliées électroniquement.
+Unité de temps → les places se relaient au fil des fuseaux horaires.
+Unité de produit → les mêmes instruments, ou des instruments comparables, sont négociés sur plusieurs places.
+Mécanisme : Arbitrage
+Même actif moins cher sur une place
+→ achats sur la place où il est moins cher et ventes sur l’autre
+→ réduction de l’écart de prix, compte tenu des frais et des restrictions.
+Ordres de grandeur :
+Forex → environ 9 600 milliards de dollars de transactions par jour.
+PIB mondial → environ 120 000 milliards de dollars par an.
+Ces chiffres éclairent l’ampleur des opérations financières. Le premier mesure un volume brut de transactions quotidien, dans lequel les mêmes devises peuvent être échangées plusieurs fois. Le second mesure la production annuelle. Leur rapprochement pose la question du lien entre les sphères réelle et financière.
+Idée
+Les « 3D » de Bourguinat décrivent une transformation du financement externe, du rôle des intermédiaires et de l’organisation des marchés. Leur combinaison permet aux capitaux de circuler entre des agents et des places autrefois séparés.
+Les États ont favorisé cette intégration parce qu’ils en attendaient un accès plus large au financement et une meilleure allocation de l’épargne.
+Les avantages attendus de la globalisation financière
+Les systèmes financiers permettent d’investir au-delà de l’épargne propre
+Exemple — La deuxième révolution industrielle
+Investissements plus coûteux
+→ ressources propres insuffisantes pour certains projets
+→ développement des sociétés par actions et des grandes banques commerciales
+→ mobilisation d’un plus grand volume de capitaux.
+France, 1867 → la loi sur les sociétés libéralise la constitution des sociétés anonymes.
+La prise de risque rend possibles des investissements innovants et des phases d’expansion. Elle peut aussi amplifier les pertes lorsque les projets échouent ou que les anticipations se retournent.
+L’accès au financement élargit le nombre de projets réalisables. Les marchés doivent ensuite fournir aux investisseurs des informations pour les départager.
+Les marchés fournissent de l’information et permettent de diversifier les risques
+Eugene Fama : L’efficience informationnelle
+Sur un marché informationnellement efficient, les prix des actifs intègrent l’information disponible, selon l’ensemble d’informations retenu.
+Nouvelle information
+→ révision des anticipations
+→ variation des prix
+→ signal pour les décisions de placement et d’investissement.
+Exemple — L’intelligence artificielle
+Anticipations de profits élevés
+→ demande accrue de titres liés à l’IA
+→ valorisations plus élevées
+→ levées de fonds facilitées. Si les résultats déçoivent, les cours peuvent se retourner.
+La diversification :
+Les épargnants choisissent des placements adaptés à leur horizon et à leur aversion au risque.
+La combinaison d’actifs imparfaitement corrélés limite l’exposition à une entreprise, un secteur ou un pays particulier.
+L’épargne peut ainsi être orientée vers le financement de l’économie par des instruments variés.
+L’élargissement de la base des investisseurs profite aussi aux États, qui peuvent émettre des obligations auprès de créanciers étrangers.
+Les États accèdent à davantage de capitaux et sont davantage exposés aux réactions des marchés
+Émission d’obligations souveraines
+→ achats de résidents et de non-résidents
+→ financement des déficits et renouvellement des dettes arrivant à échéance.
+Exemple — La France
+Les déficits publics persistent depuis le milieu des années 1970. L’ouverture des marchés élargit la base des créanciers, notamment aux fonds de pension et aux fonds souverains.
+[TABLEAU]
+## Dette détenue par des non-résidents | Ordre de grandeur
+## France | 55 %
+## Moyenne de référence | 30 %
+## États-Unis | 25 %
+## Japon | 13 %
+[/TABLEAU]
+Les parts dépendent de l’année et du périmètre retenus. Certains détenteurs étrangers réduisent également leurs positions en dette américaine.
+Discipline budgétaire attendue :
+Doutes sur la soutenabilité de la dette
+→ prime de risque ↑
+→ rendement exigé sur les nouvelles émissions ↑
+→ charge d’intérêt progressivement plus lourde
+→ pression sur l’État pour maîtriser son déficit.
+Principe budgétaire : Une dépense pérenne appelle une recette pérenne. Les obligations souveraines peuvent servir d’actifs sûrs, mais leur sécurité dépend de l’émetteur et de sa capacité à honorer ses engagements.
+Discipline monétaire attendue :
+Inflation supérieure à celle des partenaires
+→ risque de perte de compétitivité-prix et de dégradation du solde extérieur
+→ anticipation d’une dépréciation
+→ sorties de capitaux possibles.
+L’ouverture permet aux États et aux entreprises de solliciter une épargne plus large. Reste à savoir si cette épargne se dirige effectivement vers les économies où le capital est le plus rare.
+L’allocation internationale du capital peut financer le développement
+Raisonnement néoclassique : Rendements marginaux décroissants
+Pays riche en capital
+→ intensité capitalistique élevée
+→ rendement marginal du capital relativement faible.
+Pays moins doté en capital
+→ davantage de possibilités d’investissement inexploitées
+→ rendement marginal potentiellement plus élevé
+→ entrées de capitaux attendues.
+Exemples historiques :
+Lors de la première mondialisation, l’épargne britannique et française finance notamment des investissements en Europe centrale.
+Dans les années 1960, la Corée du Sud dispose d’une épargne domestique faible, inférieure à 10 % du PIB. Les emprunts extérieurs annuels sont de l’ordre de 10 % du PIB.
+Les États-Unis, puis le Japon, l’Allemagne et la Chine illustrent, à différentes époques, le passage vers une position de créancier à mesure que leur capacité de financement augmente.
+Mécanisme : Le cas coréen
+Épargne intérieure faible
+→ emprunts extérieurs, notamment en devises
+→ investissements productifs
+→ croissance rapide
+→ hausse de l’épargne domestique
+→ dépendance extérieure progressivement réduite.
+Une croissance rapide du PIB peut faire diminuer le ratio dette/PIB. L’endettement en devises reste toutefois exposé à une dépréciation de la monnaie nationale.
+Ces trajectoires montrent comment l’épargne extérieure peut soutenir le développement. Dans les faits, les économies déjà riches en capital continuent pourtant d’attirer une grande partie des placements.
+Le paradoxe de Lucas remet en cause la prédiction du modèle simple
+Robert Lucas, 1990
+Pourquoi les capitaux des pays riches se dirigent-ils vers les pays pauvres moins massivement que ne le prévoit la théorie ?
+Les flux Nord–Nord restent importants. Certains pays émergents excédentaires placent aussi une partie de leur épargne dans les pays avancés. Ce mouvement s’observe notamment dans les placements de portefeuille et les réserves. Les IDE répondent aussi à des décisions productives et commerciales.
+Trois explications :
+Profondeur et liquidité des marchés : Les États-Unis offrent un grand volume d’actifs liquides. Certains pays excédentaires disposent de marchés domestiques moins capables d’absorber leur épargne.
+Rendement corrigé du risque : Un taux élevé peut compenser un risque de défaut, de change ou une fragilité institutionnelle. Une fois ces risques pris en compte, l’avantage du placement peut s’effacer.
+Capital humain et externalités positives : Les infrastructures, les compétences et les connaissances déjà accumulées rendent le capital physique plus productif. Dans une logique de croissance endogène, ces complémentarités peuvent contrebalancer les rendements décroissants du capital physique.
+Idée
+Le paradoxe de Lucas montre que la rareté du capital ne suffit pas à attirer les investisseurs. Les flux financiers dépendent aussi de la qualité des institutions, de la liquidité des marchés et de la productivité que le capital peut atteindre au contact des ressources déjà accumulées.
+La globalisation transforme également ceux qui gèrent l’épargne. En concentrant les décisions de placement, de nouveaux acteurs acquièrent une influence sur les entreprises et les États.
+### LES ACTEURS INTERNATIONAUX ET LES SOURCES D’INSTABILITÉ
+Des acteurs financiers et non financiers prennent une dimension internationale
+Les investisseurs institutionnels concentrent la gestion de l’épargne
+Épargne individuelle
+→ gestion collective
+→ détention de titres à grande échelle
+→ concentration du pouvoir actionnarial.
+Principaux acteurs :
+Fonds de pension → gestion de l’épargne-retraite dans les systèmes par capitalisation, notamment dans les pays anglo-saxons.
+Compagnies d’assurance → placement des primes pour couvrir leurs engagements futurs.
+Sociétés de gestion → gestion collective de portefeuilles pour le compte d’investisseurs.
+Dominique Plihon, Les capitalismes contemporains, 2025
+Selon Plihon, les investisseurs institutionnels détiennent plus de 50 % des actions en France et aux États-Unis. Environ un tiers des sociétés du CAC 40 sont détenues majoritairement par des investisseurs étrangers. Il cite TotalEnergies et BNP Paribas. Les opérations concernant Lafarge, Alcatel-Lucent et les activités énergétiques d’Alstom illustrent aussi l’internationalisation du contrôle de groupes français ou de certaines de leurs activités.
+La concentration de l’actionnariat permet aux investisseurs de peser davantage sur les dirigeants. Plihon relie cette évolution au passage du capitalisme fordiste au capitalisme actionnarial.
+Le capitalisme actionnarial transforme les objectifs et la gouvernance de l’entreprise
+[TABLEAU]
+## Dimension | Capitalisme fordiste | Capitalisme financier
+## Rapport capital-travail | Compromis salarial et partage des gains de productivité | Individualisation des salaires, flexibilité et poids accru des actionnaires
+Place de l’État | État-providence et politiques macroéconomiques coordonnées | Régulation accrue par le marché et primauté de la politique monétaire dans la lecture de Plihon
+## Système financier | Crédit bancaire et financement administré | Marchés libéralisés et mondialisés
+## Insertion internationale | Priorité au marché intérieur et ouverture modérée | Ouverture croissante et intensification de la concurrence
+[/TABLEAU]
+Stakeholders → parties prenantes de l’entreprise, dont les salariés, les actionnaires et les usagers.
+Shareholders → actionnaires.
+Valeur actionnariale → valeur créée pour les actionnaires par l’appréciation des titres et les revenus qui leur sont distribués.
+Trois principes de gouvernance chez Plihon :
+Transparence → droits d’information et de contrôle renforcés pour les actionnaires.
+Pression des OPA → l’affaiblissement des protections anti-OPA accroît la possibilité d’un rachat suivi d’un changement de direction.
+Rémunération indexée sur le cours → actions et stock-options pour rapprocher les intérêts des dirigeants de ceux des actionnaires.
+Deux types de stratégies :
+Productives → recentrage sur le cœur de métier, externalisation des services et délocalisation de certaines étapes de production.
+Financières → distribution de dividendes et rachats d’actions. Lorsque les titres rachetés sont annulés, le bénéfice par action peut augmenter à bénéfice total donné.
+Limite : Le court-termisme
+Pression sur les résultats boursiers immédiats
+→ préférence pour les décisions dont les effets sont rapidement visibles
+→ risque de reporter des investissements productifs à long terme.
+Plihon mobilise les affaires Enron et WorldCom, ainsi que Vivendi Universal et France Télécom, pour discuter les limites de cette gouvernance.
+Lecture : Le tableau associe le compromis salarial fordiste à un financement dominé par les banques. Le capitalisme financier combine marchés mondialisés, gestion collective de l’épargne et pouvoir accru des actionnaires. Le texte de Plihon montre comment cette évolution change les priorités de l’entreprise et les marges de manœuvre des États.
+Les changements de gouvernance affectent aussi le partage de la valeur ajoutée. À l’échelle de l’économie, ils posent la question du soutien à la consommation.
+Le capitalisme actionnarial peut alimenter des déséquilibres sociaux et financiers
+Premier mécanisme : Mise en concurrence internationale
+Mobilité du capital ↑
+→ possibilité de déplacer les investissements et certaines activités
+→ mise en concurrence des travailleurs et des systèmes fiscaux et sociaux
+→ pression sur les salaires, la protection sociale ou la fiscalité.
+La mobilité des capitaux accroît aussi la sensibilité des politiques économiques à la réaction des investisseurs. Plihon prend l’exemple de la France, dont une part importante de la dette est détenue par des non-résidents.
+Deuxième mécanisme : Partage de la valeur ajoutée et demande
+Salaires d’une partie des ménages progressant moins vite que la productivité
+→ consommation fragilisée
+→ risque de débouchés insuffisants
+→ recherche d’un autre soutien à la demande.
+[TABLEAU]
+## Pays | Soutien à la demande
+États-Unis | Développement du crédit aux ménages. L’endettement immobilier de ménages fragiles contribue à la crise des subprimes et à la crise de 2008.
+France | Rôle des revenus de transfert dans le soutien au revenu disponible et à la consommation.
+[/TABLEAU]
+Lecture : Plihon relie déréglementation, innovations technologiques et accumulation d’épargne à l’essor des marchés. Le schéma montre ensuite comment la concentration de l’actionnariat transforme les rapports salariaux et peut accroître les inégalités et la volatilité des revenus. L’instabilité qui en résulte renforce le besoin de coordination entre les États et de régulation publique.
+L’internationalisation transforme aussi les établissements financiers eux-mêmes. La concentration bancaire leur donne accès à davantage de marchés, mais augmente les conséquences possibles de leur défaillance.
+La concentration bancaire fait apparaître des établissements « too big to fail »
+Pourquoi rechercher une taille critique ?
+S’implanter dans plusieurs pays.
+Proposer davantage de produits et de services.
+Répartir les risques entre plusieurs activités.
+Financer de grandes opérations internationales.
+Too big to fail : Un établissement est dit too big to fail lorsque sa défaillance menace le fonctionnement du système financier en raison de sa taille, de ses interconnexions ou de la difficulté à remplacer ses services.
+Exemple — Crise de la dette mexicaine, 1982
+Difficultés de paiement du Mexique
+→ pertes potentielles pour des banques américaines très exposées
+→ risque de contagion
+→ intervention des autorités pour préserver la stabilité financière.
+Paul Volcker préside alors la Réserve fédérale.
+Mécanisme : Aléa moral
+Sauvetage anticipé
+→ pertes potentiellement supportées en partie par la collectivité
+→ incitation à prendre davantage de risques.
+Aléa moral : Un agent peut modifier son comportement après la mise en place d’une protection lorsque ses actions sont imparfaitement observables et qu’il ne supporte qu’une partie des conséquences de ses décisions.
+Aux côtés des banques et des investisseurs privés, les États peuvent aussi agir directement sur les marchés en investissant une partie de leur patrimoine à travers des fonds souverains.
+Les fonds souverains associent objectifs patrimoniaux et stratégiques
+Fonds souverain : Véhicule d’investissement détenu ou contrôlé par un État. Il peut être alimenté par des rentes de matières premières, des excédents extérieurs durables ou des réserves accumulées.
+[TABLEAU]
+## Logique | Objectif | Exemple
+## Patrimoniale | Transformer une recette présente en revenus futurs | Fonds souverain norvégien, investi notamment dans des sociétés cotées et dans l’immobilier
+Stratégique | Diversifier l’économie, sécuriser des capacités ou acquérir des compétences | Investissements chinois à vocation stratégique et financements souverains dans les technologies
+[/TABLEAU]
+Ordres de grandeur :
+Environ 179 fonds et plus de 16 000 milliards de dollars d’actifs.
+Sur une vingtaine d’années, leur nombre aurait été multiplié par environ sept, et leurs actifs par plus de cinq.
+Parmi les 2 000 plus grandes entreprises mondiales, la part des entreprises à participation publique dominante serait passée d’environ 10 % à 20 % sur une vingtaine d’années.
+Pourquoi investir dans l’IA, les biotechnologies et les technologies vertes ?
+Souveraineté et diversification → sécuriser des activités stratégiques et préparer l’après-pétrole.
+Leadership technologique → financer des innovations dont le développement exige beaucoup de capitaux et dont les revenus sont parfois éloignés.
+Besoins initiaux élevés + retour sur investissement lointain
+→ besoin de capital patient
+→ rôle possible des fonds souverains.
+Les investissements de capitaux liés au Qatar dans Anthropic et aux Émirats arabes unis dans OpenAI illustrent l’attrait de l’IA. L’IA est une innovation à usage général, susceptible de transformer de nombreux processus productifs.
+Certains fonds immobilisent du capital sur de longues périodes. D’autres utilisent des instruments qui leur permettent d’accroître rapidement leur exposition aux variations de prix.
+Les hedge funds utilisent des stratégies qui peuvent amplifier leur exposition au risque
+Hedge fund : Fonds d’investissement destiné principalement à des investisseurs institutionnels et à des clients fortunés. Ses stratégies peuvent mobiliser les instruments suivants.
+[TABLEAU]
+## Instrument | Principe
+## Produits dérivés | Contrats dont la valeur dépend d’un sous-jacent, par exemple une devise, un taux ou une action
+## Vente à découvert | Position qui peut dégager un gain si le prix baisse et une perte s’il monte
+## Effet de levier | Utilisation de l’emprunt ou de certains instruments pour obtenir une exposition supérieure au capital engagé
+[/TABLEAU]
+Mécanisme :
+Levier ↑
+→ exposition accrue pour les mêmes fonds propres
+→ amplification des gains et des pertes.
+Lecture : Le graphique recense environ 30 000 hedge funds fin 2022, dont plus de 65 % aux États-Unis. Elle indique plus de 5 000 milliards de dollars d’actifs fin 2024 et une performance moyenne d’environ 10 % en 2024. Ce rendement correspond à la moyenne observée pour cette année.
+Les hedge funds appartiennent à un ensemble beaucoup plus large d’intermédiaires non bancaires. L’enjeu est de comprendre comment leurs pertes peuvent se transmettre aux autres acteurs financiers.
+Le développement de la finance de l’ombre
+L’intermédiation financière non bancaire diversifie les circuits de financement
+Intermédiation financière non bancaire (IFNB) : Ensemble d’activités de collecte, de placement et d’octroi de financements exercées par des acteurs extérieurs au système bancaire traditionnel. La notion est associée à l’ancienne appellation shadow banking.
+Principaux acteurs et activités :
+Assureurs, fonds de pension et sociétés de financement.
+Fonds monétaires, obligataires, d’actions et fonds cotés.
+Hedge funds, fonds de capital-risque et fonds immobiliers.
+Organismes de titrisation, qui regroupent des créances et émettent des titres adossés à ces créances.
+Lecture : En 2024, l’IFNB au sens large représente 256 800 milliards de dollars sur 503 700 milliards d’actifs financiers, soit environ 51 % du total. Les « autres intermédiaires financiers » représentent 169 400 milliards. Le périmètre large inclut les assureurs et les fonds de pension.
+La taille de l’IFNB explique l’attention des superviseurs. Les fragilités dépendent surtout de la manière dont les intermédiaires obtiennent leurs ressources et financent leurs positions.
+La transformation de maturité, la transformation de liquidité et le levier amplifient les risques
+Transformation de maturité :
+Financement à court terme
+→ prêts ou placements à long terme
+→ risque de ne plus pouvoir renouveler les ressources.
+Transformation de liquidité :
+Retraits possibles à bref délai + actifs difficiles à vendre
+→ demandes de retrait ↑
+→ ventes forcées
+→ baisse des prix.
+Effet de levier :
+Exposition supérieure aux fonds propres
+→ pertes amplifiées
+→ désendettement rapide
+→ ventes forcées et nouvelles pertes possibles.
+Ces mécanismes ont aggravé la crise de 2008.
+Les règles de Bâle visent les banques. Les intermédiaires non bancaires relèvent de cadres différents selon leurs activités et leur juridiction. Les superviseurs surveillent notamment les obligations déclaratives, la transparence des structures et leurs liens éventuels avec des juridictions à risque.
+Une opération peut avoir lieu hors du système bancaire traditionnel tout en exposant des banques qui prêtent au fonds, détiennent ses titres ou lui vendent des dérivés.
+Les liens avec les banques peuvent transformer des pertes locales en crise systémique
+Pertes d’un fonds
+→ baisse de la valeur de ses actifs ou difficulté de remboursement
+→ pertes pour ses créanciers et contreparties
+→ fragilisation des bilans bancaires
+→ restriction possible du crédit.
+Ordre de grandeur indicatif : Environ 20 % pour les expositions bancaires considérées.
+Idée
+Le risque systémique lié à l’intermédiation non bancaire tient à la combinaison du levier, du financement à court terme et des interconnexions. Une perte initialement concentrée dans un fonds peut alors fragiliser ses créanciers et ses contreparties.
+L’essor du levier et de la spéculation s’inscrit dans une évolution plus longue. Bourguinat distingue trois stades dans le développement de la finance internationale.
+Bourguinat distingue trois stades de la finance internationale
+[TABLEAU]
+## Stade | Mécanisme dominant | Illustration
+Économie internationale d’endettement | Les grandes banques prêtent au-delà des frontières et recyclent les excédents | Pétrodollars et crise de la dette mexicaine en 1982
+Économie internationale de marchés financiers | Entreprises et États émettent des titres achetés par des investisseurs internationaux | Essor des actions, des obligations et du capitalisme actionnarial
+Économie internationale de spéculation | Les opérateurs prennent position sur les prix futurs, parfois en s’endettant | Levier, dérivés et retournements de flux de portefeuille
+[/TABLEAU]
+Pierre-Noël Giraud, Le Commerce des promesses
+La valeur d’un actif financier dépend des revenus futurs attendus. Lorsque les anticipations changent, sa valeur peut se modifier rapidement. Le crédit amplifie cette variation lorsqu’il sert à financer des positions plus importantes que les fonds propres disponibles.
+Mécanisme : Spéculation à crédit
+Anticipation de gains
+→ emprunt
+→ exposition accrue
+→ baisse du prix de l’actif
+→ pertes amplifiées
+→ ventes forcées
+→ nouvelle baisse possible.
+Évolution des flux financiers après 2008 :
+Les IDE, généralement plus longs, résistent relativement mieux que certains flux de portefeuille à court terme.
+À partir de 2018, les investissements de portefeuille remontent, dans un contexte de retour des déséquilibres extérieurs mondiaux.
+La liberté des capitaux devait mieux répartir l’épargne et faciliter les ajustements. Elle permet aussi de financer longtemps des déséquilibres et d’en accélérer la correction lorsque les capitaux se retirent.
+## La globalisation financière a généré de l’instabilité financière
+Pourquoi la libre circulation des capitaux, censée faciliter l’ajustement des économies, permet-elle à certains déséquilibres de durer et expose-t-elle les pays à des crises de change et de dette souveraine ?
+Idée
+La globalisation financière a élargi l’accès au financement de marché. Elle a aussi été perçue comme un moyen de limiter la dépendance au crédit bancaire et les pressions inflationnistes associées à l’économie d’endettement. Toutefois, les capitaux étrangers peuvent financer un déficit pendant plusieurs années, puis se retirer brutalement. Le risque est particulièrement élevé lorsque les dettes sont libellées en devises.
+L’autorégulation attendue par les prix
+Les pays en capacité de financement peuvent placer leur épargne à l’étranger. Les pays en besoin de financement peuvent accéder à des ressources au-delà de leur épargne domestique.
+Dans l’approche libérale de l’autorégulation, deux prix doivent faciliter l’ajustement.
+[TABLEAU]
+## Prix | Ajustement attendu
+Taux de change, en régime flottant | Une dépréciation peut améliorer la compétitivité-prix et contribuer au redressement du compte courant.
+Taux d’intérêt | Une variation des rendements modifie l’attractivité des placements et le coût de l’emprunt, ce qui agit sur les flux financiers.
+[/TABLEAU]
+L’effet du change dépend de la réaction des volumes exportés et importés. L’effet du taux d’intérêt dépend de la confiance des investisseurs et de la capacité du débiteur à supporter une charge plus élevée.
+Puisque ces ajustements peuvent être lents ou insuffisants, des déficits et des excédents courants persistent. Leur diagnostic dépend de ce qui les fait apparaître.
+## La persistance des déséquilibres extérieurs mondiaux
+Le solde courant résulte des positions de financement du secteur privé et du secteur public
+L’équation macroéconomique fondamentale en économie ouverte
+Rappel : CC = S − I
+CC → solde courant.
+S → épargne nationale.
+I → investissement national.
+Dans le cadre simplifié :
+CC < 0
+→ l’investissement dépasse l’épargne nationale
+→ besoin de financement vis-à-vis du reste du monde.
+CC = (S − I) + (T − G)
+CC → solde des transactions courantes.
+S − I → épargne privée moins investissement privé.
+T − G → recettes publiques moins dépenses publiques, dans cette présentation simplifiée.
+Signification économique :
+Capacité ou besoin de financement de la nation = capacité ou besoin de financement des agents privés + capacité ou besoin de financement des administrations publiques.
+👉 Dans la version simplifiée, on écrit X − M = (S − I) + (T − G). Pour analyser le compte courant complet, il faut ajouter au solde des échanges de biens et services les revenus primaires et secondaires nets reçus du reste du monde.
+[TABLEAU]
+## Configuration | Mécanisme | Exemple
+Déficit privé + déficit public | Les besoins de financement s’additionnent | États-Unis. Investissement privé supérieur à l’épargne privée et déficit public important.
+Excédent privé supérieur au déficit public | La capacité de financement privée couvre le déficit public et laisse un excédent à placer à l’étranger | Chine, Allemagne ou Danemark, selon la période.
+Excédent privé proche du déficit public | Les deux soldes se compensent en grande partie | France. Exemple d’un déficit courant d’environ 11 milliards d’euros, inférieur à 1 % du PIB.
+[/TABLEAU]
+Idée
+Un déficit public peut coexister avec un excédent courant lorsque la capacité de financement des agents privés dépasse le besoin de financement des administrations publiques.
+L’équation permet de repérer l’origine du solde national. À l’échelle mondiale, il faut aussi identifier les économies qui fournissent les ressources aux pays déficitaires.
+Les capacités et les besoins de financement sont en miroir
+Pays excédentaires
+→ épargne supérieure à l’investissement
+→ acquisition d’actifs étrangers ou octroi de prêts
+→ financement des pays déficitaires.
+Le besoin de financement d’un pays peut être couvert parce que des créanciers acceptent de lui fournir des ressources. La capacité à obtenir ces ressources dépend du rendement attendu, du risque et de la confiance des investisseurs.
+À l’échelle mondiale, les excédents courants ont pour contrepartie les déficits courants, sous réserve des écarts statistiques.
+La coexistence de déficits et d’excédents est donc inhérente aux échanges internationaux. Pour juger un déséquilibre, il faut en examiner l’origine et ses conséquences.
+Le signe du solde courant ne suffit pas à établir un diagnostic
+Un déficit courant peut refléter une fragilité ou un effort d’investissement
+[TABLEAU]
+## Origine du déficit | Mécanisme
+Faible compétitivité | Difficultés de prix, de qualité ou de gamme → exportations insuffisantes.
+Dépendance aux importations | Importations difficilement substituables, par exemple d’énergie → hausse de la facture si les prix mondiaux augmentent.
+Revenus du capital versés à l’étranger | Intérêts et dividendes versés aux non-résidents supérieurs aux revenus reçus → dégradation du solde des revenus primaires.
+Investissement dynamique | Investissement productif supérieur à l’épargne disponible → besoin de financement extérieur.
+[/TABLEAU]
+Insuffisance des exportations :
+Compétitivité-prix faible → produits relativement chers par rapport aux concurrents.
+Compétitivité hors prix faible → difficultés liées à la qualité, à la gamme, à l’innovation ou à l’adaptation de l’offre.
+Exportations insuffisantes
+→ moindres recettes extérieures
+→ dégradation possible du compte courant.
+Exemple — Dépendance énergétique
+Énergie surtout importée + hausse de son prix mondial
+→ facture d’importation ↑ à volumes donnés
+→ solde commercial dégradé
+→ pression sur le solde courant.
+La situation révèle une dépendance stratégique lorsque le pays dispose de peu de solutions pour diversifier ses fournisseurs ou substituer une production domestique à ces importations.
+Revenus du capital versés à l’étranger :
+Engagements envers les non-résidents ↑
+→ intérêts et dividendes versés à l’étranger ↑
+→ solde des revenus primaires potentiellement dégradé.
+Exemple — Dette française détenue par un non-résident
+Achat de l’obligation → opération enregistrée au compte financier.
+Intérêts versés au détenteur étranger → paiement enregistré au compte courant, parmi les revenus primaires.
+Pour établir le solde, on tient également compte des intérêts et dividendes que les résidents français reçoivent de leurs placements à l’étranger.
+Projets productifs nombreux
+→ investissement ↑
+→ épargne intérieure insuffisante
+→ apport de capitaux étrangers
+→ déficit courant possible.
+Exemple — La Corée du Sud
+L’épargne extérieure a permis de financer une partie du développement. La question de la soutenabilité dépend alors des revenus futurs générés par l’investissement et des conditions d’emprunt, en particulier de la maturité et de la devise de la dette.
+Quand le financement devient-il difficile ?
+Instabilité politique, corruption ou institutions fragiles → confiance des créanciers ↓ → achats de titres souverains ↓ ou prime de risque ↑.
+Faible rentabilité du capital privé → investissements étrangers moins attractifs. Des infrastructures insuffisantes, un manque d’innovation ou une surproduction peuvent expliquer cette faible rentabilité.
+L’importance de l’investissement explique une partie du déficit. La démographie et le niveau de développement influencent également l’épargne disponible.
+La démographie influence l’épargne nationale
+Albert Ando et Franco Modigliani : Théorie du cycle de vie
+Jeunesse → revenus et épargne généralement faibles, recours possible à l’emprunt.
+Vie active → accumulation d’épargne pour la retraite.
+Retraite → utilisation possible du patrimoine accumulé.
+Application aux nations :
+Population comptant beaucoup d’actifs en phase d’accumulation
+→ épargne nationale potentiellement élevée
+→ placements à l’étranger si l’épargne dépasse l’investissement.
+Part croissante de retraités qui puisent dans leur patrimoine
+→ épargne nationale potentiellement plus faible
+→ moindre capacité à placer des fonds à l’étranger.
+À l’échelle du pays, le résultat dépend du stade du vieillissement, de la proportion d’actifs et de retraités ainsi que du système de retraite. Une économie qui accumule de l’épargne en préparation du vieillissement peut placer une partie de cet excédent à l’étranger.
+Limite du raisonnement : Le Japon, l’Allemagne et la Corée du Sud peuvent rester excédentaires malgré le vieillissement de leur population. Le cas coréen est illustré par un excédent courant de l’ordre de 6 % du PIB. Le système de retraite, l’épargne de précaution et le niveau d’investissement influencent aussi le résultat.
+La structure de l’épargne aide à comprendre pourquoi un pays dégage un excédent. Il reste à déterminer si cet excédent traduit une économie compétitive ou une demande intérieure insuffisante.
+Un excédent courant peut être favorable ou révéler un déséquilibre interne
+Lecture favorable :
+Exportations dynamiques → compétitivité-prix ou hors prix → maintien ou gain de parts de marché.
+Importations limitées parce que l’offre domestique répond à la demande → dépendance extérieure réduite sur certains biens.
+Capacité de financement → achat d’actifs étrangers → intérêts et dividendes futurs → amélioration possible du solde des revenus.
+En changes flottants, un excédent courant peut contribuer à une appréciation de la monnaie, selon l’évolution des flux financiers. Une monnaie plus forte réduit le prix des actifs étrangers en monnaie nationale et peut faciliter des IDE sortants. Un investisseur étranger qui anticipe cette appréciation peut également espérer un gain de change sur ses placements dans le pays.
+Lecture préoccupante :
+Sous-investissement → épargne peu utilisée dans le pays → excédent courant → affaiblissement possible de la croissance potentielle.
+Consommation faible → demande domestique insuffisante → débouchés recherchés à l’étranger.
+Dépenses publiques contraintes → demande et investissement publics potentiellement limités, notamment lorsque les règles budgétaires réduisent les marges de manœuvre. L’Allemagne illustre le débat sur le frein à l’endettement et le financement de l’investissement.
+Lorsqu’il repose sur une rente ou un secteur exportateur dominant, l’excédent peut aussi révéler une forte dépendance aux prix mondiaux.
+Idée
+Un excédent courant est favorable lorsqu’il reflète la compétitivité des entreprises et une capacité à accumuler des actifs à l’étranger. Il peut aussi révéler une demande intérieure insuffisante ou un sous-investissement qui pèse sur la croissance future.
+Idée — Dissertation sur les déséquilibres extérieurs
+Le diagnostic d’un déséquilibre extérieur dépend de son origine, de l’usage des capitaux et des conditions de financement. Un déficit peut soutenir le développement s’il finance des investissements productifs. Un excédent peut refléter une forte compétitivité ou révéler une insuffisance de la demande et de l’investissement domestiques.
+Le diagnostic exige donc de comparer le solde observé à ce que l’on peut attendre compte tenu des caractéristiques du pays. C’est l’objet de l’évaluation du FMI.
+Le FMI distingue les déséquilibres compatibles avec les fondamentaux des déséquilibres excessifs
+FMI, External Sector Report 2026, évaluation de l’année 2025
+Le FMI estime une norme de solde courant à partir des fondamentaux de l’économie, notamment la démographie, le niveau de développement et les caractéristiques de l’épargne et de l’investissement. Cette estimation tient aussi compte des politiques économiques jugées souhaitables. Le solde observé est ajusté des effets conjoncturels avant la comparaison.
+Écart de solde courant = solde courant corrigé des effets conjoncturels − norme estimée
+[TABLEAU]
+## Évaluation | Exemples
+Position extérieure globalement conforme | France, avec un solde proche de l’équilibre, et zone euro, malgré un excédent légèrement supérieur à sa norme.
+Position extérieure plus forte que ne le justifient les fondamentaux | Allemagne, Chine, Singapour, Corée du Sud, Japon et plusieurs pays d’Europe du Nord.
+Position extérieure plus faible que sa norme | États-Unis, ainsi que plusieurs autres économies, dont le Royaume-Uni et le Canada.
+[/TABLEAU]
+Lecture : Le bleu foncé indique une position extérieure plus forte que sa référence, les tons orange et rouge une position plus faible. Les écarts excessifs se creusent de nouveau en 2025, principalement sous l’effet des États-Unis et de la Chine. La France se rapproche de la zone « globalement conforme ». La comparaison entre la zone euro et l’Allemagne montre qu’un résultat agrégé peut masquer des écarts entre pays membres.
+Un déficit courant peut être compatible avec les fondamentaux d’un pays. S’il persiste, il faut également suivre ce qu’il change dans le patrimoine extérieur du pays et dans sa dépendance au financement étranger.
+Un déficit durable peut dégrader la position extérieure nette et exposer à un sudden stop
+La position extérieure nette mesure un stock
+Position extérieure nette = avoirs des résidents à l’étranger − engagements des résidents envers les non-résidents
+[TABLEAU]
+## Indicateur | Ce qu’il mesure
+Balance des paiements | Les flux d’opérations entre résidents et non-résidents sur une période.
+Position extérieure nette (PEN) | La valeur nette du stock d’actifs et de passifs extérieurs à une date donnée.
+[/TABLEAU]
+Déficits courants répétés
+→ accroissement des engagements extérieurs ou réduction des avoirs à l’étranger
+→ dégradation possible de la PEN.
+👉 La PEN varie aussi sous l’effet de la valorisation des stocks. Une hausse du prix des titres ou un mouvement de change peut modifier la valeur des actifs et passifs déjà détenus.
+Exemple — France
+PEN d’environ −27 % du PIB en 2024, puis −30 % en 2025.
+−35 % du PIB → seuil indicatif d’alerte utilisé dans la surveillance européenne des déséquilibres macroéconomiques.
+Le poids des engagements est une première donnée. Le coût de ces engagements et le rendement des avoirs détenus à l’étranger déterminent aussi les revenus que le pays reçoit ou verse.
+Les États-Unis bénéficient d’un privilège financier lié au dollar
+Mécanisme : Privilège exorbitant
+Demande internationale de titres sûrs en dollars
+→ financement américain à des conditions favorables
+→ écart de rendement entre les avoirs américains à l’étranger et les engagements envers les non-résidents.
+Les États-Unis émettent notamment des obligations du Trésor, recherchées pour leur liquidité et leur sécurité perçue.
+Les résidents américains détiennent aussi des actions et des IDE à l’étranger, dont la rémunération moyenne peut être plus élevée.
+L’avantage associé à ce différentiel est estimé, selon Kenneth Rogoff, entre 0,5 et 1 % du PIB.
+L’avantage de rendement soutient le solde des revenus. Les effets de valorisation peuvent également amortir l’incidence des déficits sur la PEN. Malgré ces avantages, la PEN américaine s’est dégradée jusqu’à un ordre de grandeur voisin de −90 % du PIB.
+Une moindre demande officielle de titres en dollars et des primes de risque plus élevées pourraient renchérir le financement américain et réduire cet avantage.
+Les États-Unis disposent d’une base mondiale d’investisseurs. Pour une économie dont le financement extérieur est plus fragile, un retournement de confiance peut imposer un ajustement beaucoup plus rapide.
+Un sudden stop impose un ajustement brutal
+Sudden stop : Chute brutale des entrées de capitaux étrangers. Elle peut s’accompagner d’une fuite de capitaux lorsque les investisseurs retirent également les fonds déjà placés.
+[TABLEAU]
+## Régime de change | Mécanisme en cas de reflux des capitaux
+Changes fixes | Pression à la baisse sur la monnaie → vente de réserves de change pour maintenir la parité → dévaluation ou abandon de l’ancrage si la défense devient trop coûteuse.
+Changes flottants | Dépréciation → hausse du coût en monnaie nationale des dettes en devises → bilans fragilisés → confiance potentiellement affaiblie.
+[/TABLEAU]
+Pourquoi l’effet est-il récessif ?
+Financement extérieur ↓ → crédit, investissement et demande ↓.
+Taux d’intérêt ↑ pour tenter de retenir les capitaux → activité intérieure pénalisée.
+Si le taux de change est maintenu, une baisse des prix ou des coûts intérieurs peut être recherchée pour restaurer la compétitivité. C’est la dévaluation interne.
+Si la monnaie baisse et que la dette est en devises → poids de l’endettement ↑ → risque de crise bancaire ou souveraine.
+Lecture : Le graphique du CEPII compare les pertes de PIB estimées pendant les deux années qui suivent différents épisodes. L’Argentine est le cas le plus marqué de l’échantillon, avec une perte estimée supérieure à 25 %. Ce chiffre mesure une perte de production associée à l’épisode selon la méthode du graphique.
+Pourquoi les pays sont-ils inégalement exposés ?
+[TABLEAU]
+## Économies avancées | Économies émergentes ou en développement
+Titres souvent liquides et de qualité, marchés profonds, activités innovantes et débouchés intérieurs attractifs | Monnaie moins utilisée internationalement et recours plus fréquent à la dette en devises
+IDE attirés par le marché intérieur, la réindustrialisation ou le tariff jumping, qui consiste à produire sur place pour éviter des droits de douane | Vulnérabilité accrue à une remontée des taux étrangers, à une rumeur ou à un doute sur les institutions
+Capacité souvent plus forte à emprunter en monnaie nationale | Dépréciation → dette en devises plus lourde en monnaie nationale → risque de sorties supplémentaires
+[/TABLEAU]
+👉 Le dollar représente un ordre de grandeur d’environ 60 % des prêts internationaux, selon le périmètre retenu. Le risque est particulièrement élevé lorsque les débiteurs gagnent leurs revenus en monnaie nationale et doivent rembourser en dollars.
+Un arrêt des financements peut plonger un pays en récession. Lorsque plusieurs grandes économies accumulent des déséquilibres liés entre eux, le risque devient collectif.
+La réouverture des déséquilibres mondiaux pose un problème de coordination
+Les déséquilibres se creusent de nouveau et les flux changent de composition
+Hélène Rey et al., The New Global Imbalances, CEPR, avril 2026
+Après 2008 → réduction d’une partie des déséquilibres courants.
+À partir du milieu des années 2010 → réouverture progressive.
+Depuis 2018 → la somme des excédents courants augmente d’environ 25 % et celle des déficits courants d’environ 35 %. Les États-Unis occupent une place centrale parmi les économies déficitaires.
+Lecture : Le graphique de gauche mesure des flux courants en pourcentage du PIB mondial. Il montre un pic avant 2008, suivi d’une baisse puis d’une remontée. Le graphique de droite mesure des stocks, les positions extérieures nettes. Il fait apparaître un écart croissant entre créanciers et débiteurs nets, avec un poids marqué de la position américaine.
+Ce qui change dans le financement :
+Poids croissant des flux privés et des intermédiaires financiers non bancaires.
+Les banques centrales achètent notamment des titres sûrs pour constituer leurs réserves, tandis que des investisseurs de long terme les détiennent pour répondre à leurs engagements futurs. La montée des gestionnaires privés et des placements en actions rend une partie des flux plus sensible aux variations des valorisations et aux changements d’appétit pour le risque.
+Dans les économies émergentes, ces intermédiaires réalisent un ordre de grandeur d’environ 80 % des entrées de capitaux de portefeuille dans le périmètre considéré.
+Aux États-Unis, les achats étrangers se portent aussi sur les actions, dont les prix réagissent fortement aux anticipations de bénéfices et au risque.
+Lecture : Les non-résidents détiennent environ 20 % des actions américaines. Le graphique de gauche montre un redressement récent des achats nets d’actions, tandis que les achats d’obligations restent élevés. Le graphique de droite montre que le ratio cours/bénéfice du S&P 500 dépasse généralement celui des indices européens sur la période récente, y compris lorsqu’on retire les sept grandes valeurs technologiques. Un ratio élevé traduit une valorisation élevée par rapport aux bénéfices observés.
+La composition des flux explique pourquoi leur retournement peut être rapide. L’origine des déséquilibres explique, elle, pourquoi leur correction est difficile à négocier.
+Trois raisons rendent ces déséquilibres préoccupants
+1. Ils reflètent des régimes de croissance déséquilibrés :
+[TABLEAU]
+## Zone | Origine du déséquilibre | Risque
+États-Unis | Épargne privée insuffisante au regard d’un investissement dynamique, notamment dans l’IA, et déficit public de l’ordre d’au moins 6 % du PIB depuis la période du Covid dans les chiffres considérés | Correction des valorisations technologiques et hausse du coût de la dette
+Union européenne | Épargne disponible mais investissement insuffisant. Le rapport Draghi, publié en septembre 2024, chiffre l’effort supplémentaire nécessaire à un ordre de grandeur allant jusqu’à 800 milliards d’euros par an | Croissance atone et décrochage technologique
+Chine | Épargne nationale de l’ordre de 45 % du PIB, consommation intérieure contenue et investissement très élevé dans certains secteurs | Surcapacités, pressions déflationnistes, difficultés d’entreprises et dépendance accrue aux débouchés extérieurs
+[/TABLEAU]
+👉 Le chiffre chinois d’environ 45 % du PIB porte sur l’épargne nationale. Le chiffre français de 17 % porte sur l’épargne des ménages rapportée à leur revenu disponible. Les deux indicateurs ont des périmètres différents.
+En Chine, les surcapacités peuvent entretenir une baisse des prix et de la rentabilité. Les difficultés dans l’immobilier et la construction illustrent ce mécanisme. La recherche de débouchés extérieurs rend également sensible la question du niveau du renminbi et de la compétitivité des exportations.
+L’involution en Chine :
+Face à des débouchés insuffisants, les entreprises peuvent augmenter leur production ou réduire leurs prix pour défendre leurs parts de marché. À l’échelle du secteur, ces stratégies entretiennent les surcapacités et compriment les marges.
+Surcapacités
+→ concurrence par les prix ↑
+→ rentabilité ↓
+→ difficultés financières et recherche de débouchés à l’étranger.
+2. Ils alimentent les tensions commerciales :
+Déficits et excédents persistants
+→ accusations de concurrence déloyale
+→ droits de douane et autres mesures de protection
+→ risque de fragmentation géoéconomique.
+Exemple — Administration Trump
+Les normes européennes et les subventions chinoises sont invoquées pour expliquer les déficits américains. L’identité macroéconomique rappelle aussi le rôle de l’épargne, de l’investissement et du déficit public américains.
+3. Leur correction peut passer par une crise financière :
+[TABLEAU]
+## Épisode | Mécanisme
+Europe, fin des années 1920 | Capitaux américains vers l’Europe → resserrement de la Fed à partir de 1928 → retour des capitaux vers les États-Unis → fragilisation des économies dépendantes de ces financements, notamment l’Allemagne et l’Autriche.
+Amérique latine, début des années 1980 | Recyclage des pétrodollars → dette en dollars ↑ → hausse des taux américains sous Volcker → dette plus coûteuse et refinancement difficile → crise, notamment au Mexique en 1982.
+États-Unis et Japon, années 1980–1990 | Relance budgétaire de Reagan par les dépenses de défense et les baisses d’impôts, parallèlement à la rigueur monétaire de la Fed → entrées de capitaux et dollar fort → déficit courant américain aggravé. Accords du Plaza, 1985 → appréciation du yen → baisse des taux japonais pour soutenir l’activité → expansion du crédit et bulle immobilière et boursière → éclatement au début des années 1990.
+États-Unis, années 2000 | Éclatement de la bulle Internet à partir de 2000, puis poursuite des entrées de capitaux → contribution au maintien de conditions de financement favorables → endettement privé et crédit immobilier ↑ → crise des subprimes, puis crise de 2008. L’éclatement de la bulle Internet favorise aussi la concentration du secteur technologique.
+[/TABLEAU]
+Précision : États-Unis et Japon, années 1980
+Face à leur déficit extérieur, les États-Unis dénoncent la faiblesse du yen et accentuent leurs pressions commerciales sur le Japon. Les accords du Plaza de 1985 organisent une action concertée pour faire baisser le dollar.
+L’appréciation du yen inquiète le Japon, dont la croissance repose en partie sur les exportations. La baisse des taux japonais destinée à soutenir l’activité favorise ensuite l’expansion du crédit et contribue à la formation de bulles immobilière et boursière.
+Ces épisodes montrent le coût d’un ajustement imposé par la finance. Un rééquilibrage progressif suppose que les grandes économies modifient leurs politiques ensemble.
+Les politiques de rééquilibrage doivent être graduelles et coordonnées
+[TABLEAU]
+## Zone | Pistes de rééquilibrage
+États-Unis | Réduire progressivement le déficit public. Parmi les pistes figurent un impôt fédéral sur la consommation de type TVA et une fiscalité sur le revenu plus progressive.
+Union européenne | Relancer l’investissement, notamment innovant. Développer le capital-risque, intégrer davantage les marchés de capitaux et attirer des IDE.
+Chine | Renforcer la protection sociale pour réduire l’épargne de précaution et soutenir la consommation. Réorienter l’investissement des secteurs en surcapacité vers des services comme l’éducation et la santé.
+[/TABLEAU]
+Pourquoi coordonner ?
+Si les pays déficitaires compriment leur demande alors que les pays excédentaires ne soutiennent pas la leur → demande mondiale ↓ → risque de ralentissement.
+Si les mesures sont annoncées dans l’urgence → les investisseurs peuvent anticiper une crise → retraits de capitaux → difficultés de financement → prophétie autoréalisatrice.
+Limite institutionnelle :
+G7 → lieu de coordination entre grandes économies avancées. La Chine n’en fait pas partie.
+G20 → cadre plus large, dont la capacité de décision dépend de la coopération entre ses membres.
+OMC, FMI et Banque mondiale → mandats respectivement centrés sur le commerce, les questions monétaires et financières, et le développement. Les déséquilibres mondiaux relèvent des trois domaines à la fois.
+La coordination est d’autant plus importante que l’ensemble du système dépend d’un actif de référence. Si la sécurité de cet actif est contestée, les protections dont disposent les investisseurs en période de crise peuvent s’affaiblir.
+La fragilisation du rôle des États-Unis pourrait amplifier une crise mondiale
+Mécanisme habituel : Fuite vers la qualité
+Inquiétude financière ↑
+→ demande d’obligations du Trésor américain ↑
+→ prix des titres ↑
+→ valeur des portefeuilles et des réserves qui en détiennent ↑.
+Cette fonction d’actif refuge facilite le financement américain et fournit aux investisseurs et aux banques centrales des actifs liquides en période de tension.
+Scénario de fragilisation :
+Doute sur la solvabilité ou la crédibilité institutionnelle américaine
+→ ventes de Treasuries
+→ prix des obligations ↓ et rendements ↑
+→ pertes pour les détenteurs
+→ tensions de financement aux États-Unis et à l’étranger.
+Idée
+La nouveauté des déséquilibres mondiaux tient à leur mode de financement. Le poids croissant de flux privés de portefeuille, parfois portés par des acteurs fortement exposés au risque, accroît la probabilité d’un ajustement brutal.
+À retenir — Trois questions pour analyser un solde courant :
+D’où vient le solde ? → échanges de biens et services, revenus du capital ou écart entre épargne et investissement.
+Que financent les capitaux ? → investissement productif, consommation, déficit public ou placement financier.
+La situation est-elle soutenable ? → devise et maturité de la dette, stabilité des créanciers et revenus futurs attendus.
+Le retrait des capitaux peut provoquer une chute de la monnaie et alourdir les dettes en devises. Ce mécanisme explique pourquoi les crises de change et de dette souveraine peuvent se renforcer mutuellement.
+## La multiplication des crises de change et de dette souveraine
+Les crises financières peuvent toucher plusieurs segments du marché des capitaux
+Crise financière : Rupture brutale du fonctionnement d’un ou de plusieurs segments du système financier, qui peut perturber les paiements, la valorisation des actifs ou l’accès au financement.
+Carmen Reinhart et Kenneth Rogoff, This Time Is Different: Eight Centuries of Financial Folly, 2009
+L’idée que « cette fois, c’est différent » peut conduire les agents à sous-estimer des fragilités déjà observées dans le passé. La montée du levier, du crédit ou de l’endettement extérieur peut signaler une vulnérabilité, même si la date du retournement reste incertaine.
+[TABLEAU]
+## Forme de crise | Manifestation
+Krach boursier ou obligataire privé | Chute rapide du prix des titres. Une baisse de l’ordre de 20 % ou davantage sert de repère pour un krach boursier.
+Crise bancaire | Problème de liquidité si les banques ne peuvent faire face aux retraits ou se refinancer. Problème de solvabilité si les pertes sur les prêts ou les placements absorbent les fonds propres.
+Crise inflationniste | Accélération marquée de l’inflation, comme après les chocs pétroliers des années 1970 ou, avec une ampleur différente, en 2022.
+Crise de change | Dépréciation ou dévaluation brutale d’une monnaie. Le graphique utilise une baisse annuelle supérieure à 15 % comme seuil statistique.
+Crise de dette souveraine | Difficultés graves de refinancement, défaut de paiement ou restructuration de la dette de l’État.
+[/TABLEAU]
+Crises jumelles : Deux crises qui se produisent ensemble et se renforcent. Exemple classique → crise bancaire + crise de change. Une crise de change peut également se combiner avec une crise souveraine.
+Lecture : Le graphique de Reinhart et Rogoff rapproche la mobilité internationale des capitaux de la fréquence des crises bancaires. Les phases de forte mobilité, notamment avant 1914 et à partir des années 1980, coïncident avec plusieurs épisodes de crises. Le tableau de Plihon montre la diversité des enchaînements, du krach de 1987 aux crises jumelles asiatiques de 1997–1998, puis aux crises bancaires de 2023.
+Parmi ces crises, le défaut souverain soulève des questions propres à l’emprunt public. Il faut étudier la raison d’emprunter, l’identité des créanciers et la devise de la dette.
+La dette souveraine devient vulnérable lorsque son financement ou son remboursement se fragilise
+Deux situations justifient particulièrement le recours à l’emprunt public
+[TABLEAU]
+## Situation | Justification
+Choc exceptionnel | Récession, crise sanitaire, catastrophe ou conflit → recettes publiques en baisse et dépenses en hausse → effet de ciseaux → déficit temporaire.
+Dépense dont les bénéfices s’étendent aux générations futures | Investissements climatiques, éducation ou certaines dépenses de défense → bénéfices étalés dans le temps → possibilité de répartir le coût par l’emprunt.
+[/TABLEAU]
+Point de vigilance : Un déficit permanent destiné à financer des dépenses courantes sans recettes durables pose une question de soutenabilité. Certaines dépenses classées en fonctionnement, comme l’éducation, contribuent aussi à l’accumulation de capital humain et peuvent produire des effets durables.
+Une fois le recours à l’emprunt décidé, la stabilité du financement dépend du profil des créanciers et des conditions qu’ils imposent.
+La résidence des créanciers et la devise de la dette sont deux questions distinctes
+[TABLEAU]
+## Créanciers | Avantage et risque
+Résidents | Financement souvent plus stable et mieux informé des conditions nationales. Le volume disponible dépend de l’épargne domestique.
+Non-résidents privés | Accès à des montants plus élevés. La stabilité dépend du profil du créancier, par exemple fonds de pension ou hedge fund, de son horizon et de sa stratégie.
+Créanciers publics étrangers ou internationaux | Prêts bilatéraux, banques de développement, Banque mondiale ou soutien du FMI selon la nature du besoin. Ces financements peuvent être assortis de conditions.
+[/TABLEAU]
+Un État peut emprunter auprès d’un non-résident dans sa propre monnaie. La dette grecque détenue à l’étranger était notamment libellée en euros.
+Lorsqu’un État emprunte en devise étrangère, une baisse de sa monnaie augmente le coût de remboursement exprimé en monnaie nationale.
+Les investisseurs évaluent le risque que l’État ne respecte pas ses engagements. Cette évaluation influence la prime de risque et les conditions auxquelles l’État peut se refinancer.
+Notation, défaut et restructuration
+Notation financière :
+AAA → catégorie la plus élevée sur les échelles telles que celle de S&P.
+BBB− → dernier échelon de la catégorie investment grade sur cette échelle.
+BB+ et au-dessous → catégorie spéculative.
+D → défaut selon la convention de l’échelle utilisée.
+Risque de défaut perçu ↑
+→ prime de risque exigée ↑
+→ coût du nouvel emprunt ↑
+→ refinancement plus difficile.
+Défaut souverain : Manquement d’un État aux conditions de paiement prévues envers ses créanciers. La restructuration peut prendre plusieurs formes.
+Décote → réduction du montant à rembourser.
+Rééchelonnement → report ou allongement des échéances.
+Réduction des intérêts, éventuellement combinée aux deux mesures précédentes.
+Exemple — Grèce, 2012
+La restructuration des titres détenus par les créanciers privés constitue l’une des plus importantes par les montants concernés. On compte environ 250 épisodes de défaut souverain au XXe siècle et une perte moyenne de l’ordre de 40 % pour les créanciers sur les épisodes considérés.
+Les restructurations peuvent s’accompagner d’un programme de soutien. Les crises des pays en développement au début des années 1980 ont donné une place centrale à cette combinaison.
+Les crises souveraines des années 1980 débouchent sur des réformes et une nouvelle vague d’entrées de capitaux
+Des programmes d’ajustement accompagnent les restructurations
+Crise de la dette
+→ négociation avec les créanciers + soutien financier éventuel du FMI
+→ programme d’ajustement
+→ réformes destinées à rétablir les équilibres et la capacité de paiement.
+John Williamson, 1989 : Consensus de Washington
+Le terme désigne un ensemble de recommandations élaborées à propos de l’Amérique latine. Il sert aussi, dans un sens plus large, à désigner l’orientation des programmes de libéralisation et d’ajustement de cette période.
+Marchés de biens et services → ouverture commerciale, privatisations et recul de certains monopoles publics.
+Système financier → libéralisation des taux d’intérêt et développement d’un taux de change jugé compétitif.
+Politique budgétaire → recherche de discipline budgétaire et réorientation des dépenses publiques.
+Certains programmes ont aussi promu une ouverture financière plus étendue et une plus grande flexibilité du change. Ces mesures relèvent de la vague de libéralisation au sens large.
+La stabilisation et l’ouverture rendent plusieurs économies plus attractives. Le type de financement qu’elles reçoivent détermine alors leur exposition à un retournement.
+Le retour des capitaux accroît l’exposition à l’endettement en devises
+Fin des années 1980 et début des années 1990
+→ reprise dans plusieurs économies latino-américaines, essor des nouveaux pays industrialisés d’Asie et privatisations dans l’ex-bloc soviétique
+→ afflux de capitaux internationaux
+→ hausse de l’endettement extérieur, souvent en dollars.
+👉 L’abondance des capitaux est alimentée notamment par l’accumulation de patrimoine financier, les fonds de pension et les excédents des exportateurs de pétrole.
+Mécanisme : De la crise de change à la crise de dette
+Dépréciation
+→ dette en devises plus lourde en monnaie nationale
+→ pertes de bilan et primes de risque ↑
+→ crédit et activité ↓
+→ ratio dette/PIB ↑
+→ défiance renforcée.
+Effet boule de neige de la dette :
+Ratio d’endettement = dette publique / PIB.
+À solde primaire nul, si le taux d’intérêt effectif sur la dette dépasse durablement la croissance du PIB, le ratio dette/PIB tend à augmenter. Il faut comparer taux d’intérêt nominal et croissance nominale, ou taux d’intérêt réel et croissance réelle.
+La baisse de la monnaie peut amplifier une crise déjà engagée. L’élément qui déclenche la pression sur le change varie toutefois selon les épisodes, ce qui conduit à distinguer trois générations de crises.
+Les trois générations de crises de change se distinguent par leur point de départ
+Lecture : Le graphique repère les pays ayant connu une dépréciation nominale annuelle supérieure à 15 % contre le dollar ou la monnaie d’ancrage. On distingue trois mécanismes. Dans le premier, des déséquilibres rendent la parité difficile à défendre. Dans le deuxième, les anticipations des investisseurs accroissent le coût de sa défense. Dans le troisième, la fragilité des banques et des entreprises se combine à la chute de la monnaie.
+Première génération — Paul Krugman, 1979 — Dégradation des fondamentaux
+Point de départ : Une parité fixe devient incompatible avec la politique économique ou les déséquilibres du pays.
+Déséquilibres persistants
+→ défense de la parité par ventes de réserves
+→ réserves ↓
+→ dévaluation anticipée
+→ conversions accélérées en devises
+→ abandon de la parité.
+Exemple 1 — Mexique, 1994–1995
+1. Avant la crise → peso arrimé au dollar, taux de change réel élevé et déficit courant alimenté par de fortes importations.
+2. Déclenchement → tensions politiques en 1994, notamment le soulèvement du Chiapas et l’assassinat du candidat à la présidence Luis Donaldo Colosio → confiance des investisseurs ↓.
+3. Crise de change → sorties de capitaux, baisse des réserves, puis abandon de l’ancrage → chute du peso.
+4. Effets réels → importations plus chères, inflation proche de 50 % en rythme annuel à un moment de l’épisode, investissement en net recul et PIB réel en baisse d’environ 6,2 % en 1995.
+À court terme, la dévaluation renchérit les importations alors que les volumes exportés mettent du temps à s’ajuster. La hausse des prix intérieurs peut ensuite éroder une partie du gain de compétitivité-prix. Le retrait des financements extérieurs, la hausse des taux et l’incertitude freinent aussi l’investissement. Selon la Banque du Mexique, la formation brute de capital recule de 30,9 % en 1995.
+👉 La baisse du peso est de l’ordre de 60 % selon la période et le mode de mesure retenus. La crise provoque de graves tensions sur le refinancement souverain et les banques. Un soutien international permet d’éviter un défaut souverain comparable à celui de l’Argentine en 2001.
+Exemple 2 — Argentine, 2001–2002
+Currency board : Régime dans lequel la monnaie nationale est convertible à une parité fixe et où l’émission de monnaie centrale est étroitement liée aux réserves en devise.
+Parité avec le dollar
+→ autonomie monétaire très limitée
+→ récession et difficultés de financement
+→ retraits de capitaux et perte de réserves
+→ défaut souverain fin 2001
+→ abandon de la parité début 2002.
+👉 La dévaluation initiale est de l’ordre de 30 à 40 %, selon la convention de mesure, puis la monnaie continue de se déprécier. La crise bancaire, la chute de l’activité et la montée de la pauvreté se renforcent. La pauvreté touche environ la moitié de la population au plus fort de la crise.
+Dans ces épisodes, les déséquilibres rendent la parité de plus en plus difficile à défendre. Une attaque peut aussi se déclencher lorsque les investisseurs doutent de la volonté des autorités de payer le coût économique de cette défense.
+Deuxième génération — Maurice Obstfeld, 1994 — Anticipations autoréalisatrices
+Point de départ : Les marchés anticipent que les autorités préféreront abandonner la parité plutôt que maintenir des taux élevés.
+Dévaluation anticipée
+→ ventes de monnaie
+→ hausse des taux nécessaire pour défendre la parité
+→ crédit et activité pénalisés
+→ abandon de la parité plus probable
+→ anticipation confirmée.
+Exemple — Système monétaire européen, 1992–1993
+Parités encadrées + libre circulation des capitaux → politiques monétaires contraintes par les taux allemands, le mark servant de monnaie de référence.
+Taux allemands élevés après la réunification → coût du maintien de la parité pour des économies confrontées à une activité faible.
+Attaques spéculatives → sortie de la livre sterling du mécanisme de change européen en 1992.
+Idée
+Dans les crises de deuxième génération, l’anticipation d’un abandon de la parité augmente le coût de sa défense et peut conduire les autorités à prendre la décision que les investisseurs redoutaient.
+Exemple — Livre sterling, septembre 1992
+Le mark allemand sert de référence dans le Système monétaire européen (SME).
+Les taux allemands sont élevés après la réunification. Le Royaume-Uni, qui connaît une activité faible, aurait intérêt à pratiquer des taux plus bas.
+Les spéculateurs, dont George Soros, anticipent que les autorités britanniques privilégieront l’activité intérieure. La livre quitte le mécanisme de change européen en septembre 1992.
+Les deux premiers modèles se concentrent sur la soutenabilité ou la crédibilité de la parité. La crise asiatique montre qu’il faut aussi examiner les bilans des banques et des entreprises.
+Troisième génération — Paul Krugman, 1998 — Fragilité financière et crise jumelle
+Point de départ : Banques et entreprises accumulent des dettes à court terme en devises pour financer des actifs dont le rendement est incertain, notamment dans l’immobilier.
+Exemple — Thaïlande et crise asiatique, 1997–1998
+Entrées de capitaux
+→ crédit et investissements immobiliers ↑
+→ rentabilité de certains projets décevante
+→ défiance envers les banques
+→ sudden stop et pression sur le baht
+→ dépréciation
+→ coût des dettes en dollars ↑
+→ pertes bancaires et contraction du crédit
+→ récession et contagion régionale.
+👉 La fragilité des bilans déclenche le reflux des capitaux. La baisse de la monnaie amplifie ensuite les pertes lorsque les actifs et les revenus sont en monnaie nationale et les dettes en dollars.
+Précision sur la Thaïlande :
+Effet de bilan → avec la dépréciation, il faut davantage de bahts pour rembourser la même dette en dollars. La hausse des taux renchérit aussi les emprunts à taux variable lorsque leur taux de référence augmente.
+La contagion régionale passe par trois canaux :
+[TABLEAU]
+## Canal | Mécanisme
+Commercial | Baht déprécié → exportations thaïlandaises relativement moins chères → perte de compétitivité-prix pour les concurrents dont la monnaie se déprécie moins.
+Confiance | Crise en Thaïlande → les investisseurs réévaluent le risque de toute la région → retraits jusque dans des économies différentes, comme la Corée du Sud.
+Financier | Pertes dans une filiale ou chez une contrepartie → bilan du groupe fragilisé → réduction du crédit ou ventes d’actifs dans d’autres pays.
+[/TABLEAU]
+Trois enseignements :
+Paul Krugman, dans Pourquoi les crises reviennent (première édition en 1999), critique les ajustements trop centrés sur l’austérité lorsque l’urgence vient des banques et du manque de liquidités. Joseph Stiglitz critique également certaines réponses du FMI à la crise asiatique.
+La baisse du prix des terrains et de l’immobilier permet à certaines firmes transnationales de s’implanter ou de racheter des actifs à moindre coût.
+La Chine et l’Inde, dont les marchés étaient moins ouverts à certains flux financiers, sont moins directement exposées à la contagion.
+[TABLEAU]
+## Génération | Question décisive | Exemple
+## 1re — Krugman, 1979 | Les fondamentaux et les réserves permettent-ils encore de défendre la parité ? | Mexique, 1994–1995
+## 2e — Obstfeld, 1994 | Les autorités accepteront-elles le coût économique de la défense de la parité ? | SME et livre sterling, 1992
+3e — Krugman, 1998 | Les banques et les entreprises peuvent-elles supporter une chute de la monnaie alors qu’elles sont endettées en devises ? | Thaïlande et crise asiatique, 1997–1998
+[/TABLEAU]
+Idée — Crises de change et globalisation financière
+La mobilité des capitaux permet de financer durablement des déficits, mais leur retrait brutal peut précipiter l’ajustement. Lorsque les emprunteurs sont endettés en devises, la chute de la monnaie détériore leurs bilans et peut transformer une crise de change en crise bancaire, souveraine et économique.
+Les trois générations expliquent ce qui déclenche la crise. L’accélérateur financier explique comment le comportement des prêteurs amplifie ensuite le retournement.
+La finance amplifie le cycle et peut entretenir un endettement improductif
+L’accélérateur financier rend la finance procyclique
+Dans une économie émergente, la rareté relative du capital peut offrir un rendement marginal élevé. Si l’investissement dépasse l’épargne disponible, les capitaux étrangers permettent de financer une partie du développement.
+En phase d’expansion :
+Croissance ↑
+→ revenus et valeur des garanties ↑
+→ emprunteurs jugés plus solides
+→ crédit et entrées de capitaux ↑
+→ investissement et demande ↑
+→ expansion renforcée.
+En phase de retournement :
+Confiance ↓
+→ crédit et entrées de capitaux ↓
+→ monnaie sous pression et garanties dévalorisées
+→ solvabilité ↓
+→ nouveaux retraits
+→ récession aggravée.
+Procyclicité : Un comportement est procyclique lorsqu’il accentue les phases du cycle économique. Une politique contracyclique cherche à en limiter les fluctuations.
+👉 En phase de surchauffe, une hausse des taux peut freiner la demande intérieure tout en attirant de nouveaux capitaux de court terme. L’effet sur les flux dépend du rendement attendu et du risque perçu.
+Le coût durable d’un défaut souverain :
+Farah-Yacoub, Graf von Luckner, Ramalho et Reinhart (2022) étudient 131 défauts souverains depuis 1900. En moyenne, la croissance est inférieure de 3,6 points de pourcentage la première année et de 2,4 points la deuxième année à celle estimée en l’absence de défaut. Dix ans après, la production par habitant reste inférieure d’environ 17 % à la trajectoire estimée sans défaut. C’est l’idée de « décennie perdue ».
+Le retrait des capitaux est plus difficile à absorber lorsque les fonds empruntés ont peu accru la capacité de remboursement. Il faut donc regarder ce que la dette a financé.
+La soutenabilité de la dette dépend de l’usage des fonds
+[TABLEAU]
+## Usage des fonds | Effet attendu
+Investissement productif | Équipements, infrastructures, innovation ou formation → production et revenus futurs ↑ → remboursement facilité si le projet est viable.
+Surinvestissement | Surcapacités immobilières ou industrielles → recettes inférieures aux prévisions → difficultés de remboursement.
+Consommation durablement financée à crédit | Demande soutenue aujourd’hui → remboursements futurs → dépenses comprimées si les revenus n’augmentent pas.
+[/TABLEAU]
+Ratio d’endettement = (encours de dette / PIB) × 100
+Investissement viable
+→ PIB susceptible de progresser plus vite que l’encours de dette
+→ ratio d’endettement potentiellement en baisse.
+👉 L’emprunt peut également permettre d’amortir un choc exceptionnel ou de répartir entre plusieurs générations le coût d’une dépense dont elles bénéficient.
+Atif Mian, « Briser le supercycle de la dette », Finance & Development, mars 2024
+L’endettement a deux versants. La capacité d’emprunt des ménages et des gouvernements a pour contrepartie l’abondance de l’épargne des plus riches et de certains pays excédentaires. Mian souligne qu’une partie importante de cette épargne a financé la consommation à crédit, avec peu d’effets sur les revenus futurs des débiteurs.
+Mécanisme : Demande endettée
+Épargne abondante
+→ offre de crédit ↑
+→ consommation soutenue à court terme
+→ remboursements
+→ consommation des débiteurs ↓
+→ demande globale freinée si les créanciers consomment une faible part des sommes reçues.
+Lecture : Le texte d’Atif Mian rapproche la hausse de la dette totale de la faible progression de l’investissement. Le graphique porte sur la dette publique mondiale. Après le bond de 2020, la projection d’avril 2025 la fait remonter vers 100 % du PIB mondial à la fin de la décennie.
+L’usage des fonds détermine en partie les revenus futurs. La devise de la dette et le pouvoir des créanciers influencent aussi l’autonomie de l’emprunteur.
+L’endettement extérieur peut réduire la souveraineté économique
+1. Dépendance monétaire :
+Taux américains ↑
+→ placements en dollars plus attractifs
+→ reflux possible des capitaux
+→ monnaie nationale sous pression
+→ dette en dollars plus lourde en monnaie nationale.
+2. Dépendance envers les créanciers :
+Difficultés de paiement
+→ demande d’aide ou négociation d’une restructuration
+→ réformes demandées par les créanciers
+→ choix de politique économique plus contraints.
+Exemple — Le passage de la dette privée à la dette publique en 2008
+Prêts subprimes
+→ défauts des ménages
+→ pertes bancaires
+→ crise financière et récession
+→ interventions publiques et baisse des recettes fiscales
+→ dette publique ↑.
+👉 Les États peuvent recapitaliser ou garantir des banques. Les banques centrales leur fournissent des liquidités et peuvent acheter des titres. Ces interventions répondent à des besoins différents.
+La hausse des taux américains et le poids des dettes en dollars se retrouvent dans plusieurs crises souveraines depuis le milieu des années 2010.
+Les crises récentes révèlent la vulnérabilité des pays en développement
+Les chocs sanitaires et monétaires se cumulent
+Milieu des années 2010 → normalisation progressive de la politique monétaire américaine → financement extérieur moins favorable pour certains pays.
+2020–2021 → dépenses sanitaires ↑ et recettes publiques fragilisées → besoins de financement ↑.
+À partir de 2022 → resserrement américain et dollar fort → refinancement plus coûteux et dette en devises alourdie.
+Lecture : Le graphique du CEPII (2016) compare les dettes en devises de plusieurs pays en 2007 et en 2014. L’exposition augmente notamment en Ukraine, en Hongrie et en Croatie. Une dette élevée en devises devient plus difficile à refinancer lorsque les échéances sont rapprochées et que les réserves sont faibles.
+Exemples — Sri Lanka et Ghana
+Sri Lanka, avril 2022 : L’épuisement des réserves et le poids des échéances conduisent à la suspension des paiements sur une partie de la dette extérieure. En 2022, les seuls intérêts absorbent, selon la Banque mondiale, plus de 70 % des recettes publiques. Le cas sri-lankais montre que la soutenabilité de la dette dépend aussi des recettes que l’État peut mobiliser.
+Ghana, fin 2022 : Après une phase d’expansion qui a vu la croissance dépasser 10 % en 2010 et en 2011, la hausse du coût du financement et la dépréciation du cedi contribuent à la suspension des paiements sur une partie de la dette extérieure. En mai 2023, le FMI approuve un programme sur trois ans, le 17ᵉ programme soutenu par le FMI depuis l’indépendance.
+Repère : On recense environ neuf pays en défaut entre début 2020 et début 2023, contre environ treize entre 2000 et 2019.
+Repère : Le risque de surendettement
+En avril 2022, le FMI estime qu’environ 60 % des 73 pays à faible revenu de son échantillon sont déjà en situation de surendettement ou présentent un risque élevé, contre moins de 30 % en 2015.
+Un ratio de dette comparable peut peser très différemment selon les ressources que chaque État peut mobiliser pour payer ses créanciers.
+Le poids de la dette dépend des recettes, du taux et de la devise
+Service de la dette = intérêts versés + principal à rembourser sur la période.
+Trois facteurs déterminent la pression exercée sur le budget.
+Base fiscale étroite → économie informelle importante → recettes publiques limitées.
+Prime de risque élevée → intérêts et coût du refinancement ↑.
+Dette en devises → besoin de recettes d’exportation ou de réserves pour honorer les paiements.
+Exemple — Afrique subsaharienne, ordres de grandeur pour 2025
+Dette publique d’environ 63 % du PIB.
+Service de la dette d’un ordre de grandeur de 70 milliards de dollars.
+Lecture : Le service de la dette extérieure absorbe environ 20 % des dépenses publiques dans près de la moitié des pays. Dans quatre pays sur cinq, le paiement des intérêts dépasse les dépenses publiques allouées à la santé ou à l’éducation.
+Idée
+La soutenabilité d’une dette dépend de la capacité à mobiliser des recettes publiques et des devises aux échéances prévues. Un ratio dette/PIB modéré peut donc masquer une forte contrainte budgétaire ou extérieure.
+Les capitaux étrangers peuvent soutenir le développement, puis amplifier les difficultés lorsqu’ils se retirent. La régulation doit donc répondre au manque de liquidités pendant la crise et réduire les vulnérabilités avant qu’elle ne survienne.
+Comment limiter l’instabilité financière mondiale et ses effets ?
+## La stabilité hégémonique
+Kindleberger présente la stabilité comme un bien public mondial
+Charles Kindleberger, Le monde en dépression, 1929–1939, 1973
+La stabilité commerciale, monétaire et financière profite à l’ensemble des économies. Sa fourniture a un coût, qu’une puissance hégémonique peut accepter de supporter parce qu’elle bénéficie elle-même d’un système international stable.
+Les cinq fonctions de l’hégémon :
+Maintenir un marché relativement ouvert.
+Fournir des prêts à long terme contracycliques.
+Veiller à la stabilité des taux de change.
+Favoriser la coordination des politiques macroéconomiques.
+Agir en prêteur en dernier ressort lors des crises.
+Lecture : Kindleberger distingue les fonctions exercées en temps normal, comme l’ouverture des marchés et la coordination, et le rôle de soutien lorsque les financements se raréfient.
+Exemple historique — Le vide hégémonique de l’entre-deux-guerres
+Royaume-Uni affaibli par la guerre + États-Unis peu disposés à assumer le leadership
+→ coopération insuffisante
+→ instabilité monétaire et financière.
+Dans l’entre-deux-guerres, la faiblesse relative des réserves d’or britanniques limite la capacité du Royaume-Uni à fournir des liquidités au reste du monde tout en défendant la livre. Ce recul réduit sa capacité à jouer le rôle de prêteur international en dernier ressort.
+Après 1945, les États-Unis assument davantage ce rôle dans le cadre de Bretton Woods. La crédibilité de leurs institutions, la profondeur de leurs marchés et leur réseau d’alliances contribuent à faire du dollar une monnaie de réserve.
+Cette position permet aux États-Unis de fournir deux services distincts. Le Trésor émet des actifs refuges et la Fed peut mettre des dollars à la disposition d’autres banques centrales.
+Les États-Unis jouent un rôle d’assureur et de prêteur en dernier ressort
+Assureur en dernier ressort — La fourniture d’actifs sûrs
+Mécanisme : Fuite vers la qualité
+Inquiétude financière ↑
+→ demande de titres du Trésor américain ↑
+→ prix de ces titres ↑
+→ valeur des portefeuilles qui les détiennent ↑
+→ actifs de réserve plus faciles à mobiliser en période de tension.
+Pour les États-Unis, la forte demande de titres facilite l’emprunt. L’appréciation éventuelle du dollar peut toutefois pénaliser les exportateurs.
+Pour les autres pays, les réserves en titres liquides facilitent la mobilisation de ressources lorsque leurs banques manquent de financement.
+La détention d’actifs liquides offre une première protection. En cas de pénurie de dollars, les banques centrales partenaires peuvent aussi en obtenir directement auprès de la Fed.
+Prêteur en dernier ressort — Les lignes de swap
+Ligne de swap entre banques centrales : Accord qui permet un échange temporaire de monnaies. La Fed fournit des dollars à une banque centrale partenaire, qui peut ensuite les distribuer aux établissements de son ressort.
+Repères — Encours au pic
+2008 → environ 583 milliards de dollars, soit près de 600 milliards.
+2020 → environ 449 milliards de dollars, soit près de 450 milliards.
+Ces deux protections dépendent de la confiance dans les titres américains et de l’accès effectif aux dollars en période de crise.
+Une crise d’hégémonie fragiliserait cette protection
+Premier risque — Une dévalorisation des titres du Trésor
+Doute sur la crédibilité budgétaire ou institutionnelle américaine
+→ ventes de Treasuries
+→ prix ↓ et rendements ↑
+→ pertes pour les détenteurs et financement américain plus coûteux
+→ propagation des tensions au reste du système financier.
+Deuxième risque — Un accès plus sélectif aux swaps
+Si l’accès aux swaps dépend davantage des alliances politiques, certains pays pourraient manquer de dollars au moment même où le financement privé se retire.
+Idée
+La stabilité hégémonique dépend de la capacité et de la volonté de la puissance dominante de fournir des actifs sûrs et des liquidités lorsque les marchés privés se replient.
+Les États peuvent compléter cette protection par leurs propres réserves, par des accords régionaux et par des financements multilatéraux.
+## Les régulations face aux crises de change et de dette extérieure
+Le filet de sécurité mondial répond aux besoins immédiats de financement
+Trois problèmes, trois réponses :
+[TABLEAU]
+## Problème | Réponse
+Manque temporaire de devises | Mobiliser les réserves ou obtenir des liquidités extérieures.
+Dette insoutenable | Négocier un rééchelonnement, une baisse des intérêts ou une décote.
+Fragilité persistante | Modifier la structure du financement et les politiques qui ont contribué au déséquilibre.
+[/TABLEAU]
+Les réserves de change constituent la première protection
+Sudden stop
+→ entrées de capitaux interrompues
+→ manque de devises
+→ utilisation des réserves pour payer les importations, honorer les échéances ou défendre la monnaie.
+CEPII (2016) : Réserves optimales
+Les besoins de réserves dépendent de l’exposition à un retrait brutal des capitaux. Des engagements en devises élevés et proches de leur échéance augmentent les besoins de protection.
+Lecture : En 2014, les réserves optimales estimées, en vert, dépassent les réserves observées, en gris, dans la plupart des pays représentés. L’écart est particulièrement marqué en Ukraine. L’Algérie présente des réserves observées supérieures au niveau estimé optimal.
+Lorsque les réserves nationales ne suffisent plus, le pays doit trouver un accès extérieur aux devises.
+Les quatre niveaux du filet de sécurité financière mondial
+[TABLEAU]
+## Niveau | Instrument | Exemple
+National | Réserves de change | Avoirs mobilisés pour les paiements extérieurs.
+Bilatéral | Prêts entre États et swaps entre banques centrales | Lignes de la Fed ou de la Banque populaire de Chine.
+Régional | Accords régionaux de financement | Initiative de Chiang Mai, Fonds monétaire arabe, Mécanisme européen de stabilité.
+Multilatéral mondial | Financements et instruments de réserve | Prêts du FMI et allocations de DTS.
+[/TABLEAU]
+Lecture : Les différents instruments se complètent. La Banque des règlements internationaux, créée en 1930, figure parmi les institutions historiques de coopération entre banques centrales. L’accès aux financements varie selon les accords auxquels chaque pays participe.
+L’essor des prêts chinois élargit les sources de financement et modifie la composition des créanciers avec lesquels les États doivent négocier.
+La Chine est devenue un créancier public majeur des pays en développement
+La Chine finance des infrastructures et fournit des liquidités d’urgence
+Banque de développement de Chine et Banque d’export-import de Chine → financement de projets de transport, d’énergie et d’exploitation minière, notamment dans le cadre des Nouvelles routes de la soie.
+Banque populaire de Chine → accords de swap mobilisables en cas de tension extérieure, notamment en Argentine.
+Banques et entreprises publiques chinoises → prêts de sauvetage à des pays en difficulté.
+Horn et al. (2023) estiment à plus de 170 milliards de dollars les liquidités d’urgence liées aux swaps chinois entre 2000 et 2021, auxquelles s’ajoutent environ 70 milliards de prêts de sauvetage de banques et entreprises publiques.
+Lecture : Les créances publiques chinoises sur les économies émergentes et en développement atteignent environ 350 milliards de dollars vers 2017. Les prêts de sauvetage annuels dépassent 40 milliards en 2021. Le graphique inférieur montre qu’en 2022–2023, les remboursements dépassent les nouveaux versements dans le périmètre représenté.
+Club de Paris : Groupe de créanciers publics bilatéraux qui coordonnent le traitement des dettes des États emprunteurs.
+Les créances publiques chinoises sur les économies émergentes et en développement dépassent celles des membres du Club de Paris à partir du milieu des années 2010.
+Exemple — L’Afrique
+Le Global Development Policy Center de l’université de Boston recense environ 181 milliards de dollars d’engagements de prêts chinois envers l’Afrique entre 2000 et 2024. Une partie de ces financements soutient des infrastructures de transport, d’énergie ou d’extraction.
+Lorsqu’ils facilitent l’accès à des ressources minières et leur acheminement, ces projets peuvent également renforcer les chaînes d’approvisionnement chinoises.
+Attention : le cumul de prêts sur plusieurs années et les 33 milliards de dollars de DTS alloués à l’Afrique en 2021 correspondent à deux instruments et à deux périodes différents.
+Distinction : Encours et engagements cumulés
+Encours → montant restant dû à une date donnée.
+Engagements cumulés → financements accordés sur une période. AidData recense environ 1 340 milliards de dollars de prêts et de dons officiels chinois engagés entre 2000 et 2021 dans les pays à revenu faible ou intermédiaire.
+Les prêts de sauvetage permettent de faire face à une échéance immédiate. La restauration de la solvabilité dépend du coût du nouveau financement et du traitement de la dette existante.
+Rééchelonner, réduire la dette ou prêter de nouveau
+Rééchelonnement → échéances repoussées → paiements immédiats réduits.
+Décote → montant à rembourser réduit.
+Nouveau prêt → devises disponibles immédiatement → nouvelle obligation de remboursement.
+Certains pays recherchent les financements chinois parce que leurs conditions macroéconomiques peuvent être moins explicites que celles d’un programme du FMI. Les prêts comportent leurs propres clauses et peuvent être coûteux. Si la dette est déjà insoutenable, le nouveau prêt risque de reporter le problème.
+À l’échelle multilatérale, le FMI associe le financement d’urgence à un programme de stabilisation et, lorsque c’est nécessaire, à un traitement de la dette.
+Le FMI combine des prêts, des réformes et des instruments de réserve
+Les prêts permettent de couvrir des besoins de balance des paiements
+Quote-part : Contribution financière de chaque État au FMI. Elle sert de référence pour plusieurs limites d’accès aux financements et pour la répartition des DTS.
+Mécanisme :
+Besoin urgent de devises
+→ accord avec le FMI
+→ décaissements par étapes
+→ réformes et revues du programme
+→ possibilité d’obtenir d’autres financements.
+Réformes possibles :
+Élargir la base fiscale et améliorer le recouvrement des recettes.
+Renforcer la supervision bancaire et la transparence des comptes publics.
+Modifier les règles de certains secteurs, notamment l’énergie.
+Prévoir un filet de protection sociale pour les ménages vulnérables.
+Deux exemples à mobiliser :
+[TABLEAU]
+## Pays | Intervention
+Sri Lanka, mars 2023 | Environ 3 milliards de dollars sur 48 mois. Stabilisation, réformes fiscales et traitement de la dette.
+Ghana, mai 2023 | Environ 3 milliards de dollars sur 36 mois, parallèlement à la restructuration de la dette.
+[/TABLEAU]
+Autre illustration — Salvador, 2025
+Dans le cadre d’un accord d’environ 1,4 milliard de dollars, l’acceptation du bitcoin devient volontaire, les impôts restent payables en dollars et l’exposition du secteur public au bitcoin est encadrée.
+Limite : Coût de l’ajustement
+En pleine récession, une hausse rapide des impôts ou une baisse des dépenses peut comprimer la demande. Le rythme de l’ajustement, la protection des ménages et le traitement de la dette influencent donc les effets du programme.
+Les prêts ciblent les pays qui sollicitent un financement. Les allocations de DTS renforcent les réserves des États membres selon leurs quotes-parts.
+Le recyclage des DTS permet de réorienter une partie des liquidités
+Droits de tirage spéciaux (DTS) : Actifs de réserve internationaux créés par le FMI et échangeables contre des monnaies utilisables.
+Allocation de DTS
+→ distribution selon les quotes-parts
+→ allocations plus importantes pour les États qui détiennent les plus grandes quotes-parts.
+Lecture : En 2021, le FMI alloue 456,5 milliards de DTS, soit l’équivalent de 650 milliards de dollars. Le G7 reçoit initialement environ 282 milliards de dollars, contre environ 33 milliards pour l’ensemble du continent africain.
+Mécanisme : Recyclage des DTS
+Pays disposant de réserves suffisantes
+→ réorientation volontaire d’une partie de leurs DTS
+→ dispositifs de financement du FMI
+→ prêts à conditions plus favorables pour les économies éligibles.
+👉 Selon la facilité utilisée, les prêts peuvent être accordés à taux faible ou nul, avec des échéances allant jusqu’à dix ans pour certains dispositifs. Les conditions de réforme et de suivi dépendent du programme.
+Réserves, swaps et prêts aident à absorber un choc. Les mesures préventives visent à éviter que les engagements les plus fragiles s’accumulent pendant la phase d’expansion.
+La prévention passe par un encadrement ciblé des capitaux et de la dette en devises
+La « peur du flottement » limite les marges de manœuvre
+Peur du flottement : Réticence à laisser varier librement la monnaie lorsqu’une appréciation risque de pénaliser les exportateurs et qu’une dépréciation peut alourdir les dettes en devises.
+[TABLEAU]
+## Situation | Changes fixes | Changes flottants
+Entrées massives | La banque centrale achète des devises et émet de la monnaie nationale pour défendre la parité. Sans stérilisation, cela peut alimenter le crédit et les tensions sur les prix. | Appréciation possible → compétitivité-prix affaiblie → incitation à intervenir.
+Sorties brutales | Vente de réserves ou hausse des taux → réserves diminuées ou activité pénalisée. | Dépréciation → dette en devises et importations plus coûteuses → incitation à réagir.
+[/TABLEAU]
+Hélène Rey (2015) : Du trilemme au dilemme
+Mobilité des capitaux + exposition au cycle financier mondial
+→ variations des taux étrangers et de l’appétit pour le risque transmises au crédit domestique
+→ autonomie monétaire limitée, y compris en changes flottants.
+Lorsque la fragilité vient de dettes courtes en devises, agir sur les entrées de capitaux peut limiter le risque avant que les créanciers se retirent.
+Les outils préventifs ciblent les flux les plus volatils
+[TABLEAU]
+## Instrument | Mécanisme | Exemple
+Réserve obligatoire non rémunérée | Une fraction des capitaux entrants est immobilisée → rendement réduit, surtout pour les placements courts. | Chili, Colombie.
+Taxation de certains flux entrants | Coût des placements de portefeuille ↑ → possibilité de freiner les afflux et l’appréciation. | Brésil, notamment à partir de 2009.
+Outils macroprudentiels | Plafonds sur les dettes en devises ou exigences de liquidité → capacité accrue à faire face à un retrait. | Encadrement des prêts en devises aux emprunteurs rémunérés en monnaie nationale.
+[/TABLEAU]
+Gita Gopinath (FMI, 2019) : Les contrôles ciblés peuvent servir d’instrument prudentiel lorsque des financements étrangers trop faciles encouragent l’accumulation de dette.
+Entrées et sorties de capitaux :
+En amont : encadrer les entrées les plus volatiles limite l’accumulation de dettes à court terme et en devises. Le pays réduit ainsi le montant qu’il devra refinancer si les prêteurs se retirent.
+Pendant la crise : freiner certaines sorties peut donner du temps, alors que les dettes en devises ont déjà été contractées. L’encadrement préventif agit donc sur la vulnérabilité qui s’accumule pendant la phase d’expansion.
+Lecture : Les contrôles de capitaux complètent les réserves et les financements d’urgence. Leur logique est d’agir avant le choc, en limitant notamment les entrées de court terme et l’endettement en devises.
+Les pays qui réduisent leur recours aux emprunts en devises doivent trouver des financements de remplacement. Le marché intérieur peut en fournir une partie.
+L’emprunt en monnaie nationale réduit le risque de change et modifie les autres risques
+Avantages :
+Une dépréciation n’augmente pas mécaniquement le montant de la dette en monnaie nationale.
+Les paiements dépendent moins des réserves de devises.
+Le développement d’un marché obligataire intérieur augmente les possibilités de placement et de financement.
+Limites :
+Épargne intérieure faible → financement disponible limité. C’est le cercle vicieux de la pauvreté de Ragnar Nurkse : faibles revenus → faible épargne → investissement insuffisant → faibles gains de productivité et de revenu.
+Taux élevés et échéances courtes → charge d’intérêt et risque de refinancement importants.
+Dette concentrée dans les banques locales → une crise souveraine peut fragiliser les banques qui détiennent les titres publics.
+Gouvernance fragile → risque de mauvaise allocation des fonds et de manque de transparence.
+Lecture : Entre 2000 et 2024, la dette intérieure prend davantage de place dans le financement des États représentés. Ce déplacement réduit l’exposition directe au change. Le coût des emprunts, leur maturité et la concentration des titres chez certains créanciers restent déterminants.
+Idée
+Le financement en monnaie nationale réduit le risque de change. Sa contribution à la stabilité dépend de la profondeur du marché intérieur, du coût des emprunts et de la capacité des banques à supporter leur exposition à l’État.
+À retenir — De la crise de change à sa prévention
+Les trois générations distinguent fondamentaux dégradés, anticipations autoréalisatrices et fragilité des bilans.
+La dette en devises relie la chute de la monnaie aux crises bancaires et souveraines.
+Les réserves, swaps et prêts multilatéraux apportent des liquidités. Une dette insoutenable appelle un traitement de la dette.
+La prévention repose sur la qualité des investissements financés, la maîtrise des engagements courts en devises et le développement de financements domestiques soutenables.

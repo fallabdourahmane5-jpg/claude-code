@@ -27,7 +27,7 @@ c('Pourquoi certains États restreignent-ils la convertibilité de leur monnaie 
 c('Qu’est-ce qu’une monnaie véhiculaire ?',
   'Une monnaie servant d’intermédiaire dans les échanges internationaux, y compris entre deux pays dont ce n’est pas la monnaie nationale.',
   x='Une entreprise européenne et une entreprise asiatique peuvent ainsi facturer en dollars.',
-  t='def', b=117)
+  t='def', b=117, aussi=['27'])
 
 c('Sur quoi repose la position centrale du dollar dans le système monétaire international ?',
   'Sur la complémentarité de ses fonctions d’intermédiaire des échanges, d’unité de compte et de réserve de valeur, soutenues par des marchés profonds et des effets de réseau.',

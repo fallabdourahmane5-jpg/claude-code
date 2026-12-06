@@ -114,7 +114,7 @@ c('Pourquoi les seuils de pauvreté internationaux doivent-ils être corrigés ?
 c('Que sont les droits de tirage spéciaux ?',
   'Une unité de compte internationale utilisée dans certains financements et règlements entre États et institutions.',
   x='Leur existence rappelle que les comparaisons internationales ne peuvent se faire à partir des seules monnaies nationales.',
-  t='def', b=306)
+  t='def', b=306, aussi=['28'])
 
 c('Quel écart d’espérance de vie le cours retient-il entre le Tchad et Hong Kong ?',
   'Environ 55 ans contre plus de 85 ans, soit un écart supérieur à trente ans.',

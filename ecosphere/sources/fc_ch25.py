@@ -707,7 +707,7 @@ c('Comment le Système monétaire européen a-t-il transformé le déficit fran�
 c('Qu’est-ce que le cercle vicieux de la monnaie faible ?',
   'Une dévaluation renchérit les importations, nourrit l’inflation, dégrade à nouveau la compétitivité et alimente les anticipations de nouvelles dévaluations.',
   x='L’effet d’une dévaluation dépend pourtant de la réaction des volumes : elle ne dégrade pas nécessairement durablement la balance commerciale.',
-  t='mec', b=2952)
+  t='mec', b=2952, aussi=['27'])
 
 c('Que décide le gouvernement français en mars 1983, et avec quelles conséquences ?',
   'Maintenir le franc dans le Système monétaire européen, ce qui implique d’abandonner la relance au profit d’une orientation restrictive.',

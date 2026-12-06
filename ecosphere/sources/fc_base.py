@@ -36,7 +36,7 @@ TYPES = {
 ANNEE = {}
 for _n in range(1, 11):
     ANNEE[str(_n)] = 1
-for _n in range(21, 27):
+for _n in range(21, 29):
     ANNEE[str(_n)] = 2
 
 # libellé court d'un chapitre tel qu'il doit s'afficher partout

@@ -644,7 +644,7 @@ c('Que décrit la courbe en J après une dépréciation ?',
 c('Qu’est-ce qu’un sudden stop ?',
   'Un arrêt brutal des entrées de capitaux étrangers, parfois accompagné de sorties massives.',
   x='Il peut découler d’une crise politique, d’une perte de confiance, d’une hausse du risque ou d’un meilleur rendement ailleurs.',
-  t='def', b=2683)
+  t='def', b=2683, aussi=['27'])
 
 c('Pourquoi l’endettement en devises accroît-il la vulnérabilité extérieure ?',
   'Parce qu’une dépréciation de la monnaie nationale alourdit mécaniquement le poids réel de la dette, alors que les revenus restent en monnaie locale.',
@@ -1429,7 +1429,7 @@ c('Que reprochent les États-Unis au Japon dans les années 1980, et comment ré
 c('Qu’est-ce que le tariff jumping ?',
   'Le contournement d’un droit de douane par une implantation productive directe sur le marché protégé.',
   x='Toyota à Valenciennes hier, le projet BYD en Hongrie aujourd’hui : le protectionnisme déplace les firmes plutôt qu’il ne réduit les échanges.',
-  t='def', b=5445)
+  t='def', b=5445, aussi=['28'])
 
 c('Comment la dématérialisation transforme-t-elle la mondialisation ?',
   'Les technologies numériques rendent internationalement échangeables des services bancaires, juridiques, informatiques ou des centres d’appels, sans déplacement de bien.',
@@ -1609,7 +1609,7 @@ c('Pourquoi les pays avancés dominent-ils encore les stocks d’IDE malgré la 
 c('Qu’est-ce que la globalisation financière ?',
   'La suppression progressive des obstacles à la circulation internationale des capitaux, pleinement organisée au début des années 1990.',
   x='L’ouverture financière mondiale augmente fortement de 1990 à 2007 avant de chuter avec la crise de 2008.',
-  t='def', b=6087)
+  t='def', b=6087, aussi=['28'])
 
 c('Quel effet de ciseaux pousse les États à libéraliser les mouvements de capitaux ?',
   'À partir des années 1970 : croissance plus faible, chômage et dépenses publiques en hausse, recettes fiscales qui ralentissent.',

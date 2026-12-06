@@ -268,7 +268,7 @@ c('Comment la sélection adverse se manifeste-t-elle sur le marché du crédit ?
 c('Qu’est-ce que l’aléa moral ?',
   'Le fait qu’un agent, une fois protégé, adopte un comportement plus risqué qu’auparavant.',
   x='Il survient après la signature du contrat, ce qui le distingue de la sélection adverse.',
-  t='def', b=648)
+  t='def', b=648, aussi=['28'])
 
 c('Comment le rôle de prêteur en dernier ressort engendre-t-il un aléa moral ?',
   'Les banques, sachant qu’elles seront sauvées, prennent davantage de risques.',
