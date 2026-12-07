@@ -296,6 +296,7 @@ function volet(){
     + '<div class="cm-ppath">' + chemin + '</div></div>'
     + '<div class="cm-pbody">' + corps(o) + pied + '</div>';
   z.classList.add('cm-open');
+  hauteurVolet();
   var bd = z.querySelector('.cm-pbody'); if(bd) bd.scrollTop = 0;
 }
 
@@ -318,7 +319,9 @@ function schCompare(d){
       + (l.v || []).map(function(v){ return '<td>' + rich(v) + '</td>'; }).join('')
       + '</tr>';
   });
-  return h + '</tbody></table>';
+  /* un tableau à plusieurs colonnes dépasse la largeur d'une carte : on le
+     laisse défiler horizontalement plutôt que déborder */
+  return '<div class="cm-cmpw">' + h + '</tbody></table></div>';
 }
 function schFlux(d){
   return '<div class="cm-flux">' + (d.routes || []).map(function(r){
@@ -357,7 +360,8 @@ function carteSchema(s){
     return '<button class="cm-gob" data-b="' + esc(b.i) + '">↑ ' + esc(b.t)
       + '</button>';
   }).join('');
-  return '<div class="cm-card cm-sc" id="cm-sc-' + esc(s.i) + '">'
+  return '<div class="cm-card cm-sc k-' + esc(s.k) + '" id="cm-sc-'
+    + esc(s.i) + '">'
     + '<div class="cm-sctop"><h4>' + esc(s.t) + '</h4><span class="cm-tag t-'
     + esc(s.k) + '">' + esc(SCL[s.k] || 'Schéma') + '</span></div>'
     + f(s.d || {})
@@ -432,6 +436,24 @@ function recentrer(){
   S.tx = (w - lw * S.z) / 2 - VUE.x * S.z;
   S.ty = (h - lh * S.z) / 2 - VUE.y * S.z;
   appliquer();
+}
+
+/* sur téléphone le volet monte depuis le bas ; la barre de navigation de
+   l'application est fixe et occupe une hauteur variable selon la largeur de
+   l'écran. On la mesure pour que le haut du volet — son étiquette et son
+   bouton de retour — reste visible. */
+function hauteurVolet(){
+  var z = document.getElementById('cm-panel');
+  if(!z) return;
+  var h = 0, n = document.querySelector('nav');
+  if(n){
+    var cs = window.getComputedStyle(n);
+    if(cs.position === 'fixed' || cs.position === 'sticky'){
+      var r = n.getBoundingClientRect();
+      if(r.top <= 2) h = Math.round(r.height);
+    }
+  }
+  z.style.setProperty('--cm-nav', (h || 0) + 'px');
 }
 
 function rendu(garderVue){
@@ -621,7 +643,7 @@ function monter(){
   glisser(st);
   window.addEventListener('resize', function(){
     clearTimeout(window.__cmRz);
-    window.__cmRz = setTimeout(function(){ recentrer(); }, 180);
+    window.__cmRz = setTimeout(function(){ recentrer(); hauteurVolet(); }, 180);
   });
   rendu();
   return true;
