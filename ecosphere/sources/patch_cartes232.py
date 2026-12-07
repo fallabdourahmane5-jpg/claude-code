@@ -91,7 +91,11 @@ AV3 = """function viserBloc(c, b){
     if(essais < 16) setTimeout(boucle, 120);
   })();
 }"""
-AP3 = """function viserBloc(c, b){
+AP3 = """var VISE = 0;
+function viserBloc(c, b){
+  /* un nouveau renvoi annule les relances du précédent, sinon deux repères
+     s'allumeraient en même temps */
+  var jeton = ++VISE;
   /* d'abord le marquage posé au découpage ; s'il a été effacé par un
      réaffichage du chapitre, on retrouve le bloc par son rang puis par son
      texte, débarrassé de sa ponctuation */
@@ -126,6 +130,7 @@ AP3 = """function viserBloc(c, b){
   var essais = 0, pose = null;
   (function boucle(){
     essais++;
+    if(jeton !== VISE) return;
     var el = reperer();
     if(el){ pose = el; flasher(el); relances(); return; }
     if(essais < 16) setTimeout(boucle, 120);
@@ -137,6 +142,7 @@ AP3 = """function viserBloc(c, b){
     [320, 700, 1400, 2400, 4200].forEach(function(ms){
       setTimeout(function(){
         try{
+          if(jeton !== VISE) return;
           if(pose && pose.isConnected && pose.classList.contains('rq-flash')) return;
           var p = document.getElementById('sect-cours');
           if(!p || !p.offsetParent) return;
