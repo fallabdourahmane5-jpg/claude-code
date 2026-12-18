@@ -1,0 +1,9 @@
+Les charges de l'application se régénèrent ainsi, depuis ce dossier :
+
+    A=../../versions/app_v235.html
+    for s in "eco-recherche-v218:D:rech.json" "eco-autour-notion:D:autour.json" \
+             "eco-atlas-idees:DATA:atlas.json" "eco-resumes:D:resumes.json"; do
+      IFS=: read -r id v out <<< "$s"; node litteral.mjs "$A" "$id" "$v" "$out"
+    done
+    node moisson.mjs      # FC_DATA, SUBJECTS_BANK_PREMIUM, AUTHORS (lus à l'exécution)
+    python3 bati_corpus.py
