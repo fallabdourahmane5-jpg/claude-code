@@ -1,0 +1,283 @@
+/* ÉcoSphère — assistant hors ligne
+   -------------------------------------------------------------------------
+   Tout est accroché à la palette de l'application (--bg, --s1, --acc…) :
+   la section doit se fondre dans le reste, pas ressembler à une pièce
+   rapportée. Aucune couleur n'est écrite en dur quand une variable existe. */
+
+#pg-ia{
+  --ia-acc:var(--acc,#7c6af7);
+  --ia-acc2:var(--acc3,#6af7c4);
+  --ia-bord:var(--bdr,#242d42);
+  --ia-bord2:var(--bdr2,#2e3a55);
+  --ia-txt:var(--txt,#e8eaf2);
+  --ia-txt2:var(--txt2,#8890a8);
+  --ia-txt3:var(--txt3,#4d5874);
+  --ia-s0:var(--bg,#0b0d11);
+  --ia-s1:var(--s1,#131720);
+  --ia-s2:var(--s2,#1a2033);
+  --ia-s3:var(--s3,#202840);
+}
+/* la règle de base masque les pages : ne la contredire que lorsque celle-ci
+   est affichée, sinon le chat resterait visible par-dessus les autres */
+#pg-ia.on{height:calc(100vh - var(--ia-nav,120px));display:flex;flex-direction:column;
+  overflow:hidden}
+#pg-ia *{box-sizing:border-box}
+#pg-ia button{font-family:inherit}
+
+.ia-shell{flex:1;display:grid;grid-template-columns:268px 1fr;min-height:0;
+  max-width:1500px;width:100%;margin:0 auto;background:var(--ia-s1);
+  border:1px solid var(--ia-bord);border-radius:16px;overflow:hidden}
+
+/* ---------------------------------------------------- colonne des échanges */
+.ia-cote{border-right:1px solid var(--ia-bord);background:var(--ia-s0);
+  display:flex;flex-direction:column;min-height:0}
+.ia-coteh{padding:14px 14px 10px;border-bottom:1px solid var(--ia-bord)}
+.ia-neuf{width:100%;border:0;background:var(--ia-acc);color:#fff;border-radius:10px;
+  padding:10px 12px;font-size:.86rem;font-weight:700;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;gap:7px}
+.ia-neuf:hover{filter:brightness(1.12)}
+.ia-liste{flex:1;overflow-y:auto;padding:8px}
+.ia-conv{padding:9px 11px;border-radius:9px;cursor:pointer;margin-bottom:3px;
+  display:flex;align-items:flex-start;gap:7px;border:1px solid transparent}
+.ia-conv:hover{background:var(--ia-s2)}
+.ia-conv.on{background:var(--ia-s2);border-color:var(--ia-bord2)}
+.ia-convt{flex:1;min-width:0;font-size:.82rem;color:var(--ia-txt);line-height:1.4;
+  overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.ia-convd{font-size:.68rem;color:var(--ia-txt3);margin-top:3px}
+.ia-sup{border:0;background:none;color:var(--ia-txt3);cursor:pointer;font-size:1rem;
+  padding:0 2px;line-height:1;opacity:0;flex:0 0 auto}
+.ia-conv:hover .ia-sup,.ia-conv.on .ia-sup{opacity:1}
+.ia-sup:hover{color:var(--err,#f76a6a)}
+.ia-vide{padding:14px;font-size:.78rem;color:var(--ia-txt3);line-height:1.6}
+
+/* ------------------------------------------------------------- conversation */
+.ia-main{display:flex;flex-direction:column;min-height:0;min-width:0}
+.ia-hau{display:flex;align-items:center;gap:10px;padding:11px 18px;
+  border-bottom:1px solid var(--ia-bord);flex-wrap:wrap;background:var(--ia-s1)}
+.ia-tit{font-size:.95rem;font-weight:700;color:var(--ia-txt);margin:0;flex:1;min-width:0;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ia-etiq{font-size:.67rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+  padding:4px 10px;border-radius:999px;background:var(--ia-s3);color:var(--ia-acc);
+  white-space:nowrap;border:1px solid var(--ia-bord2)}
+.ia-burger{display:none;border:1px solid var(--ia-bord);background:var(--ia-s2);
+  color:var(--ia-txt2);border-radius:9px;padding:6px 10px;cursor:pointer;font-size:.9rem}
+
+.ia-fil{flex:1;overflow-y:auto;padding:20px 18px 8px;scroll-behavior:smooth}
+.ia-filin{max-width:840px;margin:0 auto}
+
+.ia-acc{text-align:center;padding:24px 10px 10px}
+.ia-acci{font-size:2.1rem}
+.ia-acct{font-size:1.2rem;font-weight:700;color:var(--ia-txt);margin:10px 0 6px}
+.ia-accs{font-size:.9rem;color:var(--ia-txt2);line-height:1.65;max-width:580px;
+  margin:0 auto 18px}
+.ia-sugg{display:grid;grid-template-columns:repeat(auto-fit,minmax(238px,1fr));gap:9px;
+  max-width:740px;margin:0 auto;text-align:left}
+.ia-sug{border:1px solid var(--ia-bord);background:var(--ia-s2);border-radius:11px;
+  padding:11px 13px;cursor:pointer;font-size:.83rem;color:var(--ia-txt2);line-height:1.5}
+.ia-sug:hover{border-color:var(--ia-acc);color:var(--ia-txt);background:var(--ia-s3)}
+
+.ia-msg{margin-bottom:18px}
+.ia-q{background:var(--ia-acc);color:#fff;padding:10px 15px;border-radius:14px 14px 4px 14px;
+  font-size:.92rem;line-height:1.6;max-width:84%;margin-left:auto;width:fit-content}
+.ia-r{font-size:.91rem;color:var(--ia-txt);line-height:1.7}
+
+.ia-etat{display:flex;align-items:center;gap:9px;color:var(--ia-txt2);font-size:.86rem;
+  padding:6px 0}
+.ia-etat i,.ia-prep i{width:14px;height:14px;border:2px solid var(--ia-bord2);
+  border-top-color:var(--ia-acc);border-radius:50%;animation:ia-tourne .7s linear infinite;
+  flex:0 0 auto;display:inline-block}
+.ia-prep{display:flex;align-items:center;gap:9px;font-size:.86rem;color:var(--ia-txt2);
+  padding:10px 0}
+@keyframes ia-tourne{to{transform:rotate(360deg)}}
+
+/* ------------------------------------------------------- volet de saisie */
+.ia-bas{border-top:1px solid var(--ia-bord);padding:11px 18px 13px;background:var(--ia-s1)}
+.ia-basin{max-width:840px;margin:0 auto}
+.ia-zone{display:flex;gap:8px;align-items:flex-end;border:1px solid var(--ia-bord2);
+  background:var(--ia-s2);border-radius:14px;padding:7px 8px 7px 14px}
+.ia-zone:focus-within{border-color:var(--ia-acc)}
+#ia-saisie{flex:1;border:0;background:none;resize:none;outline:none;font-family:inherit;
+  font-size:.92rem;color:var(--ia-txt);line-height:1.55;max-height:170px;padding:5px 0}
+#ia-saisie::placeholder{color:var(--ia-txt3)}
+.ia-env{flex:0 0 auto;width:34px;height:34px;border:0;border-radius:10px;
+  background:var(--ia-acc);color:#fff;font-size:1rem;cursor:pointer}
+.ia-env:disabled{background:var(--ia-s3);color:var(--ia-txt3);cursor:not-allowed}
+.ia-pied{margin:8px 0 0;font-size:.72rem;color:var(--ia-txt3);text-align:center;
+  line-height:1.5}
+.ia-qb{border:0;background:none;color:var(--ia-acc);cursor:pointer;font-size:.72rem;
+  text-decoration:underline;padding:0}
+
+.ia-cchip{display:inline-flex;align-items:center;gap:7px;background:var(--ia-s3);
+  border:1px solid var(--ia-bord2);border-radius:999px;padding:5px 7px 5px 12px;
+  font-size:.76rem;color:var(--ia-txt2);margin-bottom:8px;max-width:100%}
+.ia-rj{border:0;background:none;color:var(--ia-txt3);cursor:pointer;font-size:.95rem;
+  line-height:1;padding:0 3px}
+.ia-rj:hover{color:var(--err,#f76a6a)}
+
+/* ----------------------------------------- boutons posés dans les pages */
+.ia-dem{border:1px solid var(--ia-bord2);background:var(--ia-s2);color:var(--ia-acc);
+  border-radius:9px;padding:6px 12px;font-size:.78rem;font-weight:600;cursor:pointer;
+  margin-left:8px}
+.ia-dem:hover{background:var(--ia-s3)}
+
+/* le bouton posé sur un titre de cours ne doit rien déplacer : la moindre
+   hauteur ajoutée, multipliée par les centaines de titres d'un chapitre,
+   décalerait la page et ferait manquer leur cible aux renvois des autres
+   sections. Il est donc sorti du flux, dans une ancre de taille nulle. */
+.ia-anch{position:relative;display:inline-block;width:0;height:0;overflow:visible;
+  vertical-align:baseline}
+.ia-demh{position:absolute;left:10px;top:-11px;padding:3px 9px;font-size:.66rem;
+  white-space:nowrap;opacity:0;transition:opacity .12s;border:1px solid var(--ia-bord2);
+  background:var(--ia-s2);color:var(--ia-acc);border-radius:7px;cursor:pointer}
+h2:hover .ia-demh,h3:hover .ia-demh,h4:hover .ia-demh,.ia-demh:focus{opacity:1}
+@media (hover:none){.ia-demh{opacity:.5}}
+
+/* ======================= contenu composé des réponses ================== */
+
+.ia-h{margin:0 0 10px}
+.ia-h h3{font-size:1.07rem;font-weight:700;color:var(--ia-txt);margin:0;line-height:1.35}
+.ia-h .ia-st{font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+  color:var(--ia-acc);margin:5px 0 0}
+
+.ia-r h4.ia-s{font-size:.82rem;font-weight:700;color:var(--ia-txt);margin:17px 0 8px;
+  padding-top:12px;border-top:1px solid var(--ia-bord);letter-spacing:.02em}
+.ia-r h4.ia-s:first-child{border-top:0;padding-top:0;margin-top:4px}
+.ia-r p{margin:0 0 9px;line-height:1.7}
+.ia-r ul,.ia-r ol{margin:0 0 10px;padding-left:20px}
+.ia-r li{margin-bottom:7px;line-height:1.62}
+.ia-r strong{color:var(--ia-txt);font-weight:600}
+.ia-r em{color:var(--ia-txt2)}
+
+/* le motif d'un lien : c'est l'information la plus précieuse d'un schéma,
+   elle mérite d'être lisible d'un coup d'œil et non noyée dans le texte */
+.ia-pq{display:block;margin-top:4px;padding-left:11px;border-left:2px solid var(--ia-acc2);
+  color:var(--ia-txt2);font-size:.87rem;line-height:1.62}
+
+.ia-etapes{counter-reset:ia-et;list-style:none;padding-left:0;margin:0 0 12px}
+.ia-etapes>li{counter-increment:ia-et;position:relative;padding:11px 13px 11px 42px;
+  border:1px solid var(--ia-bord);border-radius:11px;margin-bottom:8px;
+  background:var(--ia-s2)}
+.ia-etapes>li::before{content:counter(ia-et);position:absolute;left:12px;top:12px;
+  width:21px;height:21px;border-radius:50%;background:var(--ia-acc);color:#fff;
+  font-size:.71rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+
+.ia-cas{border:1px solid var(--ia-bord);border-left:3px solid var(--ia-acc);
+  border-radius:11px;padding:12px 14px;margin-bottom:9px;background:var(--ia-s2)}
+.ia-cast{font-weight:700;color:var(--ia-txt);margin:0 0 6px!important;font-size:.95rem}
+.ia-cas ul{margin-bottom:0}
+
+.ia-tab{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 12px;
+  border:1px solid var(--ia-bord);border-radius:11px}
+.ia-tab table{border-collapse:collapse;width:100%;min-width:480px;font-size:.85rem}
+.ia-tab th,.ia-tab td{border-bottom:1px solid var(--ia-bord);padding:9px 12px;
+  text-align:left;vertical-align:top;line-height:1.58;color:var(--ia-txt2)}
+.ia-tab thead th{background:var(--ia-s3);font-weight:700;color:var(--ia-txt)}
+.ia-tab tbody th{width:140px;font-weight:600;color:var(--ia-txt);background:var(--ia-s2)}
+.ia-tab tr:last-child th,.ia-tab tr:last-child td{border-bottom:0}
+
+.ia-plan{border:1px solid var(--ia-bord);border-radius:11px;padding:12px 14px;
+  background:var(--ia-s2);margin-bottom:12px}
+.ia-plan p{margin:0 0 5px;line-height:1.58;color:var(--ia-txt2)}
+.ia-p1{font-weight:700;color:var(--ia-txt)!important;margin-top:10px!important}
+.ia-plan .ia-p1:first-child{margin-top:0!important}
+.ia-p2{font-weight:600;padding-left:13px;color:var(--ia-txt)!important}
+.ia-p3{padding-left:27px;font-size:.87rem}
+
+.ia-exo{border:1px solid var(--ia-bord);border-radius:11px;padding:12px 14px;
+  margin-bottom:9px;background:var(--ia-s2)}
+.ia-exq{font-weight:600;color:var(--ia-txt);margin:0 0 8px!important;
+  display:flex;gap:9px;align-items:flex-start}
+.ia-exq>span{flex:0 0 auto;width:20px;height:20px;border-radius:50%;background:var(--ia-acc);
+  color:#fff;font-size:.69rem;font-weight:700;display:flex;align-items:center;
+  justify-content:center;margin-top:3px}
+.ia-opts{margin:0 0 9px;padding-left:23px;color:var(--ia-txt2)}
+.ia-opts li{margin-bottom:3px}
+.ia-rev{border:1px solid var(--ia-bord2);background:var(--ia-s3);border-radius:8px;
+  padding:5px 12px;font-size:.78rem;font-weight:600;color:var(--ia-txt2);cursor:pointer}
+.ia-rev:hover{border-color:var(--ia-acc);color:var(--ia-acc)}
+.ia-rep{margin-top:9px;padding:10px 12px;border-radius:9px;
+  background:color-mix(in srgb,var(--ok,#6af7a2) 11%,transparent);
+  border:1px solid color-mix(in srgb,var(--ok,#6af7a2) 34%,transparent);
+  font-size:.87rem;line-height:1.62;color:var(--ok,#6af7a2)}
+
+.ia-note{font-size:.85rem;color:var(--ia-txt2);background:var(--ia-s2);
+  border:1px solid var(--ia-bord);border-radius:9px;padding:10px 12px;line-height:1.62;
+  margin:0 0 11px}
+
+.ia-rens{display:flex;flex-wrap:wrap;gap:6px;margin:5px 0 13px}
+.ia-ren{border:1px solid var(--ia-bord2);background:var(--ia-s2);border-radius:999px;
+  padding:5px 13px;font-size:.76rem;font-weight:500;color:var(--ia-txt2);cursor:pointer;
+  max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ia-ren:hover{border-color:var(--ia-acc);color:var(--ia-acc);background:var(--ia-s3)}
+
+.ia-fam{font-size:.72rem;color:var(--ia-txt3);font-weight:500}
+
+.ia-cit{display:inline-flex;align-items:center;justify-content:center;min-width:18px;
+  height:18px;padding:0 5px;margin-left:3px;border-radius:5px;border:1px solid var(--ia-bord2);
+  background:var(--ia-s3);color:var(--ia-acc);font-size:.68rem;font-weight:700;
+  cursor:pointer;vertical-align:1px}
+.ia-cit:hover{background:var(--ia-acc);color:#fff;border-color:var(--ia-acc)}
+
+.ia-src{margin-top:13px;border:1px solid var(--ia-bord);border-radius:11px;overflow:hidden}
+.ia-srch{padding:9px 13px;background:var(--ia-s2);font-size:.75rem;font-weight:700;
+  color:var(--ia-txt2);cursor:pointer;display:flex;align-items:center;gap:8px;
+  text-transform:uppercase;letter-spacing:.04em}
+.ia-srch:hover{background:var(--ia-s3)}
+.ia-car{display:inline-block;transition:transform .15s;font-size:.6rem}
+.ia-srcb{display:none;padding:10px 12px}
+.ia-src.open .ia-srcb{display:block}
+.ia-src.open .ia-car{transform:rotate(90deg)}
+.ia-so{display:flex;gap:9px;padding:7px 0;border-bottom:1px solid var(--ia-bord)}
+.ia-so:last-child{border-bottom:0}
+.ia-sn{flex:0 0 auto;width:19px;height:19px;border-radius:5px;background:var(--ia-s3);
+  border:1px solid var(--ia-bord2);color:var(--ia-acc);font-size:.68rem;font-weight:700;
+  display:flex;align-items:center;justify-content:center;margin-top:2px}
+.ia-sc{font-size:.84rem;color:var(--ia-txt);line-height:1.5}
+
+.ia-suites{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;padding-top:11px;
+  border-top:1px dashed var(--ia-bord)}
+.ia-suite{border:1px dashed var(--ia-bord2);background:transparent;border-radius:999px;
+  padding:5px 13px;font-size:.77rem;color:var(--ia-txt2);cursor:pointer}
+.ia-suite:hover{border-style:solid;border-color:var(--ia-acc);color:var(--ia-acc);
+  background:var(--ia-s2)}
+
+.ia-err{border:1px solid color-mix(in srgb,var(--err,#f76a6a) 40%,transparent);
+  background:color-mix(in srgb,var(--err,#f76a6a) 10%,transparent);border-radius:11px;
+  padding:12px 14px;color:var(--ia-txt)}
+.ia-err p{color:var(--ia-txt2);font-size:.87rem}
+
+/* l'annonce de ce que l'assistant est, et n'est pas */
+.ia-franc{border:1px solid color-mix(in srgb,var(--acc2,#f7a26a) 38%,transparent);
+  background:color-mix(in srgb,var(--acc2,#f7a26a) 8%,transparent);border-radius:12px;
+  padding:14px 16px;margin:0 0 18px;font-size:.86rem;line-height:1.68;color:var(--ia-txt2)}
+.ia-franc h4{margin:0 0 8px;font-size:.9rem;font-weight:700;color:var(--acc2,#f7a26a)}
+.ia-franc strong{color:var(--ia-txt)}
+.ia-franc ul{margin:8px 0 0;padding-left:19px}
+.ia-franc li{margin-bottom:5px}
+.ia-franc .ia-ok{margin-top:11px;border:1px solid var(--ia-bord2);background:var(--ia-s2);
+  border-radius:8px;padding:6px 14px;font-size:.78rem;font-weight:600;color:var(--ia-txt);
+  cursor:pointer}
+.ia-franc .ia-ok:hover{border-color:var(--acc2,#f7a26a)}
+
+/* ----------------------------------------------------------- adaptations */
+@media (max-width:1000px){
+  .ia-shell{grid-template-columns:1fr;border-radius:13px}
+  .ia-burger{display:block}
+  .ia-cote{position:absolute;z-index:40;width:276px;height:100%;transform:translateX(-102%);
+    transition:transform .2s;box-shadow:0 0 40px rgba(0,0,0,.5)}
+  .ia-cote.ouvert{transform:translateX(0)}
+  .ia-main{position:relative}
+}
+@media (max-width:640px){
+  .ia-fil{padding:15px 13px 6px}
+  .ia-bas{padding:9px 13px 11px}
+  .ia-hau{padding:9px 13px}
+  .ia-q{max-width:92%;font-size:.89rem}
+  .ia-r{font-size:.89rem}
+  .ia-sugg{grid-template-columns:1fr}
+  .ia-tab table{min-width:360px}
+  .ia-tab tbody th{width:96px}
+  .ia-etapes>li{padding:10px 11px 10px 38px}
+  .ia-cas,.ia-exo{padding:10px 12px}
+  .ia-h h3{font-size:1rem}
+}
