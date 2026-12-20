@@ -1,0 +1,3595 @@
+{
+ "29": [
+  {
+   "id": "ch29-q001",
+   "ch": 29,
+   "sp": "c29-01",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Quel poids économique l’Union européenne représente-t-elle en 2025 ?",
+   "b": 26,
+   "opts": [
+    "Environ 600 millions d’habitants et 25 % du PIB mondial",
+    "Environ 450 millions d’habitants, 21 000 milliards de dollars de PIB et environ 17 % du PIB mondial",
+    "Environ 450 millions d’habitants mais moins de 10 % du commerce mondial",
+    "Environ 300 millions d’habitants et 10 % du PIB mondial"
+   ],
+   "ans": 1,
+   "exp": "Vingt-sept États membres, environ 450 millions d’habitants, 21 000 milliards de dollars de PIB en 2025, soit environ 17 % du PIB mondial et 15 % du commerce international. Ces ordres de grandeur servent à rappeler, avant toute discussion du décrochage, que l’Union reste l’un des trois grands pôles de l’économie mondiale.",
+   "why": [
+    "Ni la population ni la part dans le PIB mondial ne correspondent.",
+    "La part dans le commerce international atteint environ 15 %.",
+    "Ce serait sous-estimer très largement le poids démographique et économique de l’Union."
+   ]
+  },
+  {
+   "id": "ch29-q002",
+   "ch": 29,
+   "sp": "c29-01",
+   "niv": "comprendre",
+   "type": "vf",
+   "q": "Les vingt-sept États membres de l’Union européenne partagent tous l’euro.",
+   "b": 26,
+   "ans": false,
+   "exp": "Vingt et un États sur vingt-sept partagent la monnaie unique en 2026. La distinction est décisive : la Pologne, étude de cas du chapitre, réussit son rattrapage tout en conservant le zloty. Un sujet sur l’intégration européenne ne se réduit donc pas à un sujet sur l’euro.",
+   "src": "Union européenne et zone euro : deux périmètres distincts."
+  },
+  {
+   "id": "ch29-q003",
+   "ch": 29,
+   "sp": "c29-01",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Que récompense le prix Nobel de la paix décerné à l’Union européenne en 2012 ?",
+   "b": 11,
+   "opts": [
+    "La réussite du marché intérieur",
+    "La transformation en coopération durable d’un continent déchiré par deux guerres mondiales",
+    "La politique de cohésion en faveur des régions les plus pauvres",
+    "La création de la monnaie unique"
+   ],
+   "ans": 1,
+   "exp": "Le prix est décerné au moment même de la crise des dettes souveraines. Il rappelle que le premier acquis européen est politique et non économique : la déclaration Schuman de 1950 visait à rendre la guerre « non seulement impensable, mais matériellement impossible ».",
+   "why": [
+    "Le marché intérieur est un moyen, non la fin reconnue par le prix.",
+    "La cohésion est une politique parmi d’autres, pas l’objet du prix.",
+    "L’euro n’est pas l’objet de cette distinction."
+   ]
+  },
+  {
+   "id": "ch29-q004",
+   "ch": 29,
+   "sp": "c29-01",
+   "niv": "comprendre",
+   "type": "qcmm",
+   "q": "Quels problèmes économiques l’introduction du chapitre identifie-t-elle pour l’Union européenne ?",
+   "b": 60,
+   "opts": [
+    "Une croissance durablement faible",
+    "Des dépendances stratégiques, notamment énergétiques et technologiques",
+    "Le caractère sous-optimal de la zone monétaire",
+    "Une population active en forte expansion",
+    "Une absence totale de politique industrielle commune"
+   ],
+   "ans": [
+    0,
+    1,
+    2
+   ],
+   "exp": "Les trois difficultés ne sont pas indépendantes : l’hétérogénéité des économies complique les politiques communes, qui pèsent à leur tour sur la croissance. Le vieillissement démographique limite au contraire la progression de la population active, et une politique industrielle européenne existe, même si elle reste en construction.",
+   "why": [
+    "Exact : la croissance européenne est durablement inférieure à celle de ses rivaux.",
+    "Exact : énergie, technologies et matériaux critiques.",
+    "Exact : la zone euro ne remplit qu’un critère d’optimalité sur trois.",
+    "Faux : le vieillissement limite la population active.",
+    "Faux : PIIEC et NZIA en témoignent, même si leurs moyens sont limités."
+   ]
+  },
+  {
+   "id": "ch29-q005",
+   "ch": 29,
+   "sp": "c29-01",
+   "niv": "raisonner",
+   "type": "courte",
+   "q": "Pourquoi l’hétérogénéité des économies européennes complique-t-elle la conduite de politiques communes ?",
+   "b": 90,
+   "ans": {
+    "modele": "Les États membres diffèrent par leurs structures productives, leurs rythmes de croissance, leurs taux d’inflation, leurs niveaux d’endettement et leurs modèles sociaux. Or la politique monétaire est unique : la BCE ne peut pas fixer un taux directeur par pays. Une même décision est donc adaptée à certaines économies et inadaptée à d’autres, et peut même amplifier les divergences — comme dans les années 2000, lorsque des taux réels faibles au Sud ont alimenté le crédit et l’inflation là où elle était déjà la plus forte. L’hétérogénéité se traduit donc en chocs asymétriques, que la politique commune ne peut pas traiter pays par pays.",
+    "cles": [
+     {
+      "f": [
+       "structure",
+       "specialisation",
+       "productif"
+      ],
+      "l": "l’hétérogénéité des structures productives"
+     },
+     {
+      "f": [
+       "taux directeur",
+       "bce",
+       "un seul taux"
+      ],
+      "l": "l’impossibilité d’un taux par pays"
+     },
+     {
+      "f": [
+       "asymetrique",
+       "choc"
+      ],
+      "l": "les chocs asymétriques"
+     },
+     {
+      "f": [
+       "divergence",
+       "amplifi",
+       "taux reel"
+      ],
+      "l": "l’amplification possible des divergences"
+     }
+    ]
+   },
+   "exp": "Le lien entre hétérogénéité et chocs asymétriques est la colonne vertébrale de la deuxième partie du chapitre : il explique pourquoi la zone euro a besoin de mécanismes d’ajustement de substitution — mobilité du travail ou transferts budgétaires — dont elle ne dispose pas à l’échelle requise."
+  },
+  {
+   "id": "ch29-q006",
+   "ch": 29,
+   "sp": "c29-01",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Quelles dépendances structurelles Branko Milanovic souligne-t-il à propos de l’Europe ?",
+   "b": 46,
+   "opts": [
+    "La dépendance alimentaire et la dépendance militaire",
+    "La dépendance aux matières premières agricoles uniquement",
+    "La dépendance financière vis-à-vis de la Chine",
+    "La dépendance énergétique et la contrainte démographique"
+   ],
+   "ans": 3,
+   "exp": "Les États-Unis disposent de capacités nationales de production d’énergie, ce qui les a bien moins exposés à la crise énergétique. Quant au vieillissement, l’immigration pourrait partiellement le compenser, mais les contestations politiques rendent difficile l’organisation d’une politique migratoire commune.",
+   "why": [
+    "La dépendance militaire est réelle mais n’est pas celle que Milanovic met en avant ici.",
+    "La dépendance énergétique dépasse largement l’agriculture.",
+    "Le cours ne retient pas une dépendance financière vis-à-vis de la Chine."
+   ]
+  },
+  {
+   "id": "ch29-q007",
+   "ch": 29,
+   "sp": "c29-02",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Que propose Robert Schuman dans sa déclaration du 9 mai 1950 ?",
+   "b": 159,
+   "opts": [
+    "Un marché commun de l’agriculture",
+    "La création immédiate d’une monnaie commune",
+    "De placer la production franco-allemande de charbon et d’acier sous une haute autorité commune",
+    "La suppression de tous les droits de douane européens"
+   ],
+   "ans": 2,
+   "exp": "Le charbon et l’acier sont les intrants de l’industrie lourde et de l’armement. Les mettre en commun retire aux États la maîtrise exclusive de ce qui rend la guerre possible : l’objectif est de la rendre « non seulement impensable, mais matériellement impossible ». La CECA naît de cette proposition en 1951.",
+   "why": [
+    "La PAC sera mise en œuvre en 1962, après le traité de Rome.",
+    "La monnaie unique ne viendra qu’un demi-siècle plus tard.",
+    "L’union douanière ne sera achevée qu’en 1968."
+   ]
+  },
+  {
+   "id": "ch29-q008",
+   "ch": 29,
+   "sp": "c29-02",
+   "niv": "connaitre",
+   "type": "ordre",
+   "q": "Remettez dans l’ordre chronologique les grandes étapes de la construction européenne.",
+   "b": 157,
+   "ans": [
+    "Déclaration Schuman, en 1950",
+    "Création de la CECA, en 1951",
+    "Traité de Rome et Communauté économique européenne, en 1957",
+    "Achèvement de l’union douanière, en 1968",
+    "Acte unique européen et relance des quatre libertés, en 1986",
+    "Traité de Maastricht et critères de convergence, en 1992",
+    "Naissance de l’euro scriptural, en 1999"
+   ],
+   "exp": "La chronologie montre le rythme réel de l’intégration : onze ans entre le traité de Rome et l’union douanière, près de trente ans entre le traité de Rome et la relance du marché commun par l’Acte unique. C’est ce rythme que François Perroux résume en 1974 : « Gagnant en extension, l’Europe perd en intensité. »"
+  },
+  {
+   "id": "ch29-q009",
+   "ch": 29,
+   "sp": "c29-02",
+   "niv": "connaitre",
+   "type": "ordre",
+   "q": "Classez les cinq degrés d’intégration économique de Béla Balassa, du moins au plus intégré.",
+   "b": 183,
+   "ans": [
+    "Zone de libre-échange",
+    "Union douanière",
+    "Marché commun",
+    "Union économique et monétaire",
+    "Intégration économique totale"
+   ],
+   "exp": "Chaque degré ajoute un élément au précédent : tarif extérieur commun, puis libre circulation des facteurs, puis harmonisation des politiques, puis autorité supranationale. L’Union européenne se situe entre le quatrième et le cinquième degré : elle a unifié sa monnaie mais pas ses budgets."
+  },
+  {
+   "id": "ch29-q010",
+   "ch": 29,
+   "sp": "c29-02",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Qu’est-ce qui distingue une union douanière d’une zone de libre-échange ?",
+   "b": 185,
+   "opts": [
+    "L’harmonisation des politiques budgétaires",
+    "L’existence d’une monnaie commune",
+    "L’adoption d’un tarif extérieur commun vis-à-vis des pays tiers",
+    "La libre circulation des travailleurs"
+   ],
+   "ans": 2,
+   "exp": "Dans une zone de libre-échange, chaque membre conserve sa politique commerciale vis-à-vis de l’extérieur, ce qui oblige à contrôler l’origine des marchandises. Le tarif extérieur commun rend ce contrôle inutile mais impose de négocier la politique commerciale en commun.",
+   "why": [
+    "L’harmonisation relève de l’union économique.",
+    "La monnaie commune relève de l’union économique et monétaire.",
+    "La libre circulation des facteurs caractérise le marché commun."
+   ]
+  },
+  {
+   "id": "ch29-q011",
+   "ch": 29,
+   "sp": "c29-02",
+   "niv": "comprendre",
+   "type": "assoc",
+   "q": "Associez chaque degré d’intégration de Balassa à l’élément qui le caractérise.",
+   "b": 186,
+   "ans": [
+    [
+     "Zone de libre-échange",
+     "suppression des obstacles commerciaux entre les membres"
+    ],
+    [
+     "Union douanière",
+     "tarif extérieur commun vis-à-vis des pays tiers"
+    ],
+    [
+     "Marché commun",
+     "libre circulation des biens, services, capitaux et travailleurs"
+    ],
+    [
+     "Union économique",
+     "coordination et harmonisation des politiques économiques"
+    ],
+    [
+     "Intégration totale",
+     "unification des politiques et autorité supranationale"
+    ]
+   ],
+   "exp": "La progression obéit à une logique d’engrenage : chaque étape fait apparaître un besoin de coordination supplémentaire. Le marché commun accroît l’interdépendance et appelle une coordination monétaire ; l’union monétaire appelle à son tour une coordination budgétaire. Cette progression n’est cependant ni automatique ni inéluctable."
+  },
+  {
+   "id": "ch29-q012",
+   "ch": 29,
+   "sp": "c29-02",
+   "niv": "raisonner",
+   "type": "vf",
+   "q": "Selon François Perroux, l’Union européenne, en gagnant en extension, perd en intensité.",
+   "b": 208,
+   "ans": true,
+   "exp": "C’est la formule de Perroux en 1974. Chaque adhésion accroît l’hétérogénéité des situations, multiplie les intérêts à concilier dans les domaines restés unanimes et augmente les besoins de convergence financés par un budget plafonné. La thèse doit toutefois être nuancée : la politique de cohésion a produit une convergence réelle, et chaque élargissement a été accompagné d’une réforme institutionnelle.",
+   "src": "Perroux (1974) sur la tension entre extension et intensité."
+  },
+  {
+   "id": "ch29-q013",
+   "ch": 29,
+   "sp": "c29-02",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Quelle distinction sépare l’élargissement de l’approfondissement ?",
+   "b": 198,
+   "opts": [
+    "L’élargissement est économique, l’approfondissement est politique",
+    "L’élargissement concerne la monnaie, l’approfondissement le commerce",
+    "Les deux termes sont synonymes dans le vocabulaire européen",
+    "L’élargissement étend l’Union à de nouveaux membres, l’approfondissement renforce l’intégration entre les membres existants"
+   ],
+   "ans": 3,
+   "exp": "Les cinq étapes de Balassa mesurent l’approfondissement, pas l’extension géographique : une Union plus vaste n’est pas une Union plus intégrée. Les deux mouvements peuvent entrer en concurrence, puisque l’élargissement accroît l’hétérogénéité que l’approfondissement doit surmonter.",
+   "why": [
+    "L’approfondissement est d’abord économique, même s’il appelle une dimension politique.",
+    "La distinction ne porte pas sur les domaines concernés.",
+    "Les deux notions sont au contraire soigneusement distinguées."
+   ]
+  },
+  {
+   "id": "ch29-q014",
+   "ch": 29,
+   "sp": "c29-03",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Qu’est-ce qui distingue la convergence réelle de la convergence nominale ?",
+   "b": 225,
+   "opts": [
+    "La convergence réelle porte sur les prix, la nominale sur la production",
+    "La convergence réelle porte sur les niveaux de vie et la productivité, la nominale sur l’inflation, les taux d’intérêt et les finances publiques",
+    "Les deux notions désignent le même phénomène mesuré différemment",
+    "La convergence réelle concerne les pays, la nominale les régions"
+   ],
+   "ans": 1,
+   "exp": "La distinction est décisive pour juger l’intégration européenne : les critères de Maastricht portent sur la convergence nominale, tandis que la politique de cohésion vise la convergence réelle. Les deux peuvent diverger : la première décennie de l’euro associe un rapprochement des niveaux de vie et une divergence des structures productives.",
+   "why": [
+    "Les deux notions sont inversées dans cette proposition.",
+    "Elles peuvent au contraire évoluer en sens opposé.",
+    "L’échelle géographique n’est pas le critère de distinction."
+   ]
+  },
+  {
+   "id": "ch29-q015",
+   "ch": 29,
+   "sp": "c29-03",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Que montre l’analyse du vote du Brexit par Thomas Piketty ?",
+   "b": 262,
+   "opts": [
+    "Les électeurs les plus âgés ont massivement voté pour la sortie, sans autre clivage",
+    "Le vote a reproduit le clivage traditionnel entre les deux grands partis",
+    "Le vote a suivi un clivage régional entre Nord et Sud",
+    "Près de 70 % des 30 % les moins favorisés ont voté pour la sortie, contre environ 25 % des 10 % les plus favorisés"
+   ],
+   "ans": 3,
+   "exp": "Le clivage ne recoupe pas les partis mais la position dans la hiérarchie des niveaux de vie : le référendum se lit comme une réaction des perdants de l’ouverture. Dani Rodrik en donne la clé théorique avec son triangle d’incompatibilité entre hyperglobalisation, souveraineté nationale et démocratie.",
+   "why": [
+    "L’âge a joué, mais l’analyse retenue porte sur le niveau de vie.",
+    "Le vote a au contraire traversé les partis.",
+    "Le clivage géographique existe, mais ce n’est pas celui que Piketty met en avant."
+   ]
+  },
+  {
+   "id": "ch29-q016",
+   "ch": 29,
+   "sp": "c29-03",
+   "niv": "appliquer",
+   "type": "qcm",
+   "q": "Par quel canal principal le Brexit a-t-il pesé sur l’économie britannique ?",
+   "b": 271,
+   "opts": [
+    "Par une dépréciation de la livre rendant les importations impossibles",
+    "Par l’incertitude économique et réglementaire, qui a fait reporter ou annuler des projets d’investissement",
+    "Par la seule perte du passeport financier des banques de la City",
+    "Par une pénurie immédiate de main-d’œuvre dans l’industrie"
+   ],
+   "ans": 1,
+   "exp": "On retrouve le principe de l’accélérateur : les variations de l’activité se répercutent, amplifiées, sur l’investissement. Les effets sont difficiles à isoler, puisque l’entrée en vigueur du Brexit coïncide avec la crise sanitaire de 2020 — ce qui n’empêche pas Bloom et ses coauteurs d’estimer la perte entre 6 et 8 % du PIB.",
+   "why": [
+    "La livre s’est dépréciée, mais ce n’est pas le mécanisme mis en avant.",
+    "La question du passeport financier n’épuise pas l’effet mesuré.",
+    "Des tensions sur la main-d’œuvre ont existé, mais ce n’est pas le canal principal retenu."
+   ]
+  },
+  {
+   "id": "ch29-q017",
+   "ch": 29,
+   "sp": "c29-03",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "À combien Bloom et ses coauteurs estiment-ils en 2025 le coût du Brexit ?",
+   "b": 269,
+   "opts": [
+    "Entre 6 et 8 % du PIB britannique",
+    "Entre 15 et 20 % du PIB britannique",
+    "Entre 1 et 2 % du PIB britannique",
+    "Un gain net de 2 % du PIB britannique"
+   ],
+   "ans": 0,
+   "exp": "Le chiffre permet de passer de l’analyse politique du vote à son évaluation économique. Il illustre le triangle de Rodrik : le choix de la souveraineté contre l’intégration a un coût économique mesurable.",
+   "why": [
+    "Aucune estimation du cours ne va jusque-là.",
+    "L’estimation est nettement plus élevée.",
+    "Les travaux cités concluent à une perte, non à un gain."
+   ]
+  },
+  {
+   "id": "ch29-q018",
+   "ch": 29,
+   "sp": "c29-03",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Que soutient le triangle d’incompatibilité politique de Dani Rodrik ?",
+   "b": 261,
+   "opts": [
+    "Concurrence, innovation et protection sociale sont incompatibles",
+    "Croissance, plein emploi et stabilité des prix sont incompatibles",
+    "Hyperglobalisation, souveraineté nationale et démocratie ne peuvent être poursuivies simultanément",
+    "Libre circulation des capitaux, change fixe et politique monétaire autonome sont incompatibles"
+   ],
+   "ans": 2,
+   "exp": "Pousser l’intégration économique très loin suppose soit de renoncer à la souveraineté nationale, en transférant les décisions à un niveau supranational, soit de restreindre la démocratie, en soustrayant les règles économiques au débat national. Le Brexit se lit comme le choix de la souveraineté contre l’intégration.",
+   "why": [
+    "Cette incompatibilité n’est pas formulée ainsi.",
+    "Aucun de ces trois objectifs n’est posé en triangle par le cours.",
+    "C’est le triangle d’incompatibilité de Mundell, monétaire et non politique."
+   ]
+  },
+  {
+   "id": "ch29-q019",
+   "ch": 29,
+   "sp": "c29-04",
+   "niv": "connaitre",
+   "type": "assoc",
+   "q": "Associez chaque institution européenne à la logique dont elle relève.",
+   "b": 279,
+   "ans": [
+    [
+     "Commission européenne",
+     "logique supranationale, monopole de l’initiative législative"
+    ],
+    [
+     "Parlement européen",
+     "logique supranationale, 720 députés élus au suffrage direct"
+    ],
+    [
+     "Banque centrale européenne",
+     "logique supranationale, politique monétaire commune"
+    ],
+    [
+     "Conseil européen et Conseil de l’Union",
+     "logique intergouvernementale, représentation des États"
+    ]
+   ],
+   "exp": "La construction européenne associe les deux logiques : les institutions supranationales disposent d’un pouvoir propre, tandis que les institutions intergouvernementales permettent aux États de défendre leurs intérêts. C’est pourquoi l’approfondissement du fédéralisme budgétaire rencontre des réticences durables."
+  },
+  {
+   "id": "ch29-q020",
+   "ch": 29,
+   "sp": "c29-04",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Quelles conditions définissent la majorité qualifiée au Conseil de l’Union européenne ?",
+   "b": 290,
+   "opts": [
+    "L’accord de 55 % des États membres représentant au moins 65 % de la population",
+    "L’unanimité des États de la zone euro",
+    "Les deux tiers des États membres, sans condition de population",
+    "La majorité simple des États membres"
+   ],
+   "ans": 0,
+   "exp": "Ce mode de décision permet de dépasser l’unanimité, qui subsiste toutefois dans des domaines décisifs, notamment fiscaux. La double condition — nombre d’États et poids démographique — évite qu’une coalition de petits États impose sa décision, ou l’inverse.",
+   "why": [
+    "L’unanimité subsiste dans certains domaines, mais ce n’est pas la majorité qualifiée.",
+    "La condition de population est au contraire essentielle.",
+    "La majorité simple ne suffit pas dans ce cadre."
+   ]
+  },
+  {
+   "id": "ch29-q021",
+   "ch": 29,
+   "sp": "c29-04",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Comment la typologie de Richard Musgrave s’applique-t-elle au partage des compétences européennes ?",
+   "b": 294,
+   "opts": [
+    "La redistribution relève de l’Union, l’allocation des États",
+    "L’allocation relève largement de l’Union, la stabilisation partiellement, la redistribution reste nationale",
+    "La stabilisation est entièrement européenne depuis 1999",
+    "Les trois fonctions sont exercées au niveau européen"
+   ],
+   "ans": 1,
+   "exp": "Musgrave distingue en 1959 allocation, redistribution et stabilisation. L’Union exerce l’allocation par le marché unique, la concurrence et les normes ; la stabilisation seulement par la politique monétaire, faute de capacité budgétaire ; la redistribution reste nationale parce qu’elle touche au consentement à l’impôt.",
+   "why": [
+    "Les deux fonctions sont inversées dans cette proposition.",
+    "La stabilisation budgétaire reste nationale, seule la monnaie est commune.",
+    "La redistribution demeure très largement nationale."
+   ]
+  },
+  {
+   "id": "ch29-q022",
+   "ch": 29,
+   "sp": "c29-04",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Qu’énonce le principe de subsidiarité ?",
+   "b": 314,
+   "opts": [
+    "Les régions sont prioritaires sur les États pour la mise en œuvre des politiques",
+    "L’Union décide dans tous les domaines où les traités le permettent",
+    "Les États peuvent s’opposer à toute décision européenne",
+    "Hors de ses compétences exclusives, l’Union n’intervient que si les objectifs peuvent être mieux atteints à son niveau"
+   ],
+   "ans": 3,
+   "exp": "Le principe organise le partage des compétences et explique pourquoi la protection sociale, étroitement liée au consentement à l’impôt, échappe largement à l’Union. Dans les domaines restés nationaux, la méthode ouverte de coordination prend le relais : objectifs communs, indicateurs partagés, comparaison des résultats, sans contrainte juridique.",
+   "why": [
+    "Le principe ne hiérarchise pas ainsi les niveaux territoriaux.",
+    "Ce serait l’inverse du principe de subsidiarité.",
+    "Le droit de veto subsiste dans certains domaines, mais ce n’est pas la subsidiarité."
+   ]
+  },
+  {
+   "id": "ch29-q023",
+   "ch": 29,
+   "sp": "c29-04",
+   "niv": "raisonner",
+   "type": "courte",
+   "q": "Pourquoi la méthode ouverte de coordination a-t-elle une efficacité limitée ?",
+   "b": 326,
+   "ans": {
+    "modele": "Elle repose sur des objectifs communs, des indicateurs partagés, des recommandations et la comparaison des résultats, sans contrainte juridique directe. Son efficacité dépend donc entièrement de la volonté des États : rien ne sanctionne le non-respect d’un objectif. L’exemple le plus net est l’objectif de 3 % du PIB consacré à la recherche et développement, fixé par la stratégie de Lisbonne et jamais atteint, l’Union y consacrant environ 2,3 %. La méthode est employée précisément là où la subsidiarité réserve la compétence aux États, c’est-à-dire dans le domaine social et fiscal : elle est donc la conséquence d’un partage de compétences, non un choix de technique administrative.",
+    "cles": [
+     {
+      "f": [
+       "objectif",
+       "indicateur",
+       "comparaison"
+      ],
+      "l": "le fonctionnement par objectifs et indicateurs"
+     },
+     {
+      "f": [
+       "contrainte",
+       "juridique",
+       "sanction"
+      ],
+      "l": "l’absence de contrainte juridique"
+     },
+     {
+      "f": [
+       "lisbonne",
+       "3 %",
+       "recherche"
+      ],
+      "l": "l’exemple de l’objectif de R&D"
+     },
+     {
+      "f": [
+       "subsidiarite",
+       "competence",
+       "social"
+      ],
+      "l": "le lien avec le partage des compétences"
+     }
+    ]
+   },
+   "exp": "La méthode ouverte de coordination est l’instrument caractéristique de l’Europe sociale : elle explique pourquoi celle-ci reste la « jambe boiteuse » décrite par Magliulo en 1991."
+  },
+  {
+   "id": "ch29-q024",
+   "ch": 29,
+   "sp": "c29-05",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "À quel niveau le budget européen est-il plafonné ?",
+   "b": 348,
+   "opts": [
+    "Environ 10 % du PIB européen",
+    "Environ 1 à 1,2 % du revenu national brut de l’Union",
+    "Il n’existe aucun plafond, le budget étant voté chaque année",
+    "Environ 5 % du revenu national brut de l’Union"
+   ],
+   "ans": 1,
+   "exp": "Plafonné et soumis à une obligation d’équilibre, le budget européen ne peut pas emprunter pour amortir un choc. Même augmenté de NextGenerationEU, l’ensemble atteint environ 1,6 % du PIB par an, contre un ordre de grandeur de 25 % pour le budget fédéral américain.",
+   "why": [
+    "Aucun budget européen n’a jamais atteint ce niveau.",
+    "Le cadre financier pluriannuel fixe au contraire des plafonds sur sept ans.",
+    "Ce serait cinq fois le plafond réel."
+   ]
+  },
+  {
+   "id": "ch29-q025",
+   "ch": 29,
+   "sp": "c29-05",
+   "niv": "comprendre",
+   "type": "assoc",
+   "q": "Associez chaque ressource du budget européen à sa part approximative des recettes.",
+   "b": 348,
+   "ans": [
+    [
+     "Contribution assise sur le revenu national brut",
+     "environ 70 % des recettes"
+    ],
+    [
+     "Ressource assise sur la TVA",
+     "environ 13 % des recettes"
+    ],
+    [
+     "Droits de douane et prélèvements agricoles",
+     "environ 11 % des recettes"
+    ],
+    [
+     "Contribution sur les emballages plastiques non recyclés",
+     "le solde des recettes"
+    ]
+   ],
+   "exp": "La dépendance aux contributions nationales installe la logique du solde net dans toutes les négociations budgétaires : c’est l’héritage du rabais obtenu par Margaret Thatcher en 1984 sur la formule « I want my money back ». Or le solde net ne mesure pas les gains de l’appartenance à l’Union."
+  },
+  {
+   "id": "ch29-q026",
+   "ch": 29,
+   "sp": "c29-05",
+   "niv": "raisonner",
+   "type": "vf",
+   "q": "Le solde net d’un État ne mesure pas les gains que lui procure l’appartenance à l’Union.",
+   "b": 380,
+   "ans": true,
+   "exp": "Un contributeur net verse au budget européen davantage qu’il ne reçoit de financements. Mais le solde net ne comptabilise ni les débouchés du marché unique, ni les économies d’échelle, ni la suppression du risque de change intra-zone. La grille comptable fausse donc le débat budgétaire européen.",
+   "src": "Contributeurs nets et gains de l’appartenance à l’Union."
+  },
+  {
+   "id": "ch29-q027",
+   "ch": 29,
+   "sp": "c29-05",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Quelle part du budget européen la politique agricole commune représente-t-elle ?",
+   "b": 360,
+   "opts": [
+    "Environ 10 %",
+    "Environ 20,5 %",
+    "Environ 50 %",
+    "Environ 30,9 %"
+   ],
+   "ans": 3,
+   "exp": "La politique de cohésion en représente environ 30,4 %, les nouvelles priorités 31,9 % et l’administration 6,7 %. Plus de 60 % des crédits vont donc aux deux politiques structurelles historiques, ce qui laisse une marge étroite pour les biens publics européens.",
+   "why": [
+    "La PAC a longtemps dépassé la moitié du budget, elle reste bien au-dessus de 10 %.",
+    "C’est inférieur à la part réelle.",
+    "La PAC approchait ce niveau dans les années 1980, plus aujourd’hui."
+   ]
+  },
+  {
+   "id": "ch29-q028",
+   "ch": 29,
+   "sp": "c29-05",
+   "niv": "connaitre",
+   "type": "qcmm",
+   "q": "Sur quels principes la politique agricole commune a-t-elle été construite en 1962 ?",
+   "b": 388,
+   "opts": [
+    "L’unicité du marché",
+    "La préférence communautaire",
+    "La solidarité financière",
+    "La libre fixation des prix par les marchés mondiaux",
+    "Le principe de subsidiarité"
+   ],
+   "ans": [
+    0,
+    1,
+    2
+   ],
+   "exp": "Première politique commune européenne, la PAC a d’abord reposé sur des prix garantis, avant que la réforme de 1992 ne fasse basculer le soutien vers des aides directes. Elle est organisée en deux piliers depuis 1999 : soutien des revenus et développement rural.",
+   "why": [
+    "Exact : un marché unique pour les produits agricoles.",
+    "Exact : les productions européennes sont favorisées face aux importations.",
+    "Exact : le financement est mis en commun.",
+    "Faux : les prix étaient au contraire garantis, et non laissés aux marchés mondiaux.",
+    "Faux : la subsidiarité organise le partage des compétences, elle n’est pas un principe de la PAC."
+   ]
+  },
+  {
+   "id": "ch29-q029",
+   "ch": 29,
+   "sp": "c29-05",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Quel seuil rend une région éligible à la politique européenne de cohésion ?",
+   "b": 360,
+   "opts": [
+    "Un PIB par habitant inférieur à 75 % de la moyenne de l’Union",
+    "Une population inférieure à cinq millions d’habitants",
+    "Un PIB par habitant inférieur à 50 % de la moyenne de l’Union",
+    "Un taux de chômage supérieur à 10 %"
+   ],
+   "ans": 0,
+   "exp": "Le critère explique pourquoi le poids des fonds structurels augmente mécaniquement à chaque élargissement vers des pays moins développés. La politique s’appuie sur le FEDER, créé en 1975, et sur les financements de la Banque européenne d’investissement, créée dès 1958.",
+   "why": [
+    "La taille de la région n’intervient pas.",
+    "Le seuil retenu est plus élevé.",
+    "Le chômage n’est pas le critère d’éligibilité retenu."
+   ]
+  },
+  {
+   "id": "ch29-q030",
+   "ch": 29,
+   "sp": "c29-06",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Quel rattrapage la Pologne a-t-elle réalisé depuis son adhésion en 2004 ?",
+   "b": 455,
+   "opts": [
+    "Son PIB par habitant a dépassé la moyenne européenne dès 2015",
+    "Son PIB par habitant est resté stable autour de 50 % de la moyenne",
+    "Son PIB par habitant est passé d’environ 52 % à près de 80 % de la moyenne européenne",
+    "Son PIB par habitant a doublé en valeur absolue sans rattrapage relatif"
+   ],
+   "ans": 2,
+   "exp": "La Pologne dirige environ 80 % de ses exportations vers l’Union et reçoit l’équivalent d’environ 2 % de son PIB en aides européennes. Un dépassement du PIB par habitant français est même envisagé à l’horizon 2034. Le point décisif est qu’elle l’a fait avec le zloty : la convergence ne s’explique pas par la monnaie unique.",
+   "why": [
+    "Le rattrapage est réel mais n’a pas atteint ce niveau.",
+    "Ce serait nier un rattrapage pourtant documenté.",
+    "Le rattrapage est précisément relatif, par rapport à la moyenne européenne."
+   ]
+  },
+  {
+   "id": "ch29-q031",
+   "ch": 29,
+   "sp": "c29-06",
+   "niv": "raisonner",
+   "type": "vf",
+   "q": "Le rattrapage polonais démontre l’efficacité de l’adoption de l’euro par les nouveaux États membres.",
+   "b": 455,
+   "ans": false,
+   "exp": "La Pologne a conservé le zloty : son rattrapage s’explique par l’accès au marché intérieur et aux fonds structurels, non par la monnaie unique. L’argument interdit d’attribuer toute convergence à l’euro, et nuance les promesses qu’Emerson attachait en 1990 à la monnaie commune.",
+   "src": "Étude de cas polonaise : un rattrapage réussi hors de la zone euro."
+  },
+  {
+   "id": "ch29-q032",
+   "ch": 29,
+   "sp": "c29-06",
+   "niv": "connaitre",
+   "type": "qcmm",
+   "q": "Quelles fragilités le cours relève-t-il dans le modèle polonais ?",
+   "b": 471,
+   "opts": [
+    "La fuite des cerveaux",
+    "Des dépenses de recherche et développement limitées à environ 1,5 % du PIB",
+    "Une dépendance élevée au marché intérieur européen",
+    "Un endettement public supérieur à 130 % du PIB",
+    "Un déficit courant proche de 15 % du PIB"
+   ],
+   "ans": [
+    0,
+    1,
+    2
+   ],
+   "exp": "Ces fragilités pèsent sur la poursuite de la montée en gamme. La dette publique polonaise reste au contraire modérée, et les déséquilibres courants de 15 % du PIB correspondent à la Grèce de 2007, non à la Pologne.",
+   "why": [
+    "Exact : l’émigration des diplômés pèse sur le capital humain.",
+    "Exact : un niveau nettement inférieur à l’objectif européen de 3 %.",
+    "Exact : environ 80 % des exportations vont vers l’Union.",
+    "Faux : c’est l’ordre de grandeur de la dette italienne.",
+    "Faux : c’est le déficit courant grec de 2007."
+   ]
+  },
+  {
+   "id": "ch29-q033",
+   "ch": 29,
+   "sp": "c29-06",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "À quoi sert le mécanisme d’ajustement carbone aux frontières ?",
+   "b": 489,
+   "opts": [
+    "À appliquer aux importations un prix du carbone comparable à celui supporté par les producteurs européens",
+    "À interdire les importations venues de pays sans marché du carbone",
+    "À subventionner les industries vertes européennes",
+    "À taxer les exportations européennes les plus polluantes"
+   ],
+   "ans": 0,
+   "exp": "Le dispositif vise à limiter la fuite de carbone, c’est-à-dire le déplacement d’activités émettrices vers des territoires où la contrainte climatique est plus faible. Dans ce cas, les émissions ne diminuent pas à l’échelle mondiale : elles sont transférées, et l’économie qui durcit sa réglementation perd des capacités productives sans gain climatique.",
+   "why": [
+    "Il s’agit d’un ajustement de prix, non d’une interdiction.",
+    "Le soutien aux industries vertes relève du NZIA et des aides d’État.",
+    "Le mécanisme porte sur les importations, non sur les exportations."
+   ]
+  },
+  {
+   "id": "ch29-q034",
+   "ch": 29,
+   "sp": "c29-06",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Que désigne le découplage absolu ?",
+   "b": 481,
+   "opts": [
+    "Une production et des émissions qui augmentent au même rythme",
+    "Une production qui augmente tandis que les émissions reculent en valeur absolue",
+    "Une baisse simultanée de la production et des émissions",
+    "Des émissions qui progressent moins vite que la production"
+   ],
+   "ans": 1,
+   "exp": "Il se distingue du découplage relatif, dans lequel les émissions progressent encore, mais moins vite que la production. Seul le découplage absolu permet de concilier croissance et réduction effective des émissions — à condition de tenir compte des émissions importées.",
+   "why": [
+    "C’est l’absence de découplage.",
+    "Une baisse conjointe ne traduit aucun découplage.",
+    "C’est le découplage relatif."
+   ]
+  },
+  {
+   "id": "ch29-q035",
+   "ch": 29,
+   "sp": "c29-06",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Que permettent les projets importants d’intérêt européen commun ?",
+   "b": 496,
+   "opts": [
+    "Aux entreprises de fusionner sans contrôle des concentrations",
+    "À la Commission de financer seule les industries stratégiques",
+    "À plusieurs États de soutenir conjointement des projets industriels jugés stratégiques",
+    "Aux États de déroger définitivement aux règles de concurrence"
+   ],
+   "ans": 2,
+   "exp": "Sept PIIEC étaient autorisés en décembre 2023 — microélectronique, batteries, hydrogène, cloud — associant chacun de 5 à 15 États et de 17 à 56 entreprises, avec un financement public de 1,2 à 8,1 milliards d’euros par projet. Le rapport Draghi plaide pour les développer.",
+   "why": [
+    "Le contrôle des concentrations demeure entier.",
+    "Le financement est partagé entre États et entreprises, non assuré par la seule Commission.",
+    "L’autorisation est encadrée et temporaire, non définitive."
+   ]
+  },
+  {
+   "id": "ch29-q036",
+   "ch": 29,
+   "sp": "c29-07",
+   "niv": "connaitre",
+   "type": "qcmm",
+   "q": "Quelles conditions définissent la concurrence pure et parfaite ?",
+   "b": 549,
+   "opts": [
+    "L’atomicité des offreurs et des demandeurs",
+    "L’homogénéité du produit",
+    "La transparence de l’information",
+    "La libre entrée et sortie du marché",
+    "L’existence d’un acteur dominant capable de fixer le prix"
+   ],
+   "ans": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "exp": "La cinquième proposition décrit au contraire un monopole price maker, qui fixe son prix au lieu de le subir, en arbitrant entre volume vendu et marge unitaire. Il en résulte un prix supérieur au coût marginal et une perte de surplus collectif, que la politique de la concurrence cherche à éviter.",
+   "why": [
+    "Exact : aucun agent n’est assez grand pour peser sur le prix.",
+    "Exact : les produits sont substituables entre eux.",
+    "Exact : l’information est également accessible à tous.",
+    "Exact : aucune barrière ne protège les entreprises installées.",
+    "Faux : c’est la définition du monopole, non de la concurrence pure et parfaite."
+   ]
+  },
+  {
+   "id": "ch29-q037",
+   "ch": 29,
+   "sp": "c29-07",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Qu’établissent Philippe Aghion et ses coauteurs en 2005 sur la relation entre concurrence et innovation ?",
+   "b": 531,
+   "opts": [
+    "L’innovation croît continûment avec l’intensité concurrentielle",
+    "Il n’existe aucune relation statistique entre les deux",
+    "L’innovation décroît continûment avec l’intensité concurrentielle",
+    "L’innovation est maximale pour un degré intermédiaire de concurrence"
+   ],
+   "ans": 3,
+   "exp": "Deux effets opposés se combinent. L’effet d’échappement pousse à innover pour distancer ses concurrents, et il croît avec la concurrence. L’effet de rente attendue joue en sens inverse : plus la concurrence est forte, plus les profits espérés de l’innovation sont faibles. Le premier domine à faible concurrence, le second à forte concurrence.",
+   "why": [
+    "Ce serait ignorer l’effet de rente attendue.",
+    "La relation est au contraire documentée empiriquement.",
+    "Ce serait ignorer l’effet d’échappement."
+   ]
+  },
+  {
+   "id": "ch29-q038",
+   "ch": 29,
+   "sp": "c29-07",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Que soutient la théorie des marchés contestables de Baumol, Panzar et Willig ?",
+   "b": 596,
+   "opts": [
+    "La seule menace d’entrée de nouveaux concurrents peut discipliner une entreprise en place",
+    "Les barrières à l’entrée sont toujours souhaitables",
+    "Un marché concentré est nécessairement inefficace",
+    "Seul un grand nombre d’offreurs garantit un prix concurrentiel"
+   ],
+   "ans": 0,
+   "exp": "Le résultat suppose une entrée et une sortie sans coût irrécupérable, condition rarement remplie dans les industries de réseau et les plateformes numériques, où les effets de réseau et les acquisitions prédatrices verrouillent au contraire les positions.",
+   "why": [
+    "Les barrières réduisent au contraire la contestabilité.",
+    "La théorie soutient précisément l’inverse, sous conditions.",
+    "C’est l’hypothèse d’atomicité, que cette théorie relativise."
+   ]
+  },
+  {
+   "id": "ch29-q039",
+   "ch": 29,
+   "sp": "c29-07",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Pourquoi un programme de clémence déstabilise-t-il une entente ?",
+   "b": 610,
+   "opts": [
+    "Parce qu’il oblige les entreprises à publier leurs coûts de production",
+    "Parce qu’il interdit toute communication entre concurrents",
+    "Parce qu’il introduit une incitation individuelle à dénoncer l’entente et à coopérer",
+    "Parce qu’il plafonne les prix pratiqués par les membres de l’entente"
+   ],
+   "ans": 2,
+   "exp": "George Stigler montre en 1964 qu’une entente tient par la surveillance mutuelle. Le programme de clémence, introduit en 1978 aux États-Unis et en 1996 dans l’Union, réduit ou supprime la sanction du premier qui dénonce : la coordination tacite devient alors instable, puisque chacun gagne à trahir avant les autres.",
+   "why": [
+    "La transparence des coûts faciliterait plutôt l’entente, comme le montre Stigler.",
+    "Le dispositif ne porte pas sur la communication elle-même.",
+    "Aucun plafonnement de prix n’est prévu."
+   ]
+  },
+  {
+   "id": "ch29-q040",
+   "ch": 29,
+   "sp": "c29-07",
+   "niv": "raisonner",
+   "type": "vf",
+   "q": "Dans le droit européen, c’est l’exploitation abusive d’une position dominante, et non la position elle-même, qui est sanctionnée.",
+   "b": 622,
+   "ans": true,
+   "exp": "La position dominante n’est pas interdite : c’est son exploitation abusive qui l’est, au titre de l’article 102 du traité sur le fonctionnement de l’Union européenne. La confusion entre la position et l’abus est l’une des erreurs les plus fréquentes dans les copies portant sur la concurrence européenne.",
+   "src": "Article 102 du TFUE : l’abus, non la position."
+  },
+  {
+   "id": "ch29-q041",
+   "ch": 29,
+   "sp": "c29-07",
+   "niv": "appliquer",
+   "type": "qcm",
+   "q": "Quelle décision de la Commission a relancé en 2019 le débat sur les champions européens ?",
+   "b": 653,
+   "opts": [
+    "Le refus de la fusion entre les activités ferroviaires d’Alstom et de Siemens",
+    "L’amende infligée à Google pour abus de position dominante",
+    "L’adoption du Digital Markets Act",
+    "L’autorisation du rachat de Monsanto par Bayer"
+   ],
+   "ans": 0,
+   "exp": "Les gouvernements concernés invoquaient la concurrence du chinois CRRC ; la Commission a retenu le marché européen comme marché pertinent, c’est-à-dire le marché effectivement desservi. Le cas illustre que la délimitation du marché détermine la décision.",
+   "why": [
+    "L’amende concerne un abus, non une concentration.",
+    "Le DMA est de 2022, et porte sur les plateformes numériques.",
+    "Cette opération n’est pas celle que le cours retient."
+   ]
+  },
+  {
+   "id": "ch29-q042",
+   "ch": 29,
+   "sp": "c29-07",
+   "niv": "raisonner",
+   "type": "qcm",
+   "q": "Que soutient Thomas Philippon dans The Great Reversal ?",
+   "b": 542,
+   "opts": [
+    "La politique européenne de la concurrence est trop laxiste",
+    "Les marchés européens sont restés plus concentrés que les marchés américains",
+    "La concentration a reculé des deux côtés de l’Atlantique",
+    "Les marchés américains se sont concentrés tandis que les marchés européens se sont ouverts"
+   ],
+   "ans": 3,
+   "exp": "Philippon y voit un avantage européen, obtenu grâce au marché unique et à une autorité de concurrence indépendante des pressions politiques nationales. Avec Sébastien Jean et Anne Perrot, dans la note n° 51 du CAE de mai 2019, il conteste l’idée d’une politique européenne trop rigoureuse.",
+   "why": [
+    "Philippon soutient l’inverse : la rigueur européenne est un avantage.",
+    "C’était vrai historiquement, mais le rapport s’est inversé.",
+    "La concentration a au contraire progressé aux États-Unis."
+   ]
+  },
+  {
+   "id": "ch29-q043",
+   "ch": 29,
+   "sp": "c29-07",
+   "niv": "raisonner",
+   "type": "courte",
+   "q": "La Commission européenne s’oppose-t-elle systématiquement à la constitution de grandes entreprises ?",
+   "b": 658,
+   "ans": {
+    "modele": "Non. Entre 2004 et 2024, sur 7 103 opérations de concentration examinées, 15 seulement ont été interdites, soit environ 0,2 %. L’affaire Alstom-Siemens est emblématique mais exceptionnelle : elle frappe les esprits parce qu’elle oppose politique industrielle et politique de la concurrence, non parce qu’elle serait représentative. Deux prolongements donnent à ce chiffre sa portée. D’une part, la délimitation du marché pertinent commande la décision : la Commission a retenu le marché européen, quand les gouvernements invoquaient la concurrence du chinois CRRC. D’autre part, Nelson et Winter, puis Philippon avec le « syndrome du PSG », montrent que la taille et la protection ne garantissent ni l’innovation ni la compétitivité internationale : dominer son marché domestique n’est pas la même chose qu’être compétitif à l’exportation.",
+    "cles": [
+     {
+      "f": [
+       "7 103",
+       "7103",
+       "15",
+       "0,2"
+      ],
+      "l": "les chiffres du contrôle des concentrations"
+     },
+     {
+      "f": [
+       "alstom",
+       "siemens",
+       "exception"
+      ],
+      "l": "le caractère exceptionnel d’Alstom-Siemens"
+     },
+     {
+      "f": [
+       "marche pertinent",
+       "crrc",
+       "delimitation"
+      ],
+      "l": "la délimitation du marché pertinent"
+     },
+     {
+      "f": [
+       "psg",
+       "nelson",
+       "winter",
+       "taille"
+      ],
+      "l": "la taille ne garantit pas la compétitivité"
+     }
+    ]
+   },
+   "exp": "Le chiffre est précieux en dissertation : il permet de répondre à l’argument selon lequel la politique européenne de la concurrence empêcherait l’émergence de champions, sans nier le cas Alstom-Siemens."
+  },
+  {
+   "id": "ch29-q044",
+   "ch": 29,
+   "sp": "c29-07",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Quelle est la logique du Digital Markets Act ?",
+   "b": 644,
+   "opts": [
+    "Sanctionner après coup les abus constatés sur les marchés numériques",
+    "Interdire les plateformes étrangères sur le marché européen",
+    "Plafonner les prix pratiqués par les plateformes numériques",
+    "Imposer des obligations ex ante aux très grandes plateformes qualifiées de contrôleurs d’accès"
+   ],
+   "ans": 3,
+   "exp": "Adopté en 2022 et applicable à partir de 2024, le règlement répond au constat que l’amende arrive trop tard pour rétablir la contestabilité d’un marché verrouillé par les effets de réseau et les acquisitions prédatrices. C’est une adaptation des instruments, non un renoncement à la concurrence.",
+   "why": [
+    "C’est précisément la logique ex post que le DMA complète.",
+    "Le règlement encadre, il n’exclut pas.",
+    "Aucun plafonnement de prix n’est prévu."
+   ]
+  },
+  {
+   "id": "ch29-q045",
+   "ch": 29,
+   "sp": "c29-07",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Que montrent Nelson et Winter en 1982 à propos des positions dominantes ?",
+   "b": 660,
+   "opts": [
+    "Elles ne concernent que les marchés nationaux",
+    "Elles se renforcent indéfiniment grâce aux rendements croissants",
+    "Elles disparaissent uniquement sous l’effet de la régulation publique",
+    "Elles ne sont pas durables : Kodak et Nokia ont été évincés par des innovations non anticipées"
+   ],
+   "ans": 3,
+   "exp": "Le résultat affaiblit l’idée qu’il faudrait protéger un champion : la rente ne garantit ni l’investissement ni la survie. Il s’articule avec le « syndrome du PSG » de Philippon : dominer son marché domestique n’est pas être compétitif à l’international.",
+   "why": [
+    "Kodak et Nokia étaient des acteurs mondiaux.",
+    "Ce serait nier les renversements historiques documentés.",
+    "L’éviction vient ici du marché, non du régulateur."
+   ]
+  },
+  {
+   "id": "ch29-q046",
+   "ch": 29,
+   "sp": "c29-07",
+   "niv": "raisonner",
+   "type": "qcm",
+   "q": "Quel trilemme Ruchir Agarwal énonce-t-il ?",
+   "b": 680,
+   "opts": [
+    "Croissance, inflation et chômage",
+    "Stabilité financière et budgétaire, croissance économique et promotion de champions nationaux",
+    "Capitaux libres, change fixe et autonomie monétaire",
+    "Stabilité des prix, plein emploi et équilibre extérieur"
+   ],
+   "ans": 1,
+   "exp": "Le trilemme éclaire les contradictions stratégiques européennes : l’Union cherche les trois objectifs à la fois, en y ajoutant la souveraineté. C’est l’une des contradictions relevées par Bensidoun et Péron dans leur analyse de la puissance inadaptée.",
+   "why": [
+    "Ces trois grandeurs ne forment pas un trilemme dans le cours.",
+    "C’est le triangle d’incompatibilité de Mundell.",
+    "C’est le carré magique de Kaldor, non le trilemme d’Agarwal."
+   ]
+  },
+  {
+   "id": "ch29-r001",
+   "ch": 29,
+   "sp": "c29-08",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Comment la part du revenu national captée par les 1 % les plus riches a-t-elle évolué de 1980 à 2016 ?",
+   "b": 688,
+   "opts": [
+    "Elle a progressé au même rythme des deux côtés de l’Atlantique",
+    "Elle est restée stable dans les deux ensembles",
+    "Elle a reculé aux États-Unis et progressé en Europe",
+    "Elle a presque doublé aux États-Unis, de 11 à 20 %, contre une hausse de 10 à 12 % en Europe occidentale"
+   ],
+   "ans": 3,
+   "exp": "La hausse des inégalités est générale mais d’ampleur très différente. Deux mécanismes l’expliquent : une fiscalité davantage progressive dans plusieurs pays européens et des mécanismes de protection sociale plus développés. La part des 50 % les plus modestes tombe de 21 à 13 % aux États-Unis, contre 24 à 22 % en Europe occidentale.",
+   "why": [
+    "Les rythmes diffèrent fortement.",
+    "Elle a progressé dans les deux cas, mais inégalement.",
+    "La part a progressé aux États-Unis, et plus vite qu’en Europe."
+   ]
+  },
+  {
+   "id": "ch29-r002",
+   "ch": 29,
+   "sp": "c29-08",
+   "niv": "comprendre",
+   "type": "vf",
+   "q": "Prendre en compte les transferts sociaux en nature nuance l’ampleur du décrochage européen en matière de niveau de vie.",
+   "b": 698,
+   "ans": true,
+   "exp": "Le revenu disponible augmenté des transferts sociaux en nature donne le revenu disponible ajusté : prendre en compte les services publics — santé, éducation, garde d’enfants — nuance l’ampleur de l’écart de niveau de vie, d’environ 30 % au détriment de l’Europe, puisque les ménages américains financent davantage ces services sur leur revenu monétaire. Le même raisonnement vaut pour le chômage : un taux faible ne dit rien du taux d’emploi ni de la qualité des emplois.",
+   "src": "Revenu disponible ajusté = revenu disponible + transferts sociaux en nature."
+  },
+  {
+   "id": "ch29-r003",
+   "ch": 29,
+   "sp": "c29-08",
+   "niv": "connaitre",
+   "type": "assoc",
+   "q": "Associez chaque régime d’État-providence d’Esping-Andersen à l’instance qui protège principalement les individus.",
+   "b": 729,
+   "ans": [
+    [
+     "Régime libéral",
+     "le marché, avec une assistance ciblée et des assurances privées"
+    ],
+    [
+     "Régime social-démocrate",
+     "l’État, selon une logique d’universalisme"
+    ],
+    [
+     "Régime corporatiste",
+     "le système professionnel, selon une logique d’assurance sociale"
+    ],
+    [
+     "Régime familialiste",
+     "la famille, complétée par des dispositifs publics mixtes"
+    ]
+   ],
+   "exp": "The Three Worlds of Welfare Capitalism (1990) distingue trois régimes, complétés ensuite par un quatrième, familialiste ou méditerranéen. Ce sont des idéaux-types : les systèmes réels combinent des caractéristiques de plusieurs modèles. La typologie explique pourquoi l’harmonisation sociale européenne est si difficile : les pays ne partagent pas la même conception de la protection."
+  },
+  {
+   "id": "ch29-r004",
+   "ch": 29,
+   "sp": "c29-08",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Que mesure la démarchandisation chez Esping-Andersen ?",
+   "b": 728,
+   "opts": [
+    "Le degré de protection des marchés nationaux contre les importations",
+    "Le poids des entreprises publiques dans l’économie",
+    "La capacité de la protection sociale à permettre de satisfaire ses besoins sans dépendre entièrement du marché du travail",
+    "La part des biens échangés hors du marché"
+   ],
+   "ans": 2,
+   "exp": "Plus la démarchandisation est forte, moins l’individu dépend de la vente de sa force de travail pour accéder aux biens essentiels. Le critère permet de classer les régimes selon leur générosité : élevée dans le modèle social-démocrate, faible dans le modèle libéral.",
+   "why": [
+    "La démarchandisation n’a rien à voir avec le protectionnisme commercial.",
+    "La notion ne porte pas sur la propriété publique.",
+    "Ce n’est pas une mesure des échanges non marchands."
+   ]
+  },
+  {
+   "id": "ch29-r005",
+   "ch": 29,
+   "sp": "c29-08",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Qu’oppose la logique d’assurance sociale à la logique d’assistance ?",
+   "b": 724,
+   "opts": [
+    "L’assurance est européenne, l’assistance est nationale",
+    "L’assurance est publique, l’assistance est privée",
+    "L’assurance concerne la santé, l’assistance la vieillesse",
+    "L’assurance repose sur des cotisations préalables, l’assistance répond à un besoin sans exiger de cotisation"
+   ],
+   "ans": 3,
+   "exp": "On retrouve la distinction entre modèles bismarckien et beveridgien, même si les systèmes contemporains combinent les deux logiques. Deux autres critères complètent la typologie : l’instance principale de protection — État, marché, famille ou système professionnel — et le degré de générosité.",
+   "why": [
+    "La distinction n’est pas une question d’échelle institutionnelle.",
+    "L’assistance est très largement publique elle aussi.",
+    "Les deux logiques couvrent l’ensemble des risques sociaux."
+   ]
+  },
+  {
+   "id": "ch29-r006",
+   "ch": 29,
+   "sp": "c29-08",
+   "niv": "raisonner",
+   "type": "qcm",
+   "q": "Quel enchaînement décrit la concurrence socio-fiscale entre États membres ?",
+   "b": 750,
+   "opts": [
+    "Harmonisation sociale → hausse des coûts → gains de productivité",
+    "Hausse des prélèvements dans un pays → départ des entreprises → hausse du chômage",
+    "Faibles prélèvements sociaux et fiscaux dans un pays → attractivité pour les IDE → risque de délocalisation ailleurs → pression à la baisse sur les prélèvements des autres",
+    "Hausse des salaires minimaux → inflation → perte de compétitivité"
+   ],
+   "ans": 2,
+   "exp": "L’enchaînement est celui d’une externalité : chaque État peut améliorer son attractivité individuelle tout en réduisant collectivement les capacités de financement. C’est l’une des trois raisons pour lesquelles l’harmonisation sociale reste bloquée — l’harmonisation par le haut renchérirait les coûts salariaux, d’où la réticence des pays qui en tirent un avantage.",
+   "why": [
+    "C’est l’effet recherché par l’harmonisation, non la concurrence socio-fiscale.",
+    "Ce n’est pas le mécanisme du dumping social.",
+    "Le cercle vicieux des monnaies faibles est un autre mécanisme."
+   ]
+  },
+  {
+   "id": "ch29-r007",
+   "ch": 29,
+   "sp": "c29-08",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Que prévoit la directive européenne de 2022 sur les salaires minimaux ?",
+   "b": 758,
+   "opts": [
+    "L’indexation des salaires minimaux sur l’inflation européenne",
+    "Un salaire minimum identique dans tous les États membres",
+    "La création obligatoire d’un salaire minimum légal partout",
+    "Des critères d’adéquation des salaires minimaux, sans imposer un montant unique"
+   ],
+   "ans": 3,
+   "exp": "Certains pays reposent principalement sur des conventions collectives, et la directive ne les oblige pas à créer un salaire minimum légal. L’objectif est de limiter la pauvreté laborieuse et la concurrence par les bas salaires : l’harmonisation sociale ne suppose pas l’uniformisation, mais des garanties communes.",
+   "why": [
+    "Aucune indexation européenne n’est prévue.",
+    "Les écarts de niveau de vie rendraient un montant unique inapplicable : de 620 € en Bulgarie à 2 771 € au Luxembourg.",
+    "La directive respecte les systèmes conventionnels."
+   ]
+  },
+  {
+   "id": "ch29-r008",
+   "ch": 29,
+   "sp": "c29-08",
+   "niv": "comprendre",
+   "type": "qcmm",
+   "q": "Quelles sont les trois dimensions de la crise de l’État-providence selon Pierre Rosanvallon ?",
+   "b": 779,
+   "opts": [
+    "Une crise de financement",
+    "Une crise d’efficacité",
+    "Une crise de légitimité",
+    "Une crise de la représentation syndicale",
+    "Une crise démographique spécifique au Sud de l’Europe"
+   ],
+   "ans": [
+    0,
+    1,
+    2
+   ],
+   "exp": "La crise de financement pose la question de la soutenabilité des dépenses, l’efficacité celle de leurs résultats, la légitimité celle du consentement à l’impôt. Le vieillissement aggrave la première, et la faiblesse de la croissance avec la concurrence socio-fiscale limite la progression des recettes.",
+   "why": [
+    "Exact : comment financer durablement les dépenses sociales ?",
+    "Exact : ces dépenses atteignent-elles leurs objectifs ?",
+    "Exact : la solidarité est-elle encore acceptée ?",
+    "Faux : la représentation syndicale n’est pas l’une des trois dimensions.",
+    "Faux : le vieillissement nourrit la crise de financement, il n’est pas une quatrième dimension."
+   ]
+  },
+  {
+   "id": "ch29-r009",
+   "ch": 29,
+   "sp": "c29-08",
+   "niv": "connaitre",
+   "type": "assoc",
+   "q": "Associez chaque frein à l’Europe sociale identifié par Gilles Le Garrec à son origine.",
+   "b": 783,
+   "ans": [
+    [
+     "Frein économique",
+     "les écarts de développement et de ressources entre États membres"
+    ],
+    [
+     "Frein identitaire",
+     "un sentiment d’appartenance européenne inégal"
+    ],
+    [
+     "Frein institutionnel",
+     "la diversité des régimes d’État-providence"
+    ]
+   ],
+   "exp": "Le Garrec souligne que ces trois obstacles ne sont pas insurmontables : le rattrapage des pays d’Europe centrale réduit le premier, et le renforcement de la citoyenneté européenne peut atténuer le deuxième. L’enjeu est de passer d’une solidarité entre États à une solidarité entre citoyens européens."
+  },
+  {
+   "id": "ch29-r010",
+   "ch": 29,
+   "sp": "c29-08",
+   "niv": "raisonner",
+   "type": "courte",
+   "q": "Pourquoi la faiblesse de l’Europe sociale constitue-t-elle un problème économique, et pas seulement un problème de justice ?",
+   "b": 765,
+   "ans": {
+    "modele": "Trois raisons. D’abord, la zone euro rassemble des économies hétérogènes privées de l’instrument de change : sans mécanismes communs d’absorption, un choc asymétrique se traduit directement en chômage et en récession. Ensuite, une protection sociale insuffisante pèse sur la croissance potentielle : faibles ressources publiques, donc investissements insuffisants dans la santé, l’éducation et la formation, donc accumulation de capital humain limitée, donc productivité fragilisée — un avantage de compétitivité-prix à court terme devient un obstacle au développement à long terme. Enfin, la concurrence entre territoires exerce une pression sur les recettes publiques et rend plus difficile le financement des investissements collectifs. Magliulo parle pour cette raison, dès 1991, de la « jambe boiteuse » de l’Europe.",
+    "cles": [
+     {
+      "f": [
+       "asymetrique",
+       "choc",
+       "absorb"
+      ],
+      "l": "l’absence de mécanismes d’absorption des chocs"
+     },
+     {
+      "f": [
+       "capital humain",
+       "formation",
+       "education",
+       "sante"
+      ],
+      "l": "l’effet sur le capital humain"
+     },
+     {
+      "f": [
+       "croissance potentielle",
+       "productivite"
+      ],
+      "l": "l’effet sur la croissance potentielle"
+     },
+     {
+      "f": [
+       "concurrence",
+       "recettes",
+       "socio-fiscale"
+      ],
+      "l": "la pression sur les recettes publiques"
+     }
+    ]
+   },
+   "exp": "L’argument est précieux : il relie la partie sociale du chapitre à la partie monétaire, puisque l’harmonisation sociale lève aussi des obstacles à la mobilité du travail, donc au critère de Mundell."
+  },
+  {
+   "id": "ch29-r011",
+   "ch": 29,
+   "sp": "c29-09",
+   "niv": "connaitre",
+   "type": "ordre",
+   "q": "Remettez dans l’ordre chronologique les étapes de l’intégration monétaire européenne.",
+   "b": 802,
+   "ans": [
+    "1971 : suspension de la convertibilité du dollar en or",
+    "1972 : création du serpent monétaire européen",
+    "1976 : accords de la Jamaïque, qui officialisent le flottement",
+    "1979 : création du Système monétaire européen",
+    "1989 : rapport Delors",
+    "1992 : traité de Maastricht",
+    "1999 : politique monétaire unique et euro scriptural",
+    "2002 : mise en circulation des billets et pièces"
+   ],
+   "exp": "La chronologie éclaire un paradoxe : alors que le système monétaire international évolue vers les changes flottants, les Européens cherchent à maintenir des changes fixes entre eux. Jacques Rueff l’avait annoncé dès 1949 : « L’Europe se fera par la monnaie ou ne se fera pas. »"
+  },
+  {
+   "id": "ch29-r012",
+   "ch": 29,
+   "sp": "c29-09",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Qu’était l’ECU dans le Système monétaire européen ?",
+   "b": 809,
+   "opts": [
+    "Le nom du mécanisme de change européen",
+    "La monnaie unique mise en circulation en 1979",
+    "Un fonds de soutien aux monnaies attaquées",
+    "Une unité de compte constituée d’un panier pondéré de monnaies européennes, servant de référence"
+   ],
+   "ans": 3,
+   "exp": "L’ECU n’est pas une monnaie en circulation mais une référence autour de laquelle les parités sont organisées. Le SME échoue néanmoins pour deux raisons : l’hétérogénéité des économies, avec des différentiels d’inflation, et la libéralisation des mouvements de capitaux, qui rend les attaques spéculatives plus coûteuses à repousser.",
+   "why": [
+    "Le mécanisme de change est un dispositif distinct.",
+    "Aucun billet en ECU n’a circulé.",
+    "L’ECU n’est pas un fonds."
+   ]
+  },
+  {
+   "id": "ch29-r013",
+   "ch": 29,
+   "sp": "c29-09",
+   "niv": "raisonner",
+   "type": "qcm",
+   "q": "Pourquoi le mark est-il devenu la monnaie forte du Système monétaire européen ?",
+   "b": 815,
+   "opts": [
+    "Parce que les autres pays devaient tenir compte des décisions monétaires allemandes pour maintenir leurs parités",
+    "Parce que le mark était la seule monnaie convertible en or",
+    "Parce que l’Allemagne disposait du plus grand excédent commercial",
+    "Parce que la Bundesbank avait obtenu un droit de veto sur les parités"
+   ],
+   "ans": 0,
+   "exp": "L’asymétrie est le premier enseignement du SME : dans un système de changes fixes, c’est la monnaie la plus crédible qui impose son rythme monétaire aux autres. La monnaie unique y met fin en transférant la décision aux institutions de l’Eurosystème — c’est l’un des avantages macroéconomiques de l’euro.",
+   "why": [
+    "La convertibilité en or avait été suspendue en 1971.",
+    "L’excédent allemand compte, mais ce n’est pas le mécanisme de l’asymétrie.",
+    "Aucun droit de veto formel n’existait."
+   ]
+  },
+  {
+   "id": "ch29-r014",
+   "ch": 29,
+   "sp": "c29-09",
+   "niv": "raisonner",
+   "type": "qcm",
+   "q": "En quoi l’union monétaire résout-elle le triangle d’incompatibilité de Mundell ?",
+   "b": 827,
+   "opts": [
+    "En abandonnant la politique monétaire nationale autonome au profit d’une politique commune",
+    "En renonçant à la libre circulation des capitaux",
+    "En renonçant à la stabilité des changes intra-européens",
+    "En maintenant les trois objectifs grâce à la coordination"
+   ],
+   "ans": 0,
+   "exp": "Mundell montre qu’un pays ne peut poursuivre simultanément la stabilité du change, la libre circulation des capitaux et une politique monétaire autonome. Les Européens conservent les deux premiers et sacrifient le troisième : le choix est cohérent, mais il laisse les États sans instrument monétaire face aux chocs asymétriques.",
+   "why": [
+    "La libre circulation des capitaux est au contraire maintenue.",
+    "La monnaie unique rend les changes intra-européens irrévocablement fixes.",
+    "Le triangle interdit précisément de tenir les trois à la fois."
+   ]
+  },
+  {
+   "id": "ch29-r015",
+   "ch": 29,
+   "sp": "c29-09",
+   "niv": "connaitre",
+   "type": "qcmm",
+   "q": "Quels critères de convergence le traité de Maastricht fixe-t-il ?",
+   "b": 836,
+   "opts": [
+    "Une inflation ne dépassant pas de plus de 1,5 point celle des trois meilleurs États",
+    "Des taux longs ne dépassant pas de plus de 2 points ceux des États de référence",
+    "Une participation au mécanisme de change pendant au moins deux ans",
+    "Un déficit public de référence de 3 % du PIB et une dette de 60 %",
+    "Un taux de chômage inférieur à 8 % de la population active"
+   ],
+   "ans": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "exp": "Ces critères sont tous nominaux : ils ne garantissent pas la convergence des structures productives ni des niveaux de vie. L’Espagne respectait les critères budgétaires avant 2008 tout en accumulant des fragilités financières considérables — la preuve que le tableau de bord était incomplet.",
+   "why": [
+    "Exact : critère d’inflation.",
+    "Exact : critère de taux d’intérêt à long terme.",
+    "Exact : critère de stabilité du change.",
+    "Exact : les deux valeurs de référence budgétaires.",
+    "Faux : aucun critère de chômage ne figure dans le traité."
+   ]
+  },
+  {
+   "id": "ch29-r016",
+   "ch": 29,
+   "sp": "c29-09",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Qu’est-ce qui distingue le mandat de la BCE de celui de la Réserve fédérale ?",
+   "b": 856,
+   "opts": [
+    "La BCE a un mandat hiérarchique donnant la priorité à la stabilité des prix, la Fed un mandat dual",
+    "La BCE n’a aucun objectif d’inflation chiffré",
+    "Les deux banques centrales ont exactement le même mandat",
+    "La BCE a un mandat dual, la Fed un mandat hiérarchique"
+   ],
+   "ans": 0,
+   "exp": "La croissance et l’emploi ne sont pas absents des préoccupations de la BCE, mais ils ne doivent pas remettre en cause l’objectif prioritaire de stabilité des prix, fixé à 2 % à moyen terme. Cette hiérarchie explique en partie la moindre réactivité de la BCE après 2008.",
+   "why": [
+    "La BCE vise 2 % à moyen terme.",
+    "Leurs mandats diffèrent précisément sur ce point.",
+    "Les deux mandats sont inversés dans cette proposition."
+   ]
+  },
+  {
+   "id": "ch29-r017",
+   "ch": 29,
+   "sp": "c29-09",
+   "niv": "comprendre",
+   "type": "vf",
+   "q": "La BCE peut acheter des obligations souveraines sur le marché secondaire, mais pas sur le marché primaire.",
+   "b": 858,
+   "ans": true,
+   "exp": "L’interdiction porte sur le financement direct des États, c’est-à-dire sur le marché primaire. La BCE peut acheter des titres déjà émis, sur le marché secondaire, dans le cadre de ses opérations de politique monétaire : c’est ce qui a rendu possibles le quantitative easing et le PEPP. Confondre les deux marchés est une erreur fréquente.",
+   "src": "Marché primaire et marché secondaire : la distinction qui fonde la légalité du QE."
+  },
+  {
+   "id": "ch29-r018",
+   "ch": 29,
+   "sp": "c29-09",
+   "niv": "appliquer",
+   "type": "assoc",
+   "q": "Associez chaque président de la BCE à l’élément qui caractérise son mandat.",
+   "b": 854,
+   "ans": [
+    [
+     "Wim Duisenberg (1998-2003)",
+     "la construction de la crédibilité de l’euro"
+    ],
+    [
+     "Jean-Claude Trichet (2003-2011)",
+     "la présidence pendant la crise financière de 2008"
+    ],
+    [
+     "Mario Draghi (2011-2019)",
+     "la crise des dettes souveraines et l’engagement à préserver l’euro"
+    ],
+    [
+     "Christine Lagarde (depuis 2019)",
+     "la crise sanitaire et le retour de l’inflation"
+    ]
+   ],
+   "exp": "La chronologie des présidences recoupe celle des crises : c’est précisément ce que résume la formule de Draghi du 26 juillet 2012, « whatever it takes », dont le chapitre fait l’exemple canonique du pouvoir des anticipations."
+  },
+  {
+   "id": "ch29-r019",
+   "ch": 29,
+   "sp": "c29-09",
+   "niv": "raisonner",
+   "type": "qcm",
+   "q": "Pourquoi un taux d’intérêt élevé n’est-il pas nécessairement le signe d’une monnaie attractive ?",
+   "b": 871,
+   "opts": [
+    "Parce qu’il peut traduire une prime de risque exigée en compensation d’une inflation ou d’une dépréciation anticipée",
+    "Parce que le taux d’intérêt ne dépend que de la politique budgétaire",
+    "Parce qu’un taux élevé attire toujours les capitaux",
+    "Parce que les taux d’intérêt sont fixés administrativement"
+   ],
+   "ans": 0,
+   "exp": "Le raisonnement renverse une intuition courante : la rémunération élevée est le prix du risque, non la preuve de la confiance. L’enchaînement est le suivant : inflation ou dépréciation anticipée ↑ → prime de risque ↑ → taux exigés ↑ → coût du financement ↑ → investissement pénalisé.",
+   "why": [
+    "Le taux dépend d’abord de la politique monétaire et du risque perçu.",
+    "C’est l’intuition que le cours invite précisément à nuancer.",
+    "Les taux de marché ne sont pas administrés."
+   ]
+  },
+  {
+   "id": "ch29-r020",
+   "ch": 29,
+   "sp": "c29-10",
+   "niv": "comprendre",
+   "type": "assoc",
+   "q": "Associez chaque échelle d’analyse au régime de change et à l’instrument de stabilisation privilégié.",
+   "b": 890,
+   "ans": [
+    [
+     "Un État membre vis-à-vis des autres membres",
+     "changes irrévocablement fixes, donc politique budgétaire nationale"
+    ],
+    [
+     "La zone euro vis-à-vis du reste du monde",
+     "changes flottants, donc politique monétaire commune"
+    ]
+   ],
+   "exp": "C’est la clé du policy mix européen, directement issue du modèle de Mundell-Fleming : en changes fixes avec forte mobilité des capitaux, la politique budgétaire est efficace et la politique monétaire neutralisée ; en changes flottants, c’est l’inverse. L’organisation européenne n’est donc pas arbitraire : elle découle du régime de change propre à chaque échelle."
+  },
+  {
+   "id": "ch29-r021",
+   "ch": 29,
+   "sp": "c29-10",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Pourquoi la politique budgétaire nationale est-elle l’instrument privilégié face à un choc asymétrique dans la zone euro ?",
+   "b": 892,
+   "opts": [
+    "Parce que la BCE ne peut pas différencier son taux directeur selon les pays",
+    "Parce qu’elle produit des effets plus rapides",
+    "Parce que les traités l’imposent explicitement",
+    "Parce qu’elle est moins coûteuse que la politique monétaire"
+   ],
+   "ans": 0,
+   "exp": "Un choc asymétrique frappe un pays ou un secteur particulier. La politique monétaire commune, calibrée sur la moyenne de la zone, ne peut pas y répondre : seul l’instrument resté national le peut. Inversement, un choc symétrique — 2008, 2020 — appelle une réponse monétaire commune, éventuellement complétée par des politiques budgétaires coordonnées.",
+   "why": [
+    "La rapidité n’est pas l’argument retenu.",
+    "Les traités encadrent les budgets nationaux, ils n’imposent pas cette répartition.",
+    "Le coût n’est pas le critère de répartition."
+   ]
+  },
+  {
+   "id": "ch29-r022",
+   "ch": 29,
+   "sp": "c29-10",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Que signifie la domination monétaire (monetary dominance) ?",
+   "b": 909,
+   "opts": [
+    "La politique monétaire doit tenir compte des besoins de financement des États",
+    "La banque centrale finance directement les déficits publics",
+    "La politique monétaire est décidée par les gouvernements nationaux",
+    "La politique budgétaire doit s’adapter aux exigences de la politique monétaire et de la stabilité des prix"
+   ],
+   "ans": 3,
+   "exp": "La configuration inverse est la domination budgétaire : les contraintes de financement public limitent alors la politique monétaire. La construction européenne donne initialement la priorité à la domination monétaire — indépendance de la BCE, mandat hiérarchique, interdiction du financement monétaire direct.",
+   "why": [
+    "C’est la définition de la domination budgétaire.",
+    "C’est précisément ce que les traités interdisent.",
+    "La BCE est indépendante des gouvernements."
+   ]
+  },
+  {
+   "id": "ch29-r023",
+   "ch": 29,
+   "sp": "c29-10",
+   "niv": "appliquer",
+   "type": "qcm",
+   "q": "Comment la politique monétaire unique a-t-elle alimenté la bulle immobilière espagnole avant 2008 ?",
+   "b": 911,
+   "opts": [
+    "Par un refinancement direct des banques espagnoles par la BCE",
+    "Par une dépréciation volontaire de l’euro",
+    "Par des taux faibles au regard de la situation espagnole, que la BCE n’a pas relevés car l’inflation de la zone restait modérée",
+    "Par des taux directeurs trop élevés qui ont attiré les capitaux étrangers"
+   ],
+   "ans": 2,
+   "exp": "C’est l’illustration canonique de l’asymétrie du policy mix : l’enchaînement va des taux faibles au crédit immobilier, puis à l’investissement immobilier, à la hausse des prix des logements et au risque de bulle. La politique commune, calibrée sur la moyenne, amplifie la divergence au lieu de la corriger.",
+   "why": [
+    "Le refinancement ordinaire n’est pas le mécanisme en cause.",
+    "Aucune dépréciation volontaire n’est en jeu.",
+    "Les taux étaient au contraire trop bas pour l’Espagne."
+   ]
+  },
+  {
+   "id": "ch29-r024",
+   "ch": 29,
+   "sp": "c29-10",
+   "niv": "connaitre",
+   "type": "qcmm",
+   "q": "Quels avantages microéconomiques le rapport Emerson attribue-t-il à la monnaie unique ?",
+   "b": 917,
+   "opts": [
+    "La suppression du risque de change intra-zone et des coûts de couverture",
+    "Des économies d’échelle liées à l’élargissement du marché",
+    "Une baisse possible des taux d’intérêt par disparition des primes de risque de change",
+    "Un renforcement de la transparence des prix",
+    "La suppression de toute prime de risque sur les dettes souveraines"
+   ],
+   "ans": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "exp": "La cinquième proposition est fausse et c’est une nuance importante : les investisseurs peuvent toujours exiger une rémunération supplémentaire en raison du risque de défaut d’un État. La crise des dettes souveraines l’a montré brutalement, lorsque les spreads, quasi nuls avant 2008, se sont écartés.",
+   "why": [
+    "Exact : plus de couverture à payer sur les échanges intra-zone.",
+    "Exact : les coûts fixes se répartissent sur davantage d’unités.",
+    "Exact : la prime liée au change disparaît.",
+    "Exact : la comparaison des offres est facilitée.",
+    "Faux : le risque de défaut souverain subsiste."
+   ]
+  },
+  {
+   "id": "ch29-r025",
+   "ch": 29,
+   "sp": "c29-10",
+   "niv": "appliquer",
+   "type": "courte",
+   "q": "Pourquoi une dévaluation n’améliore-t-elle pas toujours le solde commercial ?",
+   "b": 939,
+   "ans": {
+    "modele": "La condition de Marshall-Lerner exige que la somme des élasticités-prix des exportations et des importations soit suffisamment élevée : les exportations doivent être assez sensibles aux prix pour que leur volume progresse, et les importations assez substituables pour que leur volume recule. Un pays spécialisé dans le haut de gamme a une faible élasticité-prix à l’exportation, puisque sa compétitivité est hors-prix. S’y ajoute la courbe en J : à court terme, le prix des importations en monnaie nationale augmente alors que les quantités n’ont pas encore réagi, donc le solde se dégrade d’abord ; il ne s’améliore qu’à moyen terme. Enfin, le cercle vicieux des monnaies faibles peut annuler le gain : dépréciation → inflation importée → coûts de production ↑ → compétitivité-prix de nouveau dégradée.",
+    "cles": [
+     {
+      "f": [
+       "elasticite",
+       "marshall",
+       "lerner",
+       "sensib"
+      ],
+      "l": "la condition sur les élasticités"
+     },
+     {
+      "f": [
+       "courbe en j",
+       "court terme",
+       "degrad"
+      ],
+      "l": "la courbe en J"
+     },
+     {
+      "f": [
+       "hors-prix",
+       "haut de gamme",
+       "gamme"
+      ],
+      "l": "le cas des spécialisations haut de gamme"
+     },
+     {
+      "f": [
+       "inflation importee",
+       "cercle vicieux",
+       "monnaie faible"
+      ],
+      "l": "le cercle vicieux des monnaies faibles"
+     }
+    ]
+   },
+   "exp": "Le rappel est essentiel pour juger le coût réel de la perte de l’instrument de change : si la dévaluation est peu efficace, son abandon est moins coûteux — c’est précisément l’argument de McKinnon."
+  },
+  {
+   "id": "ch29-r026",
+   "ch": 29,
+   "sp": "c29-10",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Qu’est-ce qu’une dévaluation interne ?",
+   "b": 955,
+   "opts": [
+    "Une baisse du taux de change réel obtenue par l’inflation",
+    "Une dévaluation décidée par la banque centrale nationale",
+    "Une dépréciation de la monnaie provoquée par les marchés",
+    "Une restauration de la compétitivité-prix par une baisse relative des coûts et des prix, sans modification du taux de change"
+   ],
+   "ans": 3,
+   "exp": "C’est l’ajustement de substitution dans une union monétaire : faute de pouvoir dévaluer, on comprime les salaires et les coûts. La stratégie est longue et socialement coûteuse, puisque la baisse des salaires réduit le pouvoir d’achat, donc la consommation, donc l’activité. L’ajustement peut aussi passer par la disparition des entreprises les moins compétitives : la régulation par la faillite.",
+   "why": [
+    "L’inflation dégraderait la compétitivité, non l’inverse.",
+    "La banque centrale nationale n’a plus d’instrument de change.",
+    "Une dépréciation suppose un change flottant."
+   ]
+  },
+  {
+   "id": "ch29-r027",
+   "ch": 29,
+   "sp": "c29-10",
+   "niv": "raisonner",
+   "type": "vf",
+   "q": "Dans la zone euro, un pays frappé par un choc asymétrique peut encore dévaluer sa monnaie pour restaurer sa compétitivité.",
+   "b": 951,
+   "ans": false,
+   "exp": "L’adoption de l’euro supprime à la fois le taux directeur national et l’instrument de change. Le pays ne peut plus que recourir à la dévaluation interne, ou subir un sudden stop si les capitaux qui le finançaient se retirent. C’est le cœur du coût de l’union monétaire, et ce qui rend décisive la question des mécanismes d’ajustement de substitution.",
+   "src": "La perte de souveraineté monétaire et de l’instrument de change."
+  },
+  {
+   "id": "ch29-r028",
+   "ch": 29,
+   "sp": "c29-11",
+   "niv": "connaitre",
+   "type": "assoc",
+   "q": "Associez chaque auteur à son critère d’optimalité d’une zone monétaire.",
+   "b": 1002,
+   "ans": [
+    [
+     "Robert Mundell (1961)",
+     "la mobilité des facteurs de production"
+    ],
+    [
+     "Ronald McKinnon (1963)",
+     "l’ouverture et l’interdépendance commerciales"
+    ],
+    [
+     "Peter Kenen (1969)",
+     "la diversification productive"
+    ]
+   ],
+   "exp": "La zone euro ne respecte bien que le critère de McKinnon : le critère de Mundell est faiblement rempli, celui de Kenen partiellement. C’est la raison pour laquelle le chapitre parle d’une zone monétaire non optimale — un seul critère sur trois."
+  },
+  {
+   "id": "ch29-r029",
+   "ch": 29,
+   "sp": "c29-11",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Comment la mobilité du travail absorbe-t-elle un choc asymétrique chez Mundell ?",
+   "b": 975,
+   "opts": [
+    "En déplaçant des travailleurs du pays en récession vers le pays en expansion, ce qui réduit le chômage ici et les tensions inflationnistes là",
+    "En dévaluant la monnaie du pays en récession",
+    "En transférant des capitaux du pays en expansion vers le pays en récession",
+    "En harmonisant les salaires entre les deux pays"
+   ],
+   "ans": 0,
+   "exp": "Mundell raisonne dans un cadre keynésien à prix fixes : l’ajustement passe par les quantités, donc par la mobilité, et non par les prix. Dans la zone euro, le critère est faiblement respecté : différences linguistiques et culturelles, diversité des systèmes de formation et de reconnaissance des diplômes, faible portabilité des droits sociaux.",
+   "why": [
+    "La dévaluation est précisément l’instrument dont on est privé.",
+    "Mundell raisonne sur la mobilité du travail, pas sur les transferts financiers.",
+    "L’harmonisation salariale n’est pas le mécanisme décrit."
+   ]
+  },
+  {
+   "id": "ch29-r030",
+   "ch": 29,
+   "sp": "c29-11",
+   "niv": "appliquer",
+   "type": "qcm",
+   "q": "Que montre la situation grecque de 2013 sur le mécanisme de Mundell ?",
+   "b": 981,
+   "opts": [
+    "Que les travailleurs grecs ont massivement émigré vers l’Allemagne",
+    "Que la Grèce a bénéficié de transferts budgétaires européens automatiques",
+    "Qu’un chômage grec proche de 28 % a coexisté avec une Allemagne proche du plein emploi, sans mobilité suffisante pour rééquilibrer",
+    "Que la mobilité du travail a permis d’absorber le choc"
+   ],
+   "ans": 2,
+   "exp": "Le contraste est l’argument empirique le plus net contre l’optimalité de la zone : la configuration théorique de Mundell était réunie — un pays en récession, un autre proche du plein emploi — mais l’ajustement ne s’est pas produit. Ni la mobilité, ni les transferts budgétaires n’ont joué le rôle d’amortisseur.",
+   "why": [
+    "L’émigration a existé mais est restée très insuffisante.",
+    "Il n’existe pas de mécanisme fédéral automatique dans la zone euro.",
+    "C’est précisément ce qui n’a pas eu lieu."
+   ]
+  },
+  {
+   "id": "ch29-r031",
+   "ch": 29,
+   "sp": "c29-11",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Pourquoi, pour McKinnon, l’abandon du change est-il moins coûteux dans une économie très ouverte ?",
+   "b": 986,
+   "opts": [
+    "Parce que les capitaux y circulent plus librement",
+    "Parce que la dévaluation y est peu efficace : l’inflation importée annule rapidement les gains de compétitivité",
+    "Parce qu’une économie très ouverte n’a pas de déficit commercial",
+    "Parce que ces économies sont toujours diversifiées"
+   ],
+   "ans": 1,
+   "exp": "Dans une économie très ouverte, la dépréciation renchérit fortement les importations, donc les coûts de production et les prix domestiques : les gains initiaux sont rapidement érodés. Si l’instrument est peu efficace, y renoncer coûte peu. C’est pourquoi les petites économies ouvertes — Estonie, Lettonie, Lituanie, Slovaquie, Croatie — ont rejoint la zone euro après 2008.",
+   "why": [
+    "La mobilité des capitaux n’est pas l’argument de McKinnon.",
+    "L’ouverture ne garantit aucun équilibre commercial.",
+    "Ouverture et diversification sont deux critères distincts."
+   ]
+  },
+  {
+   "id": "ch29-r032",
+   "ch": 29,
+   "sp": "c29-11",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Pourquoi, selon Kenen, une économie diversifiée est-elle moins vulnérable aux chocs asymétriques ?",
+   "b": 997,
+   "opts": [
+    "Parce qu’elle attire plus d’investissements directs étrangers",
+    "Parce qu’un choc frappant une activité ne touche qu’une part limitée de sa production",
+    "Parce qu’elle exporte davantage",
+    "Parce que sa productivité est plus élevée"
+   ],
+   "ans": 1,
+   "exp": "La crise sanitaire de 2020 l’illustre : les économies très dépendantes du tourisme ont vu leurs recettes extérieures chuter, là où des économies diversifiées ont amorti le choc. Le critère n’est que partiellement respecté dans la zone euro : les grandes économies sont diversifiées, plusieurs petites restent très spécialisées.",
+   "why": [
+    "Les IDE ne sont pas l’argument de Kenen.",
+    "Le volume d’exportations n’est pas le critère.",
+    "La diversification ne se confond pas avec le niveau de productivité."
+   ]
+  },
+  {
+   "id": "ch29-r033",
+   "ch": 29,
+   "sp": "c29-11",
+   "niv": "raisonner",
+   "type": "assoc",
+   "q": "Associez chaque thèse à la conclusion qu’elle tire de l’intégration monétaire.",
+   "b": 1017,
+   "ans": [
+    [
+     "Frankel et Rose (1998)",
+     "l’intégration favorise l’interdépendance, les cycles se rapprochent et l’optimalité peut devenir endogène"
+    ],
+    [
+     "Krugman (1993)",
+     "l’intégration favorise la spécialisation territoriale, les structures divergent et la sous-optimalité se renforce"
+    ]
+   ],
+   "exp": "L’opposition est au cœur du débat : faut-il remplir les critères avant d’entrer dans l’union, ou l’union crée-t-elle elle-même ses conditions ? Krugman mobilise la nouvelle économie géographique et les effets d’agglomération — l’exemple de la Silicon Valley — pour soutenir que l’intégration peut au contraire creuser les écarts productifs."
+  },
+  {
+   "id": "ch29-r034",
+   "ch": 29,
+   "sp": "c29-11",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Que désigne l’endogénéité de l’optimalité ?",
+   "b": 1009,
+   "opts": [
+    "Le fait que l’optimalité dépende de la taille de la zone",
+    "Le fait que l’intégration monétaire contribue elle-même à créer les conditions de son bon fonctionnement",
+    "Le fait que les critères d’optimalité varient selon les auteurs",
+    "Le fait qu’une zone doive remplir les critères avant d’adopter une monnaie commune"
+   ],
+   "ans": 1,
+   "exp": "Si l’optimalité est endogène, l’argument « la zone euro n’était pas optimale en 1999 » perd de sa force : la monnaie unique accroît les échanges, donc l’interdépendance, donc la synchronisation des cycles. Krugman objecte que le même mouvement peut renforcer la spécialisation territoriale, donc l’hétérogénéité.",
+   "why": [
+    "La taille joue, mais ce n’est pas la définition de l’endogénéité.",
+    "La diversité des critères est un autre sujet.",
+    "C’est la thèse classique, que Frankel et Rose relativisent."
+   ]
+  },
+  {
+   "id": "ch29-r035",
+   "ch": 29,
+   "sp": "c29-11",
+   "niv": "appliquer",
+   "type": "qcm",
+   "q": "Comment une inflation nationale plus forte agit-elle sur le taux d’intérêt réel dans une union monétaire ?",
+   "b": 1036,
+   "opts": [
+    "Elle l’augmente, ce qui freine le crédit",
+    "Elle n’a aucun effet sur le crédit",
+    "Elle l’abaisse, ce qui stimule le crédit et nourrit de nouvelles tensions inflationnistes",
+    "Elle le laisse inchangé, puisque le taux nominal est commun"
+   ],
+   "ans": 2,
+   "exp": "Pour un taux nominal commun de 4 %, un pays à 1 % d’inflation a un taux réel de 3 % et un pays à 4 % un taux réel de 0 %. La politique monétaire unique est donc la plus accommodante là où l’économie est déjà la plus en tension : elle amplifie les divergences conjoncturelles au lieu de les réduire.",
+   "why": [
+    "Le taux réel baisse quand l’inflation monte, à taux nominal donné.",
+    "L’effet sur le crédit est au cœur du mécanisme.",
+    "Le taux nominal est commun, mais le taux réel ne l’est pas."
+   ]
+  },
+  {
+   "id": "ch29-r036",
+   "ch": 29,
+   "sp": "c29-11",
+   "niv": "raisonner",
+   "type": "courte",
+   "q": "Pourquoi la première décennie de l’euro illustre-t-elle une « croissance déséquilibrée » ?",
+   "b": 1020,
+   "ans": {
+    "modele": "Entre 1999 et 2007, l’Irlande, l’Espagne et la Grèce connaissent un rattrapage rapide des niveaux de vie, mais il est financé de l’extérieur : l’investissement dépasse l’épargne nationale, d’où un déficit courant, selon CC = S − I. L’intégration financière rapproche les conditions d’emprunt et alimente des bulles immobilières par l’accélérateur financier — taux faibles, crédit, prix des logements, valeur des garanties, nouveaux crédits. La politique monétaire unique amplifie le mouvement, puisque l’inflation plus forte au Sud y abaisse le taux réel. Les salaires progressent plus vite que la productivité, donc les coûts salariaux unitaires augmentent et la compétitivité-prix se dégrade, pendant que l’Allemagne et les Pays-Bas accumulent des excédents par la modération salariale, dont les réformes Hartz sont l’illustration. Le paradoxe : convergence des niveaux de vie, divergence des structures productives. L’intégration financière finance les déséquilibres sans les résorber.",
+    "cles": [
+     {
+      "f": [
+       "cc = s",
+       "deficit courant",
+       "epargne",
+       "exterieur"
+      ],
+      "l": "un rattrapage financé de l’extérieur"
+     },
+     {
+      "f": [
+       "accelerateur",
+       "bulle",
+       "immobili"
+      ],
+      "l": "les bulles immobilières"
+     },
+     {
+      "f": [
+       "cout salarial unitaire",
+       "productivite",
+       "salaire"
+      ],
+      "l": "la dégradation des coûts salariaux unitaires"
+     },
+     {
+      "f": [
+       "hartz",
+       "moderation",
+       "excedent",
+       "nord"
+      ],
+      "l": "la modération salariale au Nord"
+     },
+     {
+      "f": [
+       "divergence",
+       "structure",
+       "paradoxe"
+      ],
+      "l": "la divergence des structures productives"
+     }
+    ]
+   },
+   "exp": "Ce raisonnement est la charnière du chapitre : il explique pourquoi la crise de 2008, choc symétrique, s’est transformée en crise asymétrique de la zone euro."
+  },
+  {
+   "id": "ch29-r037",
+   "ch": 29,
+   "sp": "c29-12",
+   "niv": "comprendre",
+   "type": "ordre",
+   "q": "Remettez dans l’ordre l’enchaînement qui transforme la crise des subprimes en crise des dettes souveraines.",
+   "b": 1059,
+   "ans": [
+    "Des crédits immobiliers risqués alimentent une hausse des prix des logements",
+    "La remontée des taux provoque des défauts de remboursement et un retournement immobilier",
+    "La baisse des prix réduit la valeur des garanties et provoque des pertes bancaires",
+    "La crise bancaire contracte le crédit et se transmet à l’économie réelle",
+    "La récession joue en effet de ciseaux sur les finances publiques",
+    "Les sauvetages bancaires transfèrent une partie des pertes privées vers les États",
+    "La dette publique augmente et le ratio d’endettement progresse encore plus vite"
+   ],
+   "exp": "L’enchaînement est décisif en dissertation : la crise des dettes souveraines ne résulte pas seulement d’une indiscipline budgétaire, mais de la transformation d’une crise de l’endettement privé en crise de l’endettement public. L’Espagne en est la preuve : sa dette publique passe de 60 % du PIB en 2000 à 36 % en 2007."
+  },
+  {
+   "id": "ch29-r038",
+   "ch": 29,
+   "sp": "c29-12",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Qu’est-ce que l’effet de ciseaux budgétaire ?",
+   "b": 1077,
+   "opts": [
+    "L’écart entre le déficit prévu et le déficit constaté",
+    "La différence entre dette brute et dette nette",
+    "Une hausse des dépenses publiques décidée en période de croissance",
+    "La dégradation du solde public résultant simultanément d’une hausse des dépenses et d’une baisse des recettes"
+   ],
+   "ans": 3,
+   "exp": "En récession, les allocations chômage et les prestations sociales augmentent pendant que les recettes de TVA et l’impôt sur les bénéfices diminuent : le solde se dégrade des deux côtés à la fois. Ces stabilisateurs automatiques amortissent le choc sans nouvelle décision, mais au prix d’un déficit.",
+   "why": [
+    "C’est un écart de prévision, non un effet de ciseaux.",
+    "La distinction brut/net est un autre sujet.",
+    "Une relance discrétionnaire n’est pas un effet de ciseaux."
+   ]
+  },
+  {
+   "id": "ch29-r039",
+   "ch": 29,
+   "sp": "c29-12",
+   "niv": "appliquer",
+   "type": "qcm",
+   "q": "Que montre le cas espagnol sur la pertinence des critères de Maastricht ?",
+   "b": 1093,
+   "opts": [
+    "Que la dette privée espagnole était négligeable",
+    "Que l’Espagne a violé les critères budgétaires dès 2000",
+    "Qu’un pays peut respecter les critères budgétaires tout en accumulant des fragilités financières : dette publique à 36 % du PIB en 2007, mais dette privée en forte hausse et déficit courant proche de 10 %",
+    "Que les critères budgétaires étaient trop stricts"
+   ],
+   "ans": 2,
+   "exp": "C’est l’argument qui justifie l’élargissement de la surveillance européenne à partir de 2011, avec la procédure concernant les déséquilibres macroéconomiques : endettement privé, solde courant et position extérieure nette entrent dans le tableau de bord, car les seuls critères budgétaires ne voyaient pas venir la crise espagnole.",
+   "why": [
+    "La dette privée a au contraire fortement augmenté.",
+    "L’Espagne respectait au contraire les critères budgétaires.",
+    "La question n’est pas la sévérité mais l’incomplétude des critères."
+   ]
+  },
+  {
+   "id": "ch29-r040",
+   "ch": 29,
+   "sp": "c29-12",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Quels déséquilibres courants la zone euro présente-t-elle en 2007 ?",
+   "b": 1100,
+   "opts": [
+    "Un excédent allemand de 2 % et un déficit espagnol de 3 %",
+    "Des soldes courants équilibrés dans toute la zone",
+    "Un déficit allemand et des excédents au Sud",
+    "Un excédent allemand d’environ 7,4 % du PIB, un déficit espagnol proche de 10 % et un déficit grec proche de 15 %"
+   ],
+   "ans": 3,
+   "exp": "Les excédents du Nord financent les déficits du Sud : l’épargne supérieure à l’investissement au Nord dégage des capacités de financement dirigées vers le Sud. Le flux bénéficie initialement aux deux groupes, mais sa soutenabilité dépend de l’usage des capitaux — investissements productifs ou immobilier.",
+   "why": [
+    "Les ordres de grandeur sont très sous-estimés.",
+    "Les déséquilibres étaient au contraire considérables.",
+    "C’est l’inverse de la réalité observée."
+   ]
+  },
+  {
+   "id": "ch29-r041",
+   "ch": 29,
+   "sp": "c29-12",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Qu’est-ce qu’un sudden stop ?",
+   "b": 1103,
+   "opts": [
+    "L’arrêt des achats de titres par la banque centrale",
+    "Un gel des salaires décidé par les pouvoirs publics",
+    "Un arrêt brutal de la production industrielle",
+    "Une interruption brutale des entrées de capitaux étrangers qui finançaient l’économie"
+   ],
+   "ans": 3,
+   "exp": "Le mécanisme est redoutable par sa simultanéité : les pays périphériques font face à des besoins de financement accrus — la dégradation du solde public creuse le besoin, selon CC = (S privée − I) + (T − G) — au moment même où les capitaux étrangers se retirent. Avant 2008, les investisseurs jugeaient les dettes souveraines de la zone presque équivalentes ; la crise fait réapparaître la hiérarchie des risques.",
+   "why": [
+    "L’arrêt des achats de titres est le tapering, autre chose.",
+    "Aucun rapport avec les salaires.",
+    "Le terme désigne un phénomène financier, non industriel."
+   ]
+  },
+  {
+   "id": "ch29-r042",
+   "ch": 29,
+   "sp": "c29-12",
+   "niv": "appliquer",
+   "type": "courte",
+   "q": "Expliquez l’effet boule de neige de la dette et le cercle vicieux banques-États.",
+   "b": 1115,
+   "ans": {
+    "modele": "L’effet boule de neige se lit dans la relation : variation du ratio de dette ≈ (i − g) × d − solde primaire. Lorsque le taux d’intérêt nominal moyen i dépasse le taux de croissance nominal g, le ratio augmente mécaniquement, même à solde primaire équilibré. L’enchaînement s’auto-entretient : défiance des investisseurs → primes de risque ↑ → coût du refinancement ↑ → charge d’intérêt ↑ → dette ↑ → nouvelles inquiétudes. Le ratio grec passe ainsi d’environ 126 % du PIB en 2009 à plus de 180 % en 2019. Le cercle vicieux banques-États s’y greffe : la hausse du risque souverain fait baisser le prix des obligations publiques détenues par les banques, ce qui fragilise leur solvabilité ; or des difficultés bancaires appellent de nouvelles interventions publiques, donc alourdissent les engagements de l’État, donc relèvent le risque souverain. Les deux dynamiques expliquent pourquoi l’annonce de Draghi du 26 juillet 2012 a suffi à faire refluer les spreads : les anticipations étaient autoréalisatrices.",
+    "cles": [
+     {
+      "f": [
+       "i − g",
+       "i-g",
+       "taux superieur",
+       "croissance"
+      ],
+      "l": "la condition i > g"
+     },
+     {
+      "f": [
+       "prime de risque",
+       "refinancement",
+       "charge"
+      ],
+      "l": "l’auto-entretien par la charge d’intérêt"
+     },
+     {
+      "f": [
+       "banque",
+       "obligation",
+       "solvabilite"
+      ],
+      "l": "le cercle vicieux banques-États"
+     },
+     {
+      "f": [
+       "draghi",
+       "anticipation",
+       "autoreal"
+      ],
+      "l": "le rôle des anticipations"
+     }
+    ]
+   },
+   "exp": "C’est le mécanisme le plus rentable du chapitre en dissertation : il relie finances publiques, système bancaire et anticipations de marché en un seul enchaînement."
+  },
+  {
+   "id": "ch29-r043",
+   "ch": 29,
+   "sp": "c29-12",
+   "niv": "raisonner",
+   "type": "vf",
+   "q": "La résorption des déficits courants des pays périphériques après 2012 prouve que leur appareil productif s’est redressé.",
+   "b": 1133,
+   "ans": false,
+   "exp": "L’ajustement est venu de la récession, non du développement productif : la contraction de la demande intérieure a fait chuter les importations. Il faut distinguer un ajustement par la productivité et la compétitivité d’un ajustement par la consommation et l’investissement comprimés. La zone euro dégage désormais un excédent courant, dont une partie finance les économies extérieures — notamment américaine — alors que ses propres besoins d’investissement sont considérables.",
+   "src": "Ajustement par le développement productif ou par la récession : deux voies très différentes."
+  },
+  {
+   "id": "ch29-r044",
+   "ch": 29,
+   "sp": "c29-12",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Quelle a été l’ampleur de la crise grecque entre 2008 et 2013 ?",
+   "b": 1131,
+   "opts": [
+    "Une contraction du PIB d’environ 10 %",
+    "Une contraction du PIB d’environ 25 %, la production restant ensuite environ 20 % inférieure à son niveau de 2008",
+    "Une contraction de 25 % suivie d’un retour complet au niveau de 2008",
+    "Une stagnation du PIB sans contraction"
+   ],
+   "ans": 1,
+   "exp": "L’ordre de grandeur est comparable à celui d’une grande dépression. Il donne la mesure du coût de l’ajustement sans dévaluation possible : chômage de 9,5 % en 2009 à 27,6 % en 2014, taux de pauvreté de 32,3 % en 2012, production industrielle en baisse d’environ 30,4 % entre 2009 et 2013.",
+   "why": [
+    "L’ampleur réelle est bien supérieure.",
+    "La production n’est pas revenue à son niveau de 2008.",
+    "Il y a eu contraction massive, non stagnation."
+   ]
+  },
+  {
+   "id": "ch29-r045",
+   "ch": 29,
+   "sp": "c29-13",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Que signifie qu’une politique budgétaire est procyclique ?",
+   "b": 1165,
+   "opts": [
+    "Qu’elle atténue le cycle en agissant en sens opposé",
+    "Qu’elle suit les recommandations de la Commission européenne",
+    "Qu’elle amplifie le cycle : relance en expansion ou rigueur en récession",
+    "Qu’elle est décidée chaque année"
+   ],
+   "ans": 2,
+   "exp": "Une politique budgétaire ne se juge donc pas seulement à son caractère expansionniste ou restrictif, mais à la situation conjoncturelle dans laquelle elle intervient. En 2009, les politiques européennes sont expansionnistes en situation déprimée — contracycliques ; à partir de 2010, elles deviennent restrictives alors que l’activité reste déprimée — procycliques.",
+   "why": [
+    "C’est la définition d’une politique contracyclique.",
+    "L’origine de la décision n’est pas le critère.",
+    "L’annualité budgétaire n’a rien à voir."
+   ]
+  },
+  {
+   "id": "ch29-r046",
+   "ch": 29,
+   "sp": "c29-13",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Comment Michel Aglietta résume-t-il en 2014 la politique monétaire européenne de la crise ?",
+   "b": 1142,
+   "opts": [
+    "« Whatever it takes »",
+    "« Gagnant en extension, l’Europe perd en intensité »",
+    "« L’Europe se fera par la monnaie ou ne se fera pas »",
+    "« Ce n’est pas que rien n’a été fait, mais toujours trop peu, trop tard »"
+   ],
+   "ans": 3,
+   "exp": "La formule nomme précisément le problème : non pas l’inaction, mais son calendrier et son ampleur. La BCE baisse ses taux plus tard et moins fortement que la Fed, les relève même en 2011, et n’engage un programme élargi d’achats d’actifs qu’en 2015, contre fin 2008 pour la Fed.",
+   "why": [
+    "C’est la formule de Draghi en juillet 2012.",
+    "C’est François Perroux, en 1974.",
+    "C’est Jacques Rueff, en 1949."
+   ]
+  },
+  {
+   "id": "ch29-r047",
+   "ch": 29,
+   "sp": "c29-13",
+   "niv": "appliquer",
+   "type": "qcm",
+   "q": "Pourquoi l’appréciation de l’euro a-t-elle aggravé les difficultés des pays périphériques ?",
+   "b": 1154,
+   "opts": [
+    "Parce qu’elle a provoqué une inflation importée",
+    "Parce qu’elle a réduit la valeur des réserves de change",
+    "Parce qu’elle a renchéri les exportations européennes en devises, pénalisant surtout les pays dont la compétitivité reposait sur les prix",
+    "Parce qu’elle a renchéri les importations d’énergie"
+   ],
+   "ans": 2,
+   "exp": "En juillet 2008, l’euro atteint près de 1,60 dollar. L’enchaînement vient de l’écart de politique monétaire : taux américains abaissés plus vite que les taux européens → placements en euros relativement plus attractifs → demande d’euros ↑ → appréciation. Les pays dont la compétitivité est hors-prix y résistent mieux que ceux dont la compétitivité est prix.",
+   "why": [
+    "Une appréciation réduit l’inflation importée.",
+    "Ce n’est pas le canal retenu par le cours.",
+    "Une appréciation abaisse au contraire le prix des importations."
+   ]
+  },
+  {
+   "id": "ch29-r048",
+   "ch": 29,
+   "sp": "c29-13",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Que soutient la théorie de l’austérité expansionniste d’Alberto Alesina ?",
+   "b": 1179,
+   "opts": [
+    "Que l’austérité réduit mécaniquement le ratio de dette",
+    "Qu’une réduction des déficits peut soutenir l’activité par la confiance, la baisse des taux et la levée de l’effet d’éviction",
+    "Qu’une relance budgétaire est toujours efficace en récession",
+    "Que les multiplicateurs budgétaires sont supérieurs à l’unité"
+   ],
+   "ans": 1,
+   "exp": "L’enchaînement supposé : déficit ↓ → confiance dans la soutenabilité ↑ → taux d’intérêt ↓ → coût du financement privé ↓ → investissement privé ↑. L’équivalence ricardienne de Barro (1974) renforce l’argument : si les ménages anticipent les impôts futurs, ils épargnent la relance, et le multiplicateur est faible. Ces résultats reposent sur des hypothèses fortes quant aux anticipations et aux contraintes financières des ménages.",
+   "why": [
+    "C’est précisément ce que Blanchard et Leigh réfutent.",
+    "C’est la position keynésienne, qu’Alesina conteste.",
+    "Alesina suppose au contraire des multiplicateurs faibles."
+   ]
+  },
+  {
+   "id": "ch29-r049",
+   "ch": 29,
+   "sp": "c29-13",
+   "niv": "raisonner",
+   "type": "qcm",
+   "q": "Qu’établissent Olivier Blanchard et Daniel Leigh en 2013 ?",
+   "b": 1186,
+   "opts": [
+    "Que l’équivalence ricardienne est vérifiée empiriquement",
+    "Que l’austérité a été trop timide en Europe",
+    "Que les multiplicateurs budgétaires utilisés pour calibrer l’austérité avaient été sous-estimés, d’où des effets récessifs plus forts que prévu",
+    "Que les multiplicateurs sont toujours inférieurs à 0,5"
+   ],
+   "ans": 2,
+   "exp": "Le multiplicateur dépend de la conjoncture : en récession, le nombre de ménages financièrement contraints augmente, donc la propension marginale à consommer un revenu supplémentaire s’élève, donc le multiplicateur k = 1 / (1 − c + m) est plus grand. Avec un multiplicateur de 1,5, une coupe de 10 milliards coûte 15 milliards de PIB, contre 5 avec un multiplicateur de 0,5.",
+   "why": [
+    "Leurs travaux affaiblissent au contraire cette hypothèse.",
+    "Leur conclusion est l’inverse.",
+    "Ils montrent que le multiplicateur varie avec la conjoncture."
+   ]
+  },
+  {
+   "id": "ch29-r050",
+   "ch": 29,
+   "sp": "c29-13",
+   "niv": "appliquer",
+   "type": "qcm",
+   "q": "Quelle est la part de la dette grecque détenue par le FESF en juillet 2015 ?",
+   "b": 1199,
+   "opts": [
+    "Environ 44 %",
+    "Environ 10 %",
+    "Environ 25 %",
+    "Environ 70 %"
+   ],
+   "ans": 0,
+   "exp": "Sur 321,7 milliards d’euros, le FESF en détient 141,8. La crise a donc transformé la structure des créanciers : les créanciers privés ne pèsent plus que 30 milliards. Le mécanisme est celui d’un financement collectif à taux plus bas que celui qu’obtiendrait le pays seul, assorti d’une conditionnalité.",
+   "why": [
+    "La part est nettement supérieure.",
+    "C’est inférieur à la part réelle.",
+    "C’est surestimé : il faut y ajouter les prêts bilatéraux, le FMI et la BCE."
+   ]
+  },
+  {
+   "id": "ch29-r051",
+   "ch": 29,
+   "sp": "c29-13",
+   "niv": "comprendre",
+   "type": "assoc",
+   "q": "Associez chaque dispositif européen d’assistance financière à sa caractéristique.",
+   "b": 1196,
+   "ans": [
+    [
+     "FESF (2010)",
+     "dispositif temporaire, capacité de prêt de 440 milliards d’euros"
+    ],
+    [
+     "MES (2012)",
+     "dispositif permanent, capacité maximale de prêt de 500 milliards d’euros"
+    ]
+   ],
+   "exp": "Le MES est un filet de sécurité financière régional, l’un des niveaux du filet mondial aux côtés des réserves de change, des lignes de swap et du FMI. Son apport est réel ; sa limite est la conditionnalité, qui a imposé aux pays aidés une austérité aggravant leur récession."
+  },
+  {
+   "id": "ch29-r052",
+   "ch": 29,
+   "sp": "c29-13",
+   "niv": "raisonner",
+   "type": "courte",
+   "q": "Quels enseignements le chapitre tire-t-il des erreurs du policy mix européen ?",
+   "b": 1216,
+   "ans": {
+    "modele": "Trois. D’abord, ne pas sous-estimer les multiplicateurs budgétaires en récession : un multiplicateur élevé signifie qu’une coupe coûte cher en activité, et Blanchard et Leigh ont montré que la calibration européenne était erronée. Ensuite, ne pas imposer une consolidation trop sévère et trop précoce : le calendrier compte autant que l’ampleur, car récession → déficit ↑ → austérité prématurée → demande ↓ → récession prolongée → finances publiques durablement fragilisées. Il faut de surcroît éviter la synchronisation, puisque des consolidations simultanées réduisent les débouchés intra-européens de chacun. Enfin, mettre en place des politiques monétaires plus réactives : une intervention tardive laisse la crise de confiance s’installer. L’OFCE montre qu’entre 1999 et 2023, les États-Unis ont mené un policy mix plus expansionniste et plus contracyclique, au prix d’une dette plus élevée et d’une inflation moyenne plus forte.",
+    "cles": [
+     {
+      "f": [
+       "multiplicateur",
+       "sous-estim"
+      ],
+      "l": "les multiplicateurs sous-estimés"
+     },
+     {
+      "f": [
+       "calendrier",
+       "precoce",
+       "graduel",
+       "lisse"
+      ],
+      "l": "le calendrier de la consolidation"
+     },
+     {
+      "f": [
+       "synchronis",
+       "simultan",
+       "debouche"
+      ],
+      "l": "le risque de consolidations synchronisées"
+     },
+     {
+      "f": [
+       "reactiv",
+       "monetaire",
+       "tardive"
+      ],
+      "l": "la réactivité monétaire"
+     }
+    ]
+   },
+   "exp": "Ces enseignements expliquent directement le revirement de 2020 : intervention monétaire immédiate, clause dérogatoire, plan de relance commun."
+  },
+  {
+   "id": "ch29-r053",
+   "ch": 29,
+   "sp": "c29-13",
+   "niv": "raisonner",
+   "type": "vf",
+   "q": "Une politique d’austérité réduit nécessairement le ratio de dette publique.",
+   "b": 1172,
+   "ans": false,
+   "exp": "Le ratio est un quotient : si l’austérité fait chuter le dénominateur plus vite que le numérateur, il augmente. C’est le paradoxe de l’austérité autodestructrice, que la Grèce illustre — dette à plus de 180 % du PIB en 2019 malgré des années de consolidation. L’enchaînement : dépenses ↓ ou prélèvements ↑ → demande ↓ → production ↓ → chômage ↑ → recettes fiscales fragilisées.",
+   "src": "Le ratio de dette peut augmenter malgré l’assainissement budgétaire."
+  },
+  {
+   "id": "ch29-s001",
+   "ch": 29,
+   "sp": "c29-14",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Que surveille la procédure concernant les déséquilibres macroéconomiques, créée en 2011 ?",
+   "b": 1234,
+   "opts": [
+    "Des déséquilibres plus larges : solde courant, position extérieure nette, endettement privé, en plus des indicateurs budgétaires",
+    "L’inflation et les taux d’intérêt à long terme",
+    "Le respect de l’État de droit par les États membres",
+    "Les seuls déficits publics et la dette publique"
+   ],
+   "ans": 0,
+   "exp": "La crise espagnole avait montré qu’un pays pouvait respecter les critères budgétaires tout en accumulant des fragilités financières considérables. L’élargissement du tableau de bord est donc l’enseignement direct de 2008-2012 : les déséquilibres privés et extérieurs précèdent souvent les déséquilibres publics.",
+   "why": [
+    "Ce sont des critères de Maastricht, pas la PDM.",
+    "La conditionnalité liée à l’État de droit relève des financements de relance.",
+    "C’est le périmètre ancien, jugé insuffisant."
+   ]
+  },
+  {
+   "id": "ch29-s002",
+   "ch": 29,
+   "sp": "c29-14",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Quels sont les seuils d’alerte historiques du tableau de bord pour le solde courant ?",
+   "b": 1236,
+   "opts": [
+    "−6 % du PIB pour un déficit, +4 % pour un excédent",
+    "−4 % du PIB pour un déficit, +6 % pour un excédent",
+    "−4 % du PIB pour un déficit, sans seuil pour les excédents",
+    "−3 % du PIB pour un déficit, +3 % pour un excédent"
+   ],
+   "ans": 1,
+   "exp": "L’asymétrie est révélatrice : il est plus facile d’être excédentaire sans alerte que déficitaire. Or un excédent peut traduire une insuffisance de la demande intérieure ou de l’investissement domestique — épargne élevée + investissement insuffisant → excédent courant → capacité de financement dirigée vers le reste du monde. Les deux déséquilibres sont les deux faces d’un même problème.",
+   "why": [
+    "Les deux seuils sont inversés.",
+    "Un seuil existe bien pour les excédents.",
+    "Ce sont des valeurs budgétaires, non courantes."
+   ]
+  },
+  {
+   "id": "ch29-s003",
+   "ch": 29,
+   "sp": "c29-14",
+   "niv": "comprendre",
+   "type": "assoc",
+   "q": "Associez chaque grandeur à ce qu’elle mesure.",
+   "b": 1239,
+   "ans": [
+    [
+     "Solde courant",
+     "un flux mesuré sur une période, qui indique une capacité ou un besoin de financement"
+    ],
+    [
+     "Position extérieure nette",
+     "un stock mesuré à une date donnée : actifs financiers extérieurs moins engagements extérieurs"
+    ]
+   ],
+   "exp": "Des déficits courants répétés dégradent la position extérieure nette, toutes choses égales par ailleurs ; mais celle-ci dépend aussi des effets de valorisation — variations des cours et des changes. Le seuil d’alerte européen est fixé à −35 % du PIB."
+  },
+  {
+   "id": "ch29-s004",
+   "ch": 29,
+   "sp": "c29-14",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Pourquoi la crise sanitaire se distingue-t-elle des grandes crises économiques contemporaines ?",
+   "b": 1251,
+   "opts": [
+    "Parce qu’elle n’a touché que l’offre",
+    "Parce qu’elle a épargné les finances publiques",
+    "Parce qu’elle n’a touché que la demande",
+    "Parce qu’elle ne résulte pas de l’accumulation de déséquilibres économiques : c’est un choc exogène, négatif d’offre et de demande à la fois"
+   ],
+   "ans": 3,
+   "exp": "Confinements et restrictions empêchent simultanément de consommer et de produire. Cette double dimension explique l’ampleur de la contraction et la forme en V de la reprise : au deuxième trimestre 2020, le PIB chute d’environ 14 % dans la zone euro, 18 % en France et 22 % en Espagne, contre 6 % en Lituanie.",
+   "why": [
+    "La consommation a été empêchée, pas seulement la production.",
+    "Les finances publiques ont été lourdement sollicitées.",
+    "La production a été empêchée, pas seulement la consommation."
+   ]
+  },
+  {
+   "id": "ch29-s005",
+   "ch": 29,
+   "sp": "c29-14",
+   "niv": "appliquer",
+   "type": "vf",
+   "q": "Une forte hausse du PIB après une contraction brutale signifie que l’économie a retrouvé son niveau initial.",
+   "b": 1263,
+   "ans": false,
+   "exp": "Une chute de 20 % suivie d’un rebond de 20 % ne ramène pas au point de départ, puisque le rebond s’applique à une base plus faible : 100 × 0,8 × 1,2 = 96. La forme en V dit la vitesse du rebond, pas le retour au niveau d’avant-crise. L’erreur est fréquente dans les copies.",
+   "src": "Une variation en pourcentage dépend de la base sur laquelle elle s’applique."
+  },
+  {
+   "id": "ch29-s006",
+   "ch": 29,
+   "sp": "c29-14",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Quelle enveloppe totale le PEPP atteint-il en décembre 2020 ?",
+   "b": 1272,
+   "opts": [
+    "750 milliards d’euros",
+    "5 000 milliards d’euros",
+    "1 850 milliards d’euros",
+    "1 350 milliards d’euros"
+   ],
+   "ans": 2,
+   "exp": "Annoncé le 18 mars 2020 à 750 milliards, le programme est porté à 1 350 milliards le 4 juin, puis à 1 850 milliards le 10 décembre. La rapidité contraste avec la mise en œuvre tardive du quantitative easing après 2008 : la BCE a tiré l’enseignement d’Aglietta — ni trop peu, ni trop tard.",
+   "why": [
+    "C’est l’enveloppe initiale de mars 2020.",
+    "C’est l’ordre de grandeur des achats nets cumulés de l’Eurosystème à fin mai 2023.",
+    "C’est l’enveloppe de juin 2020."
+   ]
+  },
+  {
+   "id": "ch29-s007",
+   "ch": 29,
+   "sp": "c29-14",
+   "niv": "raisonner",
+   "type": "qcm",
+   "q": "En quoi la flexibilité des achats du PEPP est-elle décisive ?",
+   "b": 1279,
+   "opts": [
+    "Elle permet d’adapter la répartition des achats entre pays, afin de contenir les spreads et d’éviter la fragmentation financière",
+    "Elle permet à la BCE d’acheter des actions d’entreprises",
+    "Elle autorise la BCE à financer directement les États",
+    "Elle permet de suspendre les achats à tout moment"
+   ],
+   "ans": 0,
+   "exp": "L’enchaînement : achats d’obligations italiennes ↑ → demande de titres ↑ → prix ↑ → rendement ↓ → spread avec l’Allemagne ↓. L’enjeu n’est pas de financer les États mais de préserver la transmission de la politique monétaire : si les conditions de financement divergent fortement, un même taux directeur n’a plus le même effet partout.",
+   "why": [
+    "Le programme porte sur des titres de dette.",
+    "Les achats ont lieu sur le marché secondaire.",
+    "La flexibilité porte sur la répartition, non sur l’arrêt."
+   ]
+  },
+  {
+   "id": "ch29-s008",
+   "ch": 29,
+   "sp": "c29-14",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Qu’a permis l’activation de la clause dérogatoire générale du Pacte de stabilité le 20 mars 2020 ?",
+   "b": 1292,
+   "opts": [
+    "L’autorisation pour les États de s’écarter temporairement de leurs obligations d’ajustement budgétaire",
+    "La mutualisation des dettes publiques nationales",
+    "La suspension définitive des règles budgétaires européennes",
+    "Le financement direct des États par la BCE"
+   ],
+   "ans": 0,
+   "exp": "C’est la première activation de cette clause. Elle rend possible l’intervention budgétaire massive des États : en 2020 et 2021, les mesures d’urgence et de relance atteignent des ordres de grandeur sans rapport avec 2008-2009 — 3,4 puis 4,1 % du PIB en Allemagne, 3,1 puis 3,4 % en France.",
+   "why": [
+    "NextGenerationEU emprunte en commun, mais ne mutualise pas les dettes nationales.",
+    "La suspension est temporaire, non définitive.",
+    "L’interdiction du financement monétaire direct reste en vigueur."
+   ]
+  },
+  {
+   "id": "ch29-s009",
+   "ch": 29,
+   "sp": "c29-14",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Qu’est-ce qui distingue les politiques de 2020 d’une relance keynésienne classique ?",
+   "b": 1298,
+   "opts": [
+    "Elles reposaient uniquement sur des baisses d’impôts",
+    "Elles étaient entièrement financées par l’emprunt européen",
+    "Elles ne concernaient que les ménages",
+    "Elles visaient d’abord à préserver les capacités productives plutôt qu’à stimuler immédiatement la demande"
+   ],
+   "ans": 3,
+   "exp": "Aides directes, reports de charges, prêts garantis par l’État, activité partielle : l’objectif est de mettre l’économie sous protection pour faciliter son redémarrage. Stimuler la demande pendant un confinement aurait été vain, puisque la consommation était administrativement empêchée. Il faut donc distinguer les mesures d’urgence des mesures de relance proprement dites.",
+   "why": [
+    "Les instruments sont bien plus variés.",
+    "L’essentiel des mesures d’urgence reste national.",
+    "Les entreprises en sont les premières bénéficiaires."
+   ]
+  },
+  {
+   "id": "ch29-s010",
+   "ch": 29,
+   "sp": "c29-14",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Comment se répartissent les 750 milliards d’euros de NextGenerationEU ?",
+   "b": 1306,
+   "opts": [
+    "390 milliards de subventions, soit 52 %, et 360 milliards de prêts, soit 48 %",
+    "500 milliards de subventions et 250 milliards de prêts",
+    "750 milliards de prêts uniquement",
+    "750 milliards de subventions uniquement"
+   ],
+   "ans": 0,
+   "exp": "La distinction est essentielle : les prêts doivent être remboursés par les États bénéficiaires, les subventions sont des transferts qui ne sont pas remboursés individuellement. C’est cette part en subventions qui fait de 2020 un tournant — jamais l’Union n’avait emprunté en commun à cette échelle pour transférer des ressources.",
+   "why": [
+    "La répartition est presque équilibrée, pas de 2 pour 1.",
+    "Près de la moitié sont des subventions.",
+    "Près de la moitié sont des prêts."
+   ]
+  },
+  {
+   "id": "ch29-s011",
+   "ch": 29,
+   "sp": "c29-14",
+   "niv": "raisonner",
+   "type": "courte",
+   "q": "Pourquoi le plan de relance de 2020 constitue-t-il un tournant dans la construction budgétaire européenne ?",
+   "b": 1311,
+   "ans": {
+    "modele": "Pour trois raisons. La clause dérogatoire générale du Pacte de stabilité est activée pour la première fois, ce qui libère les budgets nationaux. L’Union emprunte en commun à grande échelle, ce qu’elle n’avait jamais fait, et une partie des fonds — 390 milliards sur 750 — prend la forme de subventions, donc de transferts et non de prêts. Enfin, les financements sont conditionnés à des transformations structurelles : au moins 37 % des crédits de la Facilité pour la reprise et la résilience aux objectifs climatiques, 20 % à la transition numérique. Le plan dépasse ainsi la distinction traditionnelle de Musgrave entre stabilisation et allocation : il soutient l’activité à court terme tout en transformant les structures productives à long terme, donc la croissance potentielle. L’octroi des fonds est également l’occasion de réaffirmer l’État de droit, comme l’illustrent les cas polonais et hongrois.",
+    "cles": [
+     {
+      "f": [
+       "clause derogatoire",
+       "premiere fois",
+       "psc"
+      ],
+      "l": "la première activation de la clause dérogatoire"
+     },
+     {
+      "f": [
+       "emprunt",
+       "commun",
+       "subvention",
+       "transfert"
+      ],
+      "l": "l’emprunt commun et la part de subventions"
+     },
+     {
+      "f": [
+       "37",
+       "20",
+       "climat",
+       "numerique",
+       "conditionn"
+      ],
+      "l": "la conditionnalité structurelle"
+     },
+     {
+      "f": [
+       "musgrave",
+       "conjoncturel",
+       "structurel",
+       "potentielle"
+      ],
+      "l": "le dépassement de la distinction conjoncturel / structurel"
+     }
+    ]
+   },
+   "exp": "C’est le contraste décisif avec 2010-2012 : à une politique monétaire tardive et à une austérité synchronisée répond une BCE immédiatement accommodante et un plan européen de relance."
+  },
+  {
+   "id": "ch29-s012",
+   "ch": 29,
+   "sp": "c29-14",
+   "niv": "appliquer",
+   "type": "qcm",
+   "q": "Quels pays sont les principaux bénéficiaires des subventions de NextGenerationEU ?",
+   "b": 1309,
+   "opts": [
+    "L’Allemagne et la France, en raison de leur poids économique",
+    "L’Italie et l’Espagne, particulièrement touchées par la crise sanitaire",
+    "La Pologne et la Hongrie",
+    "Les pays frugaux, pour compenser leur contribution"
+   ],
+   "ans": 1,
+   "exp": "L’Italie reçoit environ 82 milliards d’euros et l’Espagne 77, devant la France avec 39, la Pologne 38 et l’Allemagne 29. La répartition obéit donc à une logique de solidarité, non de poids économique : c’est ce qui a rendu la négociation de juillet 2020 si difficile — cinq jours de discussions.",
+   "why": [
+    "La répartition ne suit pas le poids économique.",
+    "La Pologne reçoit 38 milliards, loin derrière l’Italie.",
+    "Les contributeurs nets ne sont pas les principaux bénéficiaires."
+   ]
+  },
+  {
+   "id": "ch29-s013",
+   "ch": 29,
+   "sp": "c29-15",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Sur quelles valeurs de référence les règles budgétaires européennes reposent-elles historiquement ?",
+   "b": 1352,
+   "opts": [
+    "Un solde primaire équilibré et une dette de 100 %",
+    "Un déficit public de 3 % du PIB et une dette publique de 60 % du PIB",
+    "Un déficit de 5 % et une dette de 90 %",
+    "Un déficit structurel de 0,5 % et une dette de 60 %"
+   ],
+   "ans": 1,
+   "exp": "Ces valeurs figurent dès Maastricht. Le constat est aujourd’hui sévère : en 2019, la plupart des pays respectaient le seuil de 3 % ; en 2025, plusieurs s’en écartent largement, et la dette française passe d’environ 98 % du PIB en 2019 à 116 % en 2025. D’où la question de fond : faut-il maintenir des règles que de nombreux États ne respectent pas ?",
+   "why": [
+    "Aucune de ces deux valeurs n’est une référence européenne.",
+    "Ces valeurs ne figurent dans aucun texte européen.",
+    "Le déficit structurel de 0,5 % vient du TSCG, postérieur."
+   ]
+  },
+  {
+   "id": "ch29-s014",
+   "ch": 29,
+   "sp": "c29-15",
+   "niv": "comprendre",
+   "type": "assoc",
+   "q": "Associez chaque réforme de la gouvernance budgétaire à son objet.",
+   "b": 1360,
+   "ans": [
+    [
+     "Six-Pack (2011)",
+     "renforcer la surveillance budgétaire et macroéconomique"
+    ],
+    [
+     "TSCG (2012)",
+     "introduire une règle d’équilibre structurel dans les droits nationaux"
+    ],
+    [
+     "Two-Pack (2013)",
+     "renforcer la coordination et le contrôle des budgets nationaux"
+    ]
+   ],
+   "exp": "La nouveauté de ces réformes est l’attention portée à la trajectoire budgétaire et non plus au seul solde d’une année : il ne suffit plus d’afficher un objectif, il faut démontrer un chemin crédible pour l’atteindre."
+  },
+  {
+   "id": "ch29-s015",
+   "ch": 29,
+   "sp": "c29-15",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Qu’est-ce qui distingue le déficit structurel du déficit conjoncturel ?",
+   "b": 1365,
+   "opts": [
+    "Le déficit structurel résulte de la conjoncture, le conjoncturel des choix politiques",
+    "Le déficit conjoncturel résulte de la situation économique, le structurel subsiste indépendamment des fluctuations",
+    "Le déficit structurel concerne l’État, le conjoncturel les collectivités",
+    "Le déficit conjoncturel est annuel, le structurel pluriannuel"
+   ],
+   "ans": 1,
+   "exp": "La décomposition s’écrit : solde effectif = solde structurel + solde conjoncturel + mesures temporaires. L’intérêt de la distinction est d’éviter de sanctionner un pays pour un déficit dû à la récession : celui-ci se résorbe quand l’activité retrouve son potentiel. Le déficit structurel, lui, demeure.",
+   "why": [
+    "Les deux définitions sont inversées.",
+    "La distinction ne porte pas sur le niveau d’administration.",
+    "Elle ne porte pas sur l’horizon de programmation."
+   ]
+  },
+  {
+   "id": "ch29-s016",
+   "ch": 29,
+   "sp": "c29-15",
+   "niv": "appliquer",
+   "type": "qcm",
+   "q": "Qu’est-ce que l’effet de cliquet appliqué à la dette publique française ?",
+   "b": 1371,
+   "opts": [
+    "La dette publique est plafonnée par la Constitution",
+    "La dette diminue automatiquement avec la croissance",
+    "La dette augmente lors des crises sans retrouver ensuite durablement son niveau initial",
+    "La dette suit exactement le cycle économique"
+   ],
+   "ans": 2,
+   "exp": "Depuis 1974, la France n’a pas connu plus de deux années successives de baisse de son ratio d’endettement. L’enchaînement : crise → déficit ↑ → dette ↑ → reprise → diminution insuffisante du ratio → nouvelle crise sur un niveau plus élevé. L’exemple inverse existe pourtant : l’Allemagne a réduit son ratio de 21 points entre 2013 et 2019, la Belgique de 51 points sur sa période de désendettement.",
+   "why": [
+    "La France ne dispose pas d’un frein constitutionnel à l’endettement.",
+    "Ce serait nier l’effet de cliquet.",
+    "Le propre du cliquet est précisément l’asymétrie du cycle."
+   ]
+  },
+  {
+   "id": "ch29-s017",
+   "ch": 29,
+   "sp": "c29-15",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Qu’est-ce que le Schuldenbremse allemand ?",
+   "b": 1383,
+   "opts": [
+    "Un plafond de dépenses voté chaque année par le Bundestag",
+    "Un mécanisme de frein à l’endettement inscrit dans la Loi fondamentale en 2009",
+    "Un fonds de stabilisation des finances des Länder",
+    "Une règle européenne imposée à l’Allemagne par la Commission"
+   ],
+   "ans": 1,
+   "exp": "C’est un dispositif constitutionnel, et non une règle européenne : l’Allemagne, la Suisse et l’Espagne disposent de tels freins, la France seulement de règles de programmation et de surveillance. La différence éclaire les débats français sur la crédibilité des trajectoires budgétaires.",
+   "why": [
+    "Il ne s’agit pas d’un vote annuel mais d’une règle constitutionnelle.",
+    "Ce n’est pas un fonds de stabilisation.",
+    "C’est une décision allemande, non une contrainte européenne."
+   ]
+  },
+  {
+   "id": "ch29-s018",
+   "ch": 29,
+   "sp": "c29-15",
+   "niv": "raisonner",
+   "type": "qcmm",
+   "q": "Quelles raisons économiques justifient l’encadrement des politiques budgétaires nationales dans une union monétaire ?",
+   "b": 1386,
+   "opts": [
+    "Une relance peut provoquer des déséquilibres extérieurs qu’un pays sans monnaie propre ne peut corriger par le change",
+    "Les difficultés budgétaires d’un pays peuvent se transmettre aux autres par contagion",
+    "L’efficacité de la politique budgétaire en changes fixes peut inciter à en user excessivement",
+    "L’encadrement limite le risque de domination budgétaire sur la politique monétaire",
+    "L’encadrement garantit la convergence des structures productives"
+   ],
+   "ans": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "exp": "La cinquième proposition est fausse : les règles budgétaires sont nominales et ne produisent aucune convergence structurelle — c’est précisément la critique adressée aux critères de Maastricht. Les quatre premières raisons reposent toutes sur des externalités : l’action budgétaire d’un État affecte les autres sans compensation.",
+   "why": [
+    "Exact : sans instrument de change, le déséquilibre extérieur devient contraignant.",
+    "Exact : c’est l’externalité négative de contagion.",
+    "Exact : dans Mundell-Fleming, la politique budgétaire est efficace en changes fixes.",
+    "Exact : une dette élevée peut contraindre la banque centrale.",
+    "Faux : aucune règle budgétaire ne produit de convergence structurelle."
+   ]
+  },
+  {
+   "id": "ch29-s019",
+   "ch": 29,
+   "sp": "c29-15",
+   "niv": "raisonner",
+   "type": "qcm",
+   "q": "En quoi consiste le comportement de passager clandestin reproché à l’Allemagne au début des années 2000 ?",
+   "b": 1409,
+   "opts": [
+    "Ne pas respecter les critères de Maastricht",
+    "Refuser l’harmonisation fiscale européenne",
+    "Mener une politique restrictive tout en bénéficiant de la demande soutenue par ses partenaires, qui achètent ses produits",
+    "Refuser de contribuer au budget européen"
+   ],
+   "ans": 2,
+   "exp": "L’enchaînement : relance chez les partenaires → importations de produits allemands ↑ → exportations allemandes ↑ → activité allemande soutenue sans effort budgétaire propre. Mais si tous adoptent la même stratégie, la demande européenne recule et chacun perd ses débouchés : une stratégie rationnelle individuellement devient inefficace collectivement. Un excédent public ne suffit toutefois pas à prouver un tel comportement — il faut examiner la conjoncture.",
+   "why": [
+    "Le non-respect des critères est un autre reproche.",
+    "La question fiscale est distincte.",
+    "La contribution allemande au budget est l’une des plus élevées."
+   ]
+  },
+  {
+   "id": "ch29-s020",
+   "ch": 29,
+   "sp": "c29-15",
+   "niv": "raisonner",
+   "type": "courte",
+   "q": "Pourquoi des règles budgétaires uniformes sont-elles inadaptées à l’hétérogénéité européenne ?",
+   "b": 1416,
+   "ans": {
+    "modele": "Les critères de 3 % et 60 % s’appliquent identiquement à des situations très différentes, alors que le déficit est un flux et la dette un stock : les croiser fait apparaître quatre configurations. Une dette élevée et un déficit important — France, Italie — cumulent un stock lourd et un besoin de financement annuel. Une dette faible mais un déficit important — Roumanie, environ 6,5 % du PIB en 2023 — peut correspondre à un rattrapage financé par l’investissement public, dont l’enchaînement est favorable : infrastructures et capital humain ↑ → productivité ↑ → croissance potentielle ↑. Une dette élevée mais un solde favorable — Grèce, Portugal — traduit un effort d’assainissement engagé. Une dette faible et un solde équilibré — Danemark, Irlande — laisse des marges de manœuvre. Une même règle produit donc des exigences économiquement incohérentes, d’où la différenciation des trajectoires introduite en 2024.",
+    "cles": [
+     {
+      "f": [
+       "flux",
+       "stock"
+      ],
+      "l": "la distinction flux / stock"
+     },
+     {
+      "f": [
+       "roumanie",
+       "rattrapage",
+       "investissement public"
+      ],
+      "l": "le cas d’un déficit d’investissement"
+     },
+     {
+      "f": [
+       "grece",
+       "portugal",
+       "assainissement"
+      ],
+      "l": "le cas d’une dette élevée en voie de réduction"
+     },
+     {
+      "f": [
+       "trajectoire",
+       "differenci",
+       "2024"
+      ],
+      "l": "la différenciation des trajectoires"
+     }
+    ]
+   },
+   "exp": "L’argument est au cœur du débat sur la réforme : une règle crédible doit être assez contraignante pour être respectée, assez flexible pour ne pas aggraver les récessions."
+  },
+  {
+   "id": "ch29-s021",
+   "ch": 29,
+   "sp": "c29-15",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Quelle diminution annuelle minimale du ratio de dette la réforme de 2024 prévoit-elle au-delà de 90 % du PIB ?",
+   "b": 1436,
+   "opts": [
+    "0,5 point de pourcentage",
+    "0,25 point de pourcentage",
+    "2 points de pourcentage",
+    "1 point de pourcentage"
+   ],
+   "ans": 3,
+   "exp": "Entre 60 et 90 % du PIB, l’exigence est de 0,5 point ; au-delà de 90 %, de 1 point. Attention au piège : une diminution d’un point du ratio dette/PIB n’est pas une diminution de 1 % du montant nominal de la dette. L’exigence s’apprécie en moyenne sur la période d’ajustement.",
+   "why": [
+    "C’est l’exigence entre 60 et 90 % du PIB.",
+    "Aucun seuil ne correspond à cette valeur.",
+    "Aucune exigence ne va jusque-là."
+   ]
+  },
+  {
+   "id": "ch29-s022",
+   "ch": 29,
+   "sp": "c29-15",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Pourquoi la dépense primaire nette est-elle devenue le principal indicateur de surveillance ?",
+   "b": 1443,
+   "opts": [
+    "Parce qu’elle inclut les dépenses financées par l’Union européenne",
+    "Parce qu’elle est plus facile à calculer que le déficit",
+    "Parce qu’elle isole ce que les gouvernements contrôlent effectivement, en excluant notamment les charges d’intérêts et la composante conjoncturelle",
+    "Parce qu’elle mesure la dette brute des administrations"
+   ],
+   "ans": 2,
+   "exp": "Le déficit effectif dépend d’éléments que les gouvernements ne maîtrisent pas à court terme : une récession creuse les dépenses de chômage et réduit les recettes, une remontée des taux alourdit la charge d’intérêt. « Primaire » signifie hors charges d’intérêts, « nette » corrigée notamment des mesures discrétionnaires nouvelles en recettes. Ce n’est pas un simple agrégat de dépenses non budgétisées.",
+   "why": [
+    "Certaines dépenses financées par l’Union en sont au contraire exclues.",
+    "La simplicité n’est pas la justification.",
+    "C’est un indicateur de dépenses, non de dette."
+   ]
+  },
+  {
+   "id": "ch29-s023",
+   "ch": 29,
+   "sp": "c29-15",
+   "niv": "raisonner",
+   "type": "vf",
+   "q": "La réforme de 2024 différencie mieux les trajectoires nationales sans garantir pour autant une orientation optimale de la politique budgétaire de la zone.",
+   "b": 1458,
+   "ans": true,
+   "exp": "Elle améliore la différenciation des trajectoires nationales, mais deux contradictions subsistent. La consolidation peut nourrir des tensions sociales et politiques, donc de l’incertitude, donc décourager l’investissement privé qu’elle entendait préserver. Et des consolidations nationales simultanées réduisent la demande européenne, donc les exportations intra-européennes de chacun : la somme des trajectoires nationales ne fait pas une politique budgétaire optimale pour la zone.",
+   "src": "La réforme différencie les trajectoires sans coordonner leur somme."
+  },
+  {
+   "id": "ch29-s024",
+   "ch": 29,
+   "sp": "c29-16",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Comment se compare le poids budgétaire européen à celui du budget fédéral américain ?",
+   "b": 1469,
+   "opts": [
+    "Environ 1,6 % du PIB par an avec NextGenerationEU, contre environ 25 % du PIB aux États-Unis",
+    "Les deux ensembles ont un poids comparable",
+    "Environ 5 % contre 25 %",
+    "Environ 1,6 % contre 10 %"
+   ],
+   "ans": 0,
+   "exp": "La comparaison porte sur des institutions aux compétences très différentes, mais elle illustre la faiblesse relative de la capacité européenne de stabilisation. Aux États-Unis, un État en difficulté verse automatiquement moins d’impôts fédéraux et reçoit davantage de prestations : la zone euro ne dispose d’aucun mécanisme fédéral d’ampleur comparable.",
+   "why": [
+    "Les ordres de grandeur sont incomparables.",
+    "Le budget européen est très inférieur à 5 % du PIB.",
+    "Le budget fédéral américain est bien supérieur à 10 % du PIB."
+   ]
+  },
+  {
+   "id": "ch29-s025",
+   "ch": 29,
+   "sp": "c29-16",
+   "niv": "raisonner",
+   "type": "vf",
+   "q": "Le Brexit permet de mesurer ce que coûterait une sortie de la zone euro.",
+   "b": 1487,
+   "ans": false,
+   "exp": "Artus et Virard distinguent deux sorties. Le Royaume-Uni conservait la livre sterling et n’avait aucune monnaie à réintroduire : les auteurs jugent cette sortie gérable. Quitter l’union monétaire supposerait de réintroduire une monnaie nationale et serait potentiellement désastreux — ce qui ne signifie pas que le Brexit fut indolore, puisqu’il a coûté 6 à 8 % du PIB britannique.",
+   "src": "Artus et Virard (2017) : Brexit et Grexit ne sont pas comparables."
+  },
+  {
+   "id": "ch29-s026",
+   "ch": 29,
+   "sp": "c29-16",
+   "niv": "appliquer",
+   "type": "qcm",
+   "q": "Que devient une dette de 100 milliards d’euros si la nouvelle monnaie nationale se déprécie de 50 % ?",
+   "b": 1492,
+   "opts": [
+    "Elle passe à 200 milliards en monnaie nationale, soit un doublement de son poids",
+    "Elle passe à 150 milliards en monnaie nationale",
+    "Elle reste équivalente à 100 milliards en monnaie nationale",
+    "Elle passe à 50 milliards en monnaie nationale"
+   ],
+   "ans": 0,
+   "exp": "Avec 1 drachme = 1 euro au départ, une dépréciation de 50 % porte le taux à 2 drachmes pour 1 euro : la dette de 100 milliards d’euros vaut 200 milliards de drachmes. C’est le cercle vicieux des monnaies faibles, déjà rencontré aux chapitres 7 et 8 : dépréciation → poids de la dette en devises ↑ → risque d’insolvabilité ↑. Le calcul suppose que les engagements restent libellés en euros.",
+   "why": [
+    "Une dépréciation de 50 % double le poids, elle ne l’augmente pas de moitié.",
+    "La dette est libellée en euros, son poids en monnaie nationale change.",
+    "La dépréciation alourdit la dette, elle ne l’allège pas."
+   ]
+  },
+  {
+   "id": "ch29-s027",
+   "ch": 29,
+   "sp": "c29-16",
+   "niv": "raisonner",
+   "type": "qcm",
+   "q": "Pourquoi la sortie d’un pays rendrait-elle la zone euro durablement fragile ?",
+   "b": 1500,
+   "opts": [
+    "Parce que l’irréversibilité de la monnaie unique cesserait d’être crédible, rendant possibles des anticipations autoréalisatrices sur d’autres pays",
+    "Parce que les échanges intra-zone cesseraient",
+    "Parce que le budget européen perdrait un contributeur",
+    "Parce que la BCE perdrait une banque centrale nationale"
+   ],
+   "ans": 0,
+   "exp": "L’enchaînement : anticipation d’une sortie → ventes de titres souverains → prix ↓ → rendements ↑ → coût de financement ↑ → difficultés effectives, qui valident l’anticipation initiale. C’est un risque systémique : une difficulté localisée se propage à l’ensemble du système. L’engagement de Draghi en 2012 visait précisément à rendre cette anticipation impensable.",
+   "why": [
+    "Les échanges se poursuivraient, à coûts plus élevés.",
+    "L’enjeu budgétaire est secondaire ici.",
+    "La question n’est pas institutionnelle mais financière."
+   ]
+  },
+  {
+   "id": "ch29-s028",
+   "ch": 29,
+   "sp": "c29-16",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Quelle tension l’Instrument de protection de la transmission (TPI) doit-il arbitrer ?",
+   "b": 1513,
+   "opts": [
+    "Entre stabilité des prix et plein emploi",
+    "Entre préserver l’intégrité de la zone euro et limiter l’aléa moral",
+    "Entre politique monétaire conventionnelle et non conventionnelle",
+    "Entre indépendance de la BCE et contrôle démocratique"
+   ],
+   "ans": 1,
+   "exp": "Si l’assistance est automatique, les États peuvent relâcher leur discipline : anticipation d’un soutien automatique → incitation à la discipline ↓ → risque d’endettement excessif ↑. D’où les critères attachés au TPI, annoncé en juillet 2022, notamment sur le respect du cadre budgétaire européen. La réduction de la dette ne répond donc pas qu’à un objectif financier : elle préserve la marge d’action de la BCE.",
+   "why": [
+    "Ce n’est pas l’arbitrage du TPI.",
+    "Le TPI est un instrument non conventionnel, il n’arbitre pas entre les deux catégories.",
+    "La question démocratique est réelle mais distincte."
+   ]
+  },
+  {
+   "id": "ch29-s029",
+   "ch": 29,
+   "sp": "c29-16",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Que proposent les « clubs monétaires » évoqués par Joseph Stiglitz ?",
+   "b": 1481,
+   "opts": [
+    "Regrouper dans une même union monétaire des économies suffisamment homogènes, afin qu’une politique commune leur convienne",
+    "Confier la politique monétaire à des comités nationaux",
+    "Créer des monnaies parallèles dans chaque pays",
+    "Réserver l’euro aux seuls pays fondateurs"
+   ],
+   "ans": 0,
+   "exp": "Stiglitz (2016) juge que la conception de la monnaie unique n’a pas tenu compte de l’hétérogénéité des économies. L’idée : hétérogénéité ↓ → risque de chocs asymétriques ↓ → politique commune mieux adaptée. Sa limite est pratique : à quel ensemble la France devrait-elle appartenir ? Creel et Saraceno préfèrent dire que « l’euro a vingt ans et il s’agirait de grandir ».",
+   "why": [
+    "La politique monétaire resterait commune au sein de chaque club.",
+    "Les monnaies parallèles ne sont pas l’objet de la proposition.",
+    "Le critère est l’homogénéité, non l’ancienneté."
+   ]
+  },
+  {
+   "id": "ch29-s030",
+   "ch": 29,
+   "sp": "c29-16",
+   "niv": "raisonner",
+   "type": "qcm",
+   "q": "Comment un mécanisme fédéral modifierait-il la réponse à un choc asymétrique ?",
+   "b": 1529,
+   "opts": [
+    "Il remplacerait la politique monétaire commune",
+    "Il imposerait une dévaluation interne aux pays touchés",
+    "Il permettrait des transferts européens soutenant revenus et activité, au lieu d’un endettement national supplémentaire",
+    "Il supprimerait les chocs asymétriques"
+   ],
+   "ans": 2,
+   "exp": "Sans mécanisme fédéral : choc → activité ↓ → recettes nationales ↓ → déficit national ↑, financé par un endettement propre. Avec : transferts européens ↑ → revenus et activité soutenus → consolidation nationale moins brutale. Le budget fédéral jouerait donc le rôle d’une assurance collective, et permettrait de financer des biens publics européens dont les externalités positives dépassent les frontières.",
+   "why": [
+    "Il la compléterait, il ne la remplacerait pas.",
+    "C’est précisément l’ajustement qu’il permettrait d’éviter.",
+    "Aucun mécanisme budgétaire ne supprime les chocs."
+   ]
+  },
+  {
+   "id": "ch29-s031",
+   "ch": 29,
+   "sp": "c29-16",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Pourquoi l’Europe sociale participe-t-elle du fonctionnement économique de la zone euro ?",
+   "b": 1518,
+   "opts": [
+    "Parce qu’elle réduit les inégalités de revenus entre États membres",
+    "Parce qu’elle lève des obstacles à la mobilité du travail, donc améliore l’absorption des chocs asymétriques au sens de Mundell",
+    "Parce qu’elle permet de réduire les dépenses publiques",
+    "Parce qu’elle harmonise les taux de cotisation"
+   ],
+   "ans": 1,
+   "exp": "L’enchaînement : harmonisation et coordination sociales → obstacles à la mobilité ↓ → mobilité du travail ↑ → ajustement aux chocs asymétriques facilité. L’exemple de la mobilité étudiante l’illustre : poursuivre ses études à Lille ou à Marseille est aisé ; à Varsovie ou à Lisbonne, c’est une autre affaire. L’Europe sociale n’est donc pas qu’un objectif de justice.",
+   "why": [
+    "La réduction des inégalités est un effet, non le mécanisme visé ici.",
+    "L’argument ne porte pas sur le niveau des dépenses.",
+    "L’harmonisation des cotisations n’est pas en cause."
+   ]
+  },
+  {
+   "id": "ch29-s032",
+   "ch": 29,
+   "sp": "c29-16",
+   "niv": "raisonner",
+   "type": "assoc",
+   "q": "Associez chaque voie pour l’avenir de la zone euro à sa principale limite.",
+   "b": 1540,
+   "ans": [
+    [
+     "Sortie de l’euro",
+     "risques de crise de change, de dette et de contagion"
+    ],
+    [
+     "Maintien de l’organisation actuelle avec des correctifs",
+     "la sous-optimalité persiste"
+    ],
+    [
+     "Approfondissement de l’intégration",
+     "des obstacles politiques, sociaux et institutionnels"
+    ]
+   ],
+   "exp": "Aucune voie n’est sans coût : c’est ce qui rend le débat difficile à trancher. La crise grecque a montré le coût d’une sortie ; les interventions de la BCE ont montré l’efficacité des correctifs sans résoudre l’hétérogénéité. Alfred Kammer plaide pour l’approfondissement : face aux défis extérieurs, l’intégration devient un impératif."
+  },
+  {
+   "id": "ch29-s033",
+   "ch": 29,
+   "sp": "c29-17",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Comment le PIB par habitant de la zone euro se situe-t-il par rapport à celui des États-Unis ?",
+   "b": 1561,
+   "opts": [
+    "Il représentait environ 70 % au début des années 2000 et a rattrapé son retard",
+    "Il est resté stable autour de 85 %",
+    "Il représentait environ 85 % au début des années 2000, contre 78,4 % aujourd’hui",
+    "Il a toujours été supérieur à 90 %"
+   ],
+   "ans": 2,
+   "exp": "Le décrochage se mesure donc en niveau relatif, et il s’accentue. Son moteur est un écart de rythme : entre 2000 et 2022, le PIB par habitant progresse de 0,7 % par an en France contre 1,3 % aux États-Unis. Par la règle des 70, le niveau de vie double en 54 ans là-bas, en 100 ans en France : 0,6 point d’écart annuel produit des effets considérables, par la magie des intérêts composés.",
+   "why": [
+    "Il n’y a pas eu rattrapage mais décrochage.",
+    "La stabilité est précisément ce que les données démentent.",
+    "Le niveau relatif n’a pas atteint 90 % sur la période considérée."
+   ]
+  },
+  {
+   "id": "ch29-s034",
+   "ch": 29,
+   "sp": "c29-17",
+   "niv": "comprendre",
+   "type": "assoc",
+   "q": "Associez chaque choc chinois à la concurrence qu’il exerce sur l’industrie européenne.",
+   "b": 1573,
+   "ans": [
+    [
+     "Premier choc chinois, après 2001",
+     "une concurrence reposant principalement sur de faibles coûts de production"
+    ],
+    [
+     "Second choc chinois",
+     "une concurrence reposant davantage sur la technologie et la montée en gamme"
+    ]
+   ],
+   "exp": "Le second choc est plus menaçant, car la Chine concurrence désormais les spécialisations historiques européennes : automobile, chimie, équipements industriels. S’y ajoute un effet de détournement : protectionnisme américain ↑ → difficultés d’accès au marché américain pour les producteurs chinois → réorientation des exportations vers l’Europe. L’excédent commercial chinois vis-à-vis de l’Union atteint environ 260 milliards d’euros fin 2025."
+  },
+  {
+   "id": "ch29-s035",
+   "ch": 29,
+   "sp": "c29-17",
+   "niv": "comprendre",
+   "type": "vf",
+   "q": "Un pays peut présenter un niveau de productivité élevé tout en connaissant des gains de productivité faibles.",
+   "b": 1582,
+   "ans": true,
+   "exp": "Niveau et rythme sont deux choses différentes : un pays peut avoir une productivité horaire élevée et une progression lente. C’est le cas européen — en base 100 au début de 2002, la productivité du travail progresse d’environ 45 % aux États-Unis entre 2002 et 2025, bien plus qu’en Europe. La confusion fausse tout diagnostic sur le décrochage.",
+   "src": "Niveau de productivité et gains de productivité : deux grandeurs distinctes."
+  },
+  {
+   "id": "ch29-s036",
+   "ch": 29,
+   "sp": "c29-17",
+   "niv": "raisonner",
+   "type": "qcmm",
+   "q": "Quels « faux coupables » du décrochage l’OFCE identifie-t-il ?",
+   "b": 1593,
+   "opts": [
+    "La désindustrialisation",
+    "La faiblesse du temps de travail européen",
+    "La faiblesse des gains de productivité",
+    "Le sous-investissement en recherche et développement"
+   ],
+   "ans": [
+    0,
+    1
+   ],
+   "exp": "La désindustrialisation est une difficulté réelle, notamment française, mais son pouvoir explicatif reste limité. Quant au temps de travail — environ 1 500 heures par an dans l’Union contre 1 800 aux États-Unis — il n’explique pas l’écart de rythme de croissance. Les deux dernières propositions sont au contraire les causes véritables : selon le rapport Draghi, les différences de productivité expliquent environ 70 % de l’écart de PIB par habitant.",
+   "why": [
+    "Exact : un faux coupable, selon l’OFCE.",
+    "Exact : l’écart d’heures travaillées n’explique pas le décrochage.",
+    "Faux : c’est la cause principale identifiée par Draghi.",
+    "Faux : c’est l’une des causes véritables."
+   ]
+  },
+  {
+   "id": "ch29-s037",
+   "ch": 29,
+   "sp": "c29-17",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Quel écart de dépenses privées de R&D sépare l’Union européenne des États-Unis ?",
+   "b": 1617,
+   "opts": [
+    "1 % contre 2 %",
+    "2,3 % contre 3,6 %",
+    "1,5 % du PIB dans l’Union contre 2,8 % aux États-Unis",
+    "Les deux ensembles sont au même niveau"
+   ],
+   "ans": 2,
+   "exp": "Le point décisif est que les dépenses publiques de R&D représentent une part comparable du PIB des deux côtés : le retard européen vient donc essentiellement des entreprises. Les 2,3 % contre 3,6 % correspondent au total public et privé, à comparer à l’objectif de 3 % fixé par la stratégie de Lisbonne.",
+   "why": [
+    "Les ordres de grandeur sont sous-estimés.",
+    "Ce sont les dépenses totales, publiques et privées.",
+    "L’écart est au contraire du simple au double sur la R&D privée."
+   ]
+  },
+  {
+   "id": "ch29-s038",
+   "ch": 29,
+   "sp": "c29-17",
+   "niv": "raisonner",
+   "type": "courte",
+   "q": "Pourquoi la compression des marges des entreprises européennes a-t-elle fragilisé leur montée en gamme ?",
+   "b": 1622,
+   "ans": {
+    "modele": "L’OFCE montre qu’entre 2000 et 2019 les entreprises européennes ont davantage comprimé leurs marges que leurs concurrentes américaines : les prix de production progressent de 1,22 % par an en Allemagne et 1,26 % en France, contre 2,07 % aux États-Unis. L’enchaînement est alors défavorable : pression concurrentielle ↑ → compression des marges → capacités d’autofinancement limitées → investissements et R&D insuffisants → difficultés à monter en gamme. D’où la formule : des coûts maîtrisés, mais des gammes entravées. Le paradoxe est que la préservation de la compétitivité-prix à court terme fragilise la compétitivité hors-prix à long terme. On retrouve la relation en U inversé d’Aghion : une concurrence excessive prive l’innovation des profits qui la financent. L’autre explication tient au mauvais ciblage des aides, Aghion relevant un effet d’aubaine quand une entreprise est subventionnée pour ce qu’elle aurait fait de toute façon.",
+    "cles": [
+     {
+      "f": [
+       "1,22",
+       "2,07",
+       "1,26",
+       "prix de production"
+      ],
+      "l": "les chiffres de l’OFCE"
+     },
+     {
+      "f": [
+       "autofinancement",
+       "marge",
+       "r&d"
+      ],
+      "l": "l’effet sur le financement de l’innovation"
+     },
+     {
+      "f": [
+       "hors-prix",
+       "gamme",
+       "paradoxe"
+      ],
+      "l": "le paradoxe prix / hors-prix"
+     },
+     {
+      "f": [
+       "aghion",
+       "u inverse",
+       "aubaine"
+      ],
+      "l": "le lien avec Aghion"
+     }
+    ]
+   },
+   "exp": "L’argument nuance la thèse de Philippon : l’Europe est devenue plus concurrentielle que les États-Unis, mais cet avantage a un coût sur le financement de la montée en gamme."
+  },
+  {
+   "id": "ch29-s039",
+   "ch": 29,
+   "sp": "c29-17",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Combien l’Europe compte-t-elle de licornes en 2024, et les États-Unis ?",
+   "b": 1645,
+   "opts": [
+    "800 contre 145",
+    "145 contre plus de 800, soit plus de cinq fois moins",
+    "400 contre 800",
+    "145 contre 300"
+   ],
+   "ans": 1,
+   "exp": "L’écart traduit moins un déficit d’innovation qu’un déficit de financement du changement d’échelle : les financements européens accompagnent correctement la création, puis deviennent insuffisants au stade du scale-up. Le risque est alors que les entreprises les plus prometteuses se développent sous contrôle d’investisseurs étrangers.",
+   "why": [
+    "Les deux chiffres sont inversés.",
+    "Le nombre européen est très inférieur.",
+    "Le nombre américain est largement supérieur à 300."
+   ]
+  },
+  {
+   "id": "ch29-s040",
+   "ch": 29,
+   "sp": "c29-17",
+   "niv": "appliquer",
+   "type": "qcm",
+   "q": "À combien le FMI estime-t-il l’équivalent tarifaire des barrières non tarifaires intra-européennes ?",
+   "b": 1634,
+   "opts": [
+    "25 % pour les biens et 44 % pour les services",
+    "110 % pour les biens et 44 % pour les services",
+    "10 % pour les biens et 25 % pour les services",
+    "44 % pour les biens et 110 % pour les services"
+   ],
+   "ans": 3,
+   "exp": "Près de quarante ans après l’Acte unique, le marché intérieur reste donc fragmenté, surtout pour les services. Deux effets s’ensuivent : différences réglementaires → coûts administratifs et d’adaptation ↑ ; et fragmentation → débouchés limités → volumes faibles → économies d’échelle limitées. C’est pourquoi la simplification figure parmi les propositions majeures du rapport Draghi.",
+   "why": [
+    "Les deux valeurs sont sous-estimées et inversées.",
+    "Ce sont les services, et non les biens, qui atteignent 110 %.",
+    "Les estimations sont bien supérieures."
+   ]
+  },
+  {
+   "id": "ch29-s041",
+   "ch": 29,
+   "sp": "c29-17",
+   "niv": "raisonner",
+   "type": "qcm",
+   "q": "Pourquoi le mode de financement des entreprises européennes freine-t-il l’innovation ?",
+   "b": 1643,
+   "opts": [
+    "Parce que les entreprises européennes se financent surtout par endettement bancaire, alors que l’innovation risquée appelle des fonds propres et du capital-risque",
+    "Parce que les banques européennes manquent de liquidités",
+    "Parce que les marchés financiers européens sont fermés aux étrangers",
+    "Parce que le crédit bancaire est plus coûteux que les fonds propres"
+   ],
+   "ans": 0,
+   "exp": "Un projet innovant a un profil de risque que le crédit supporte mal : il peut échouer, et un prêteur n’est pas rémunéré par la réussite. Le capital-risque, lui, finance en fonds propres des entreprises jeunes à fort potentiel et à fort risque. D’où l’enchaînement : premiers financements européens → développement → besoins accrus → insuffisance des financements européens → recours à des capitaux étrangers.",
+   "why": [
+    "La liquidité bancaire n’est pas en cause.",
+    "Les marchés européens sont au contraire ouverts.",
+    "Ce n’est pas une question de coût relatif mais de nature du risque."
+   ]
+  },
+  {
+   "id": "ch29-s042",
+   "ch": 29,
+   "sp": "c29-18",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Qu’est-ce qu’un bien public européen ?",
+   "b": 1656,
+   "opts": [
+    "Un bien financé exclusivement par le budget européen",
+    "Un bien dont les bénéfices dépassent les frontières nationales et dont la production nécessite une coordination européenne",
+    "Un bien produit par une entreprise publique européenne",
+    "Un service public harmonisé dans les vingt-sept États membres"
+   ],
+   "ans": 1,
+   "exp": "Transition écologique, innovation, défense, santé : chaque pays bénéficie des dépenses de ses partenaires, ce qui crée un problème classique de passager clandestin et conduit à une production collectivement insuffisante. La production de ces biens répond à un double objectif de souveraineté et de compétitivité.",
+   "why": [
+    "Le mode de financement n’est pas la définition.",
+    "La propriété publique n’est pas le critère.",
+    "L’harmonisation des services publics est autre chose."
+   ]
+  },
+  {
+   "id": "ch29-s043",
+   "ch": 29,
+   "sp": "c29-18",
+   "niv": "raisonner",
+   "type": "qcmm",
+   "q": "Quels risques le chapitre associe-t-il à la poursuite du décrochage européen ?",
+   "b": 1659,
+   "opts": [
+    "Une stagnation comparable à celle du Japon",
+    "Une remise en cause des modèles sociaux européens",
+    "Un affaiblissement des capacités d’intervention publique",
+    "Une dégradation de la soutenabilité des dettes publiques",
+    "Une sortie automatique de plusieurs pays de la zone euro"
+   ],
+   "ans": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "exp": "Les quatre premiers risques s’enchaînent en cercle vicieux : faibles gains de productivité → croissance faible → recettes publiques insuffisantes → dépenses d’éducation, de recherche et d’infrastructures contraintes → croissance encore plus faible. La faiblesse de la croissance empêche ainsi de financer les politiques nécessaires au retour de la croissance.",
+   "why": [
+    "Exact : le scénario japonais, avec risque de pressions déflationnistes.",
+    "Exact : le financement de la protection sociale devient plus difficile.",
+    "Exact : les marges d’intervention publique se réduisent.",
+    "Exact : une croissance faible dégrade la soutenabilité.",
+    "Faux : aucune sortie automatique n’est envisagée."
+   ]
+  },
+  {
+   "id": "ch29-s044",
+   "ch": 29,
+   "sp": "c29-18",
+   "niv": "comprendre",
+   "type": "qcm",
+   "q": "Qu’est-ce qui distingue une politique industrielle verticale d’une politique horizontale ?",
+   "b": 1671,
+   "opts": [
+    "La verticale soutient spécifiquement certaines branches, entreprises ou technologies ; l’horizontale améliore l’environnement économique général",
+    "La verticale concerne l’industrie, l’horizontale les services",
+    "La verticale est temporaire, l’horizontale permanente",
+    "La verticale est nationale, l’horizontale européenne"
+   ],
+   "ans": 0,
+   "exp": "L’Union a longtemps privilégié l’horizontale — infrastructures, formation, concurrence, normes. Le retour du vertical suppose d’assouplir les règles sur les aides d’État : celles-ci, longtemps comprises entre 0,6 et 1 % du PIB, bondissent à près de 2,5 % en 2020-2021. La justification est l’existence d’externalités positives : le rendement social de l’innovation excède son rendement privé, donc l’investissement privé est spontanément insuffisant.",
+   "why": [
+    "La distinction ne porte pas sur le secteur d’activité.",
+    "La durée n’est pas le critère.",
+    "Elle ne porte pas sur le niveau de décision."
+   ]
+  },
+  {
+   "id": "ch29-s045",
+   "ch": 29,
+   "sp": "c29-18",
+   "niv": "connaitre",
+   "type": "assoc",
+   "q": "Associez chaque dispositif de politique industrielle à son montant.",
+   "b": 1679,
+   "ans": [
+    [
+     "CHIPS and Science Act, États-Unis",
+     "280 milliards de dollars pour les semi-conducteurs"
+    ],
+    [
+     "Inflation Reduction Act, États-Unis",
+     "environ 400 milliards de dollars sur dix ans pour les industries vertes"
+    ],
+    [
+     "Net-Zero Industry Act, Union européenne",
+     "16 à 18 milliards d’euros de soutiens communautaires"
+    ],
+    [
+     "France 2030",
+     "54 milliards d’euros"
+    ]
+   ],
+   "exp": "La comparaison est l’argument central sur les moyens : le NZIA est pensé comme la réponse européenne à l’IRA, mais l’écart des enveloppes est d’un ordre de grandeur. L’Union reconnaît la nécessité d’investir davantage, sans que les États acceptent d’augmenter fortement les ressources communes."
+  },
+  {
+   "id": "ch29-s046",
+   "ch": 29,
+   "sp": "c29-18",
+   "niv": "connaitre",
+   "type": "qcmm",
+   "q": "Quelles sont les trois grandes priorités industrielles du rapport Draghi ?",
+   "b": 1684,
+   "opts": [
+    "Préserver les spécialisations industrielles historiques",
+    "Développer les technologies propres",
+    "Rattraper le retard dans les technologies numériques et l’intelligence artificielle",
+    "Relocaliser l’ensemble des productions de biens de consommation",
+    "Réduire les dépenses publiques de recherche"
+   ],
+   "ans": [
+    0,
+    1,
+    2
+   ],
+   "exp": "Le rapport de septembre 2024 présente plus de 170 propositions et chiffre les besoins entre 750 et 800 milliards d’euros d’investissements supplémentaires par an. Les deux dernières propositions sont étrangères à ses recommandations — il plaide au contraire pour investir davantage.",
+   "why": [
+    "Exact : l’Europe garde des avantages comparatifs à défendre.",
+    "Exact : les industries de la décarbonation.",
+    "Exact : le domaine où le retard est le plus net.",
+    "Faux : le rapport ne propose pas une relocalisation générale.",
+    "Faux : il plaide pour davantage d’investissement dans la recherche."
+   ]
+  },
+  {
+   "id": "ch29-s047",
+   "ch": 29,
+   "sp": "c29-18",
+   "niv": "appliquer",
+   "type": "qcm",
+   "q": "Comment Paul Krugman résume-t-il en 2024 l’attitude européenne en matière de politique économique ?",
+   "b": 1702,
+   "opts": [
+    "L’Europe pratique une prudence excessive, qui finit par accroître le risque de stagnation",
+    "L’Europe a tort de se comparer aux États-Unis",
+    "L’Europe devrait renoncer à sa politique industrielle",
+    "L’Europe prend trop de risques financiers"
+   ],
+   "ans": 0,
+   "exp": "Le paradoxe est net : en cherchant à limiter les risques financiers à court terme, l’Europe accroît le risque de stagnation à long terme. C’est exactement le trilemme d’Agarwal — politique industrielle ambitieuse, croissance forte, stabilité financière et budgétaire. La comparaison appelle toutefois une nuance : les États-Unis bénéficient du statut international du dollar et de leur capacité à émettre des actifs sûrs.",
+   "why": [
+    "Il procède précisément par comparaison.",
+    "Il ne demande pas d’y renoncer.",
+    "Krugman reproche l’inverse : trop de prudence."
+   ]
+  },
+  {
+   "id": "ch29-s048",
+   "ch": 29,
+   "sp": "c29-18",
+   "niv": "raisonner",
+   "type": "courte",
+   "q": "En quoi consiste le paradoxe d’une Europe riche en épargne mais pauvre en investissement ?",
+   "b": 1706,
+   "ans": {
+    "modele": "L’épargne des ménages européens atteint environ 1 600 milliards d’euros en 2025, contre 963 milliards aux États-Unis, et l’épargne de la zone euro dépasse nettement son investissement depuis le début des années 2010 : selon CC = S − I, l’excédent se traduit par une capacité de financement vis-à-vis du reste du monde. Autrement dit, l’épargne européenne finance des investissements étrangers, notamment américains, alors que les besoins européens sont considérables. Le problème n’est donc pas la quantité de ressources mais leur allocation : marchés de capitaux fragmentés, préférence pour des placements liquides et peu risqués — le Livret A en est l’illustration —, capital-risque insuffisant, actifs des fonds de pension autour de 22 % du PIB contre environ 155 % aux États-Unis. D’où les deux instruments proposés : développer les obligations européennes communes, qui créeraient un marché d’actifs sûrs en euros, et développer l’épargne de long terme. C’est le sens de l’union des marchés des capitaux défendue par Enrico Letta dans Much More Than a Market (avril 2024).",
+    "cles": [
+     {
+      "f": [
+       "1 600",
+       "963",
+       "epargne"
+      ],
+      "l": "l’abondance de l’épargne européenne"
+     },
+     {
+      "f": [
+       "cc = s",
+       "capacite de financement",
+       "etats-unis",
+       "etranger"
+      ],
+      "l": "le financement des investissements étrangers"
+     },
+     {
+      "f": [
+       "allocation",
+       "fragment",
+       "capital-risque",
+       "liquide"
+      ],
+      "l": "le problème d’allocation"
+     },
+     {
+      "f": [
+       "letta",
+       "union des marches",
+       "obligation",
+       "fonds de pension"
+      ],
+      "l": "les remèdes proposés"
+     }
+    ]
+   },
+   "exp": "C’est le point de jonction avec les chapitres 7 et 8 : l’Europe ne tire pas du statut international de l’euro le privilège financier que le dollar procure aux États-Unis, faute d’un marché d’actifs sûrs suffisamment profond."
+  },
+  {
+   "id": "ch29-s049",
+   "ch": 29,
+   "sp": "c29-18",
+   "niv": "connaitre",
+   "type": "qcm",
+   "q": "Que défend Enrico Letta dans Much More Than a Market, en avril 2024 ?",
+   "b": 1716,
+   "opts": [
+    "La suppression des règles budgétaires européennes",
+    "L’approfondissement du marché intérieur et la construction d’une véritable union des marchés des capitaux",
+    "La création d’un impôt européen sur les sociétés",
+    "La sortie de certains pays de la zone euro"
+   ],
+   "ans": 1,
+   "exp": "Publié quelques mois avant le rapport Draghi, le rapport Letta insiste sur un point précis : le marché unique est resté inachevé là où il compte le plus, c’est-à-dire dans le financement. Mieux intégrer les marchés financiers permettrait une meilleure allocation de l’épargne, donc le développement du capital-risque, donc le financement du changement d’échelle des entreprises.",
+   "why": [
+    "Il ne demande pas la suppression des règles budgétaires.",
+    "La fiscalité n’est pas l’objet central du rapport.",
+    "Le rapport plaide pour l’approfondissement, non pour le recul."
+   ]
+  },
+  {
+   "id": "ch29-s050",
+   "ch": 29,
+   "sp": "c29-18",
+   "niv": "connaitre",
+   "type": "qcmm",
+   "q": "Quels atouts Bensidoun et Péron reconnaissent-elles à l’Union européenne ?",
+   "b": 1733,
+   "opts": [
+    "Une puissance régulatrice, capable d’influencer les pratiques des entreprises internationales par ses normes",
+    "La taille de son marché intérieur",
+    "Une politique industrielle en construction",
+    "Une capacité militaire autonome",
+    "Une monnaie dominante dans les réserves mondiales"
+   ],
+   "ans": [
+    0,
+    1,
+    2
+   ],
+   "exp": "Les deux dernières propositions relèvent au contraire des freins ou des limites : les ambitions de défense ne sont pas financées à hauteur des engagements, et l’euro reste la deuxième monnaie internationale derrière le dollar. La taille du marché n’est d’ailleurs un levier qu’à condition que les marchés européens soient réellement intégrés.",
+   "why": [
+    "Exact : l’effet normatif européen est un atout reconnu.",
+    "Exact : un vaste marché de consommateurs.",
+    "Exact : PIIEC et ambitions technologiques.",
+    "Faux : les capacités de défense relèvent des financements insuffisants.",
+    "Faux : l’euro est la deuxième monnaie internationale, non la première."
+   ]
+  },
+  {
+   "id": "ch29-s051",
+   "ch": 29,
+   "sp": "c29-18",
+   "niv": "raisonner",
+   "type": "qcm",
+   "q": "Pourquoi Bensidoun et Péron parlent-elles d’une puissance « inadaptée » plutôt que d’une puissance en déclin ?",
+   "b": 1729,
+   "opts": [
+    "Parce qu’elle a renoncé à produire des normes",
+    "Parce que son PIB recule en valeur absolue",
+    "Parce que ses institutions et ses stratégies restent conçues pour un monde de coopération, alors que les rapports de force se sont durcis",
+    "Parce que l’Union a perdu ses atouts économiques"
+   ],
+   "ans": 2,
+   "exp": "L’Union a été construite dans un contexte de coopération internationale et de respect des règles multilatérales. Elle se trouve prise dans un étau entre des États-Unis pratiquant ouvertement l’America First et une Chine conduisant une stratégie industrielle offensive. Quatre freins l’entravent : financements insuffisants, contradictions stratégiques, temporalité inadaptée des décisions, divisions entre États membres. Le diagnostic est donc réversible : il porte sur les institutions, non sur les ressources.",
+   "why": [
+    "La puissance normative reste un atout reconnu.",
+    "Le PIB ne recule pas en valeur absolue.",
+    "Les atouts subsistent — c’est tout le sens du mot « inadaptée »."
+   ]
+  }
+ ]
+}
