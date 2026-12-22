@@ -30,13 +30,15 @@ LIBCH = {'1': 'Chapitre 1', '2': 'Chapitre 2', '3': 'Chapitre 3',
          '21': '2ᵉ année — ch.1', '22': '2ᵉ année — ch.2',
          '23': '2ᵉ année — ch.3', '24': '2ᵉ année — ch.4',
          '25': '2ᵉ année — ch.5', '26': '2ᵉ année — ch.6',
-         '27': '2ᵉ année — ch.7', '28': '2ᵉ année — ch.8'}
+         '27': '2ᵉ année — ch.7', '28': '2ᵉ année — ch.8',
+         '29': '2ᵉ année — ch.9'}
 
 TITCH = {
     '25': 'L’équilibre macroéconomique : IS-LM, IS-LM-BP et OG-DG',
     '26': 'Taux de change et systèmes de change',
     '27': 'L’évolution du système monétaire international depuis le XIXe siècle',
     '28': 'Constitution et fonctionnement du marché mondial des capitaux',
+    '29': 'L’intégration européenne',
 }
 
 
